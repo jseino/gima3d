@@ -1,0 +1,68 @@
+{
+  "training_experiment_hash": "02c316b5d8465dc39d8e9afac257b3d00832e11efc85121c1365bbb43fdae560",
+  "family": "residual_block",
+  "groups": [
+    "base_even",
+    "global",
+    "fixed_polarity",
+    "bond_polarity",
+    "graph3d",
+    "angles",
+    "polar_joint3",
+    "torsion_even_odd",
+    "gasteiger"
+  ],
+  "configuration": {
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "ablation_family": "residual_block",
+    "device": "auto",
+    "ridge": {
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0,
+      "nthread": 2
+    },
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5
+    }
+  },
+  "definition": "remove_group_columns_and_retrain; frozen_scaler; no_new_column_selection"
+}

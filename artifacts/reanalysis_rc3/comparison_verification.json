@@ -1,0 +1,608 @@
+{
+  "status": "passed",
+  "procedure": "保存した予測・指標・過去ソースを照合した再集計。数値は保持し、手法の表示名をGIMA-3Dに統一。",
+  "metric_definitions": {
+    "mae": "mean(abs(prediction - target))",
+    "rmse": "sqrt(mean((prediction - target)**2))",
+    "r2": "1 - sum((prediction-target)**2)/sum((target-test_target_mean)**2)",
+    "aggregation": "arithmetic mean and sample standard deviation of per-seed scores (ddof=1); SD is missing for one seed"
+  },
+  "numeric_comparison_tolerance": {
+    "relative": 1e-12,
+    "absolute": 1e-12
+  },
+  "evaluation_counts": {
+    "GIMA-3D": 75,
+    "external_fixed_length": 210,
+    "ViSNet": 5,
+    "total": 290
+  },
+  "summary_count": 62,
+  "external_comparators": [
+    {
+      "method": "HDAD",
+      "completion_file": "provenance/historical/reference/results/comparison/HDAD/external_completed.json",
+      "completion_file_sha256": "933cd2b6160399cfde553fdb52459e5812acd4e177eba6f751029919bd388af8",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "add964d139da939d986afd3dcf12443ae57d59800ad0dbcbc86d73147a6bf848",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "12c4f7fc68047acc92e544fdb837100e3cfd908fe2b80c8ad42fdacc1d743ebf",
+      "stress_identity_file": "provenance/historical/reference/results/stress/HDAD/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    },
+    {
+      "method": "MBDF",
+      "completion_file": "provenance/historical/reference/results/comparison/MBDF/external_completed.json",
+      "completion_file_sha256": "b2b6a20f5335086ac803093b4b81c8efe10049a5e9cbff46505ffe17f6d36395",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "f09fe4d853cd2d46366373d2ec27c9ddcdd52171cd126ab87f25bfaeb049c58e",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "07d78b755a16109e4f8d9e790781c10fd7d9ef8b49a46a7a0d3869fdc364c1ff",
+      "stress_identity_file": "provenance/historical/reference/results/stress/MBDF/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    },
+    {
+      "method": "MBTR",
+      "completion_file": "provenance/historical/reference/results/comparison/MBTR/external_completed.json",
+      "completion_file_sha256": "c8c41a4dd1fddb9fd9cf182a7d45faeb0d1d1ca40496fc59ca799d3d42b313fc",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "f6d6e17f5f9436070ad4e7c9edd1b0477f9a9a5ae7d1295b0f040491e5345d81",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "bf495e95e5957d87e34de61faea3ebe29a87c8f73aebf63d294bb86ddf97278e",
+      "stress_identity_file": "provenance/historical/reference/results/stress/MBTR/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    },
+    {
+      "method": "RDKit-All",
+      "completion_file": "provenance/historical/reference/results/comparison/RDKit-All/external_completed.json",
+      "completion_file_sha256": "ab81b8e792947e42d6c35233d5106226becb7f212f440d24448fd6b009fb876b",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "6f52c4415c844f0c4dcd11135f0966219879f02e13f18f1ec74a06ddf439e317",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "8f728701bc0d46ce641017750a6f0e7fdd417ec690c498338f67577b6d82f5b1",
+      "stress_identity_file": "provenance/historical/reference/results/stress/RDKit-All/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    },
+    {
+      "method": "RDKit-FP+2D",
+      "completion_file": "provenance/historical/reference/results/comparison/RDKit-FP+2D/external_completed.json",
+      "completion_file_sha256": "06c6b8c842229b2d8225fec739ae3baced157420bf8ede02fae62b8833939bec",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "ac505f1fe816d3f621c0053b9cabcafc92a792cf44519debb444d570cb651186",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "feac42be09638a63e35cb2923e341ed2375d7d74bcf5ce91482bc43b9de9751f",
+      "stress_identity_file": "provenance/historical/reference/results/stress/RDKit-FP+2D/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    },
+    {
+      "method": "SOAP",
+      "completion_file": "provenance/historical/reference/results/comparison/SOAP/external_completed.json",
+      "completion_file_sha256": "e5a49ba128df300a0d326e73a8d37e558eec7f95211c78f089104304d09d8243",
+      "version": "TRACE3D_external_comparators_v1.1.0",
+      "recorded_identity_hash": "097c37caa2ecef463f234f92bbe850408ac2938449dba6b28f51ceddd77136ab",
+      "identity_hash_recomputed": false,
+      "identity_verification_scope": "Full external run_identity is not supplied; its recorded hash is retained, not independently reconstructed.",
+      "evaluation_count": 35,
+      "summary_count": 7,
+      "executed_seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "max_absolute_summary_difference": 0.0,
+      "paper_config_file_sha256_verified": "dc24df34207a24a8ad6144f75dd03b4648984d649061bef907ae83b8b59df422",
+      "reconstructed_trace_input_receipt_sha256_verified": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+      "prediction_and_stress_feature_completion_hash_matches": "880c9612b9b7545a2d9ae7cb71cbe991868fcb7a80f8b7081eec6bafc47aeafd",
+      "stress_identity_file": "provenance/historical/reference/results/stress/SOAP/identity.json",
+      "feature_verification_scope": "Matching references to features/completed.json; the external feature matrix/completion body is not supplied.",
+      "raw_prediction_arrays_supplied": false
+    }
+  ],
+  "visnet": {
+    "completion_seal_verified": true,
+    "run_identity_digest_prefix_verified": true,
+    "geometry_manifest_inner_and_outer_digests_verified": true,
+    "common_config_digest_verified": true,
+    "embedded_json_inventory_matches": [
+      "run_identity.json",
+      "input_receipt.json",
+      "geometry_manifest.json",
+      "paper_config.json",
+      "visnet_config.json"
+    ],
+    "source_files_verified": [
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_parallel.py",
+        "sha256": "54a1c6ea318449dd4dcaa8d9a6f5a89fd7c644a3a7597db492e875929e63fd2f"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_visnet.py",
+        "sha256": "79a9381d0de324034bd6da4d02d9f98b1775d9bbd30250b6596538159f68f6cc"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_visnet_run.py",
+        "sha256": "b4722c24f8271e00335bfba4bc80b1ae13d587e98a9b53767d78d5a3802777ec"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/__init__.py",
+        "sha256": "8ea91430247f38865b8a9ecfa1c097921ee6272eadefd353d9386f7f9fc132cd"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/bond_assignment.py",
+        "sha256": "e11d5b3b9514991bd0c72d14f4d4d67d8e577b5e0705021d46e3769981f9a494"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/checkpoint.py",
+        "sha256": "1c250f9692936dd34fe1ed6b4b07a82ea458a781f5a7a9fcb7b71c404e7ae84d"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/common_input.py",
+        "sha256": "4abc0fc32cf56847234539fc389a6a2df2fee3bf49fa13e4a1b5a5c3e9856311"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/dataset_policy.py",
+        "sha256": "74e6fda6afa02bfacf2c134456468f61ac7001ef68d5584ae4a72d4e3fc88b8c"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/descriptor.py",
+        "sha256": "7e2540bf5be0bd648e105ac0eefee6b9455cfb918ffe7e664c0f1c79938fd85d"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/features.py",
+        "sha256": "9d5b8b24e727a59e35696fa8b33c0132f19e416ac46a56493e85b1c5d202f949"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/formulas.py",
+        "sha256": "2457a462bdf3c61e4af5f868bfe61e9854ee4667cb6b33658d2ec61c23f39e4e"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/geometry.py",
+        "sha256": "aece03ad08a84edceec4ede5d06ce4a65620eac876e8fb6591ae69d08028f400"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/molecule.py",
+        "sha256": "acdf922475ef32b0432a85822f31d891c20749d5e3141db0c088ae71e0b440af"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/pipeline.py",
+        "sha256": "d4ec56eb4b78f1a57fe6027dad2edc5181500c2b03c9fbfde07734451b16730f"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/public_data.py",
+        "sha256": "8b3aff39fdfdf8f73ed14b57daa7f10bb454bb592205510717d9111687dc6e90"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/uncharacterized_official.txt",
+        "sha256": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_fixed/validation.py",
+        "sha256": "ff9d4ebafbd5ce089b3ced63bdafa437463460d60cc3dfee558ecdbab8196a65"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/__init__.py",
+        "sha256": "3318efe17eb54f2704b36b508106f3e276f830e2b244f63025e0752eb3111021"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/baseline.py",
+        "sha256": "9618486b1ac17356f62025feed9d63499871ff07d17dd46c5e2ec4c8f61fb5ce"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/core.py",
+        "sha256": "73f01c22adceaf37f9c69f861f56ae1ba27b93750de137740cedba866c48a599"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/models.py",
+        "sha256": "87afb9ed556e9c7f66e2d5e312ba1715191492cc462188470c0d846cb2d63488"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/report.py",
+        "sha256": "807c942f5d0535c3ad1176471cec3ff042959cbea14db1668768b4e3530aadc2"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/run.py",
+        "sha256": "66f0f39c37096f1836243e73077c7d412d3053f01a12514b002cc8f1e67ff6e3"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/runtime_check.py",
+        "sha256": "39643bf773d3b8e9af480fc77ca3545e7ebde52e9f6bc2e1792dfa47cd93851b"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/stress.py",
+        "sha256": "3ece19eac6bb46fe8074405b85cd7d042e0c6f3b27cb956b34760c15c131a600"
+      },
+      {
+        "path": "provenance/historical/source_rc1.zip!src/trace3d_next/train.py",
+        "sha256": "da5cfbae554e6ba61dd5d671625e75fbdb1af486b3336565739dd0e1b34b1944"
+      }
+    ],
+    "ordered_valid_and_test_ids_equal_TRACE_prediction_ids": true,
+    "actual_seeds": [
+      42
+    ],
+    "trace_contract_seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "split_sizes": {
+      "valid": 1000,
+      "test": 1000
+    },
+    "recorded_identity_environment": {
+      "cuda_available": true,
+      "cuda_runtime": "12.6",
+      "gpu_name": "Tesla T4",
+      "networkx": "3.7",
+      "numpy": "2.3.5",
+      "python": "3.13.16",
+      "rdkit": "2026.09.2",
+      "sklearn": "1.8.0",
+      "torch": "2.9.1+cu126",
+      "torch_geometric": "2.8.1",
+      "xgboost": "2.1.4"
+    },
+    "environment_scope": "Environment recorded when the run identity was created; per-fit/resume hardware is not independently checked.",
+    "geometry_coordinates_in_this_record": false,
+    "reconstructed_external_trace_input_receipt_sha256": "be4264b503cec0c3f57515aad74c1883ddf83399aa476f2262d0f2286b2f4314",
+    "completion_file": "provenance/historical/reference/results/visnet/visnet_completed.json",
+    "completion_file_sha256": "156330f0b1c6b713111f4c473f8f718bb8d000ca0d71dabf4f1256dd710f81bd",
+    "metric_csvs_verified": [
+      {
+        "target": "mu",
+        "file": "provenance/historical/reference/results/visnet/targets/mu/training/metrics.csv",
+        "sha256": "04af8509e8820269b27e7ba55f3e8c2a32a452f5b85ca60b82613816d107e174",
+        "size": 251,
+        "single_seed": 42
+      },
+      {
+        "target": "alpha",
+        "file": "provenance/historical/reference/results/visnet/targets/alpha/training/metrics.csv",
+        "sha256": "bea822580bc8b5d3b2879d560989cb239393a35cab82822a12c7864f0116644a",
+        "size": 263,
+        "single_seed": 42
+      },
+      {
+        "target": "gap",
+        "file": "provenance/historical/reference/results/visnet/targets/gap/training/metrics.csv",
+        "sha256": "3865f780ca381b61255cd2c4e372d8deb474a3616655fe1bcb18c9f4970e962a",
+        "size": 248,
+        "single_seed": 42
+      },
+      {
+        "target": "U0",
+        "file": "provenance/historical/reference/results/visnet/targets/U0/training/metrics.csv",
+        "sha256": "e2f98297c21e1a8ce9368b10b812a135795ed72e77d31aac49fdd4dc9b1c808f",
+        "size": 245,
+        "single_seed": 42
+      },
+      {
+        "target": "Cv",
+        "file": "provenance/historical/reference/results/visnet/targets/Cv/training/metrics.csv",
+        "sha256": "266c3938b402d905193d877173230ab6af8133b12c52282ccab99092a3ab64f9",
+        "size": 271,
+        "single_seed": 42
+      }
+    ],
+    "raw_prediction_arrays_supplied": false,
+    "test_metrics_recomputed_from_prediction_arrays": false,
+    "single_seed_standard_deviations": "missing, not zero",
+    "model_sizes": "not supplied in the recovered metrics/completion records"
+  },
+  "verification_limits": [
+    "External comparator raw predictions and full run_identity files are not included; external metric verification is reaggregation of the recorded per-seed scores.",
+    "ViSNet CSV hashes and metadata are verified; its raw prediction arrays are not included, so its scores are not recalculated from predictions.",
+    "Matching feature-completion hashes link external prediction and stress records; they do not independently recompute the external features."
+  ],
+  "gima": {
+    "evaluation_count": 75,
+    "summary_count": 15,
+    "calculated_from_original_unit_seed_predictions": true,
+    "ensemble_prediction_is_not_the_reported_primary_metric": true,
+    "max_absolute_seed_metric_difference": 0.0,
+    "max_absolute_summary_difference": 0.0,
+    "files_verified_against_return_inventory": [
+      {
+        "target": "mu",
+        "family": "xgboost",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/mu/training/summary.json",
+        "summary_sha256": "3a5ea44f4f2b499bafa13fd1a5b89ee8c4e30d269ec8e65609b1fa12d38847fd",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/mu/training/xgboost/predictions.npz",
+        "predictions_sha256": "0c0f8d37a37cd0ad06bb9f3a7f468b2092ba270479b50934b3ffebc46c1a51b5"
+      },
+      {
+        "target": "mu",
+        "family": "residual_flat",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/mu/training/summary.json",
+        "summary_sha256": "3a5ea44f4f2b499bafa13fd1a5b89ee8c4e30d269ec8e65609b1fa12d38847fd",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/mu/training/residual_flat/predictions.npz",
+        "predictions_sha256": "240d4ea072c3d5cd7319704fc7a60d1b37858b50569677c4c287f471bda8c3b6"
+      },
+      {
+        "target": "mu",
+        "family": "residual_block",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/mu/training/summary.json",
+        "summary_sha256": "3a5ea44f4f2b499bafa13fd1a5b89ee8c4e30d269ec8e65609b1fa12d38847fd",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/mu/training/residual_block/predictions.npz",
+        "predictions_sha256": "94d4d84293b829a300f43037d4474bb81a4fb6f85313d47ea83a39da68e15947"
+      },
+      {
+        "target": "alpha",
+        "family": "xgboost",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/alpha/training/summary.json",
+        "summary_sha256": "f89dbb1e73c43f98a0e53b2501fa191a14eed56ba7ca57e2d050520de93f47f8",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/alpha/training/xgboost/predictions.npz",
+        "predictions_sha256": "0e9d1994b16a09cdee54179cc03b9ba458c7958eb15a931f96f74b9cf56f5919"
+      },
+      {
+        "target": "alpha",
+        "family": "residual_flat",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/alpha/training/summary.json",
+        "summary_sha256": "f89dbb1e73c43f98a0e53b2501fa191a14eed56ba7ca57e2d050520de93f47f8",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/alpha/training/residual_flat/predictions.npz",
+        "predictions_sha256": "cfb7ba3fed2c201324af5c75e9824b8598bef4bf6f79629cd4e4f2c69e8822f6"
+      },
+      {
+        "target": "alpha",
+        "family": "residual_block",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/alpha/training/summary.json",
+        "summary_sha256": "f89dbb1e73c43f98a0e53b2501fa191a14eed56ba7ca57e2d050520de93f47f8",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/alpha/training/residual_block/predictions.npz",
+        "predictions_sha256": "845def39a8f4335824a38944614470cc939166d25be47db3c7205cb7b4d1721d"
+      },
+      {
+        "target": "gap",
+        "family": "xgboost",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/gap/training/summary.json",
+        "summary_sha256": "892b56c84ad26c84fabd4aa631a476ae205b30cfc85f09dad07ffd5b95654f93",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/gap/training/xgboost/predictions.npz",
+        "predictions_sha256": "c01edb1cca4e1335ea157aadfc88187500790e8c9366dd93afffb35c3721fe8b"
+      },
+      {
+        "target": "gap",
+        "family": "residual_flat",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/gap/training/summary.json",
+        "summary_sha256": "892b56c84ad26c84fabd4aa631a476ae205b30cfc85f09dad07ffd5b95654f93",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/gap/training/residual_flat/predictions.npz",
+        "predictions_sha256": "fd450825afae87cb67d32778a78915581ccc4a57f8f90d8a0ebfb044ecf4324e"
+      },
+      {
+        "target": "gap",
+        "family": "residual_block",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/gap/training/summary.json",
+        "summary_sha256": "892b56c84ad26c84fabd4aa631a476ae205b30cfc85f09dad07ffd5b95654f93",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/gap/training/residual_block/predictions.npz",
+        "predictions_sha256": "2a5f96d2f723bf2427b196b127ac5ba665af045d1f402b698b4bf7243abcb723"
+      },
+      {
+        "target": "U0",
+        "family": "xgboost",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/U0/training/summary.json",
+        "summary_sha256": "48edf75572a7ee6d5fcd525240e67729656277f7f833bc00dab5592dc20bab0e",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/U0/training/xgboost/predictions.npz",
+        "predictions_sha256": "e9684431e309c97dd398fd9b3fa36ae97192b7e9e2f056cb886e212cb2231b92"
+      },
+      {
+        "target": "U0",
+        "family": "residual_flat",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/U0/training/summary.json",
+        "summary_sha256": "48edf75572a7ee6d5fcd525240e67729656277f7f833bc00dab5592dc20bab0e",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/U0/training/residual_flat/predictions.npz",
+        "predictions_sha256": "ca10e6c9820cad04c7da193df39adf5dc2fb16733b450532a5fe5e6d15a935c5"
+      },
+      {
+        "target": "U0",
+        "family": "residual_block",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/U0/training/summary.json",
+        "summary_sha256": "48edf75572a7ee6d5fcd525240e67729656277f7f833bc00dab5592dc20bab0e",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/U0/training/residual_block/predictions.npz",
+        "predictions_sha256": "a13e8a4af189186e13b7f95b65b54fc3835f875aee670c5cb51aa885ecc7ec0b"
+      },
+      {
+        "target": "Cv",
+        "family": "xgboost",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/Cv/training/summary.json",
+        "summary_sha256": "47667f0f364c0859f118aa68e256c04f2d3fc715d1b11b22adadbff0a024e0a3",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/Cv/training/xgboost/predictions.npz",
+        "predictions_sha256": "dba6eec841685273da52fe70ff3870ceaa01f05d3b9ccd67b43b828d878421ce"
+      },
+      {
+        "target": "Cv",
+        "family": "residual_flat",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/Cv/training/summary.json",
+        "summary_sha256": "47667f0f364c0859f118aa68e256c04f2d3fc715d1b11b22adadbff0a024e0a3",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/Cv/training/residual_flat/predictions.npz",
+        "predictions_sha256": "3dedc031971e71af9a9e98636220755ebf497daef491878e01f4045e55233ce1"
+      },
+      {
+        "target": "Cv",
+        "family": "residual_block",
+        "seeds": [
+          11,
+          22,
+          33,
+          42,
+          55
+        ],
+        "summary_file": "provenance/historical/reference/results/paper5/targets/Cv/training/summary.json",
+        "summary_sha256": "47667f0f364c0859f118aa68e256c04f2d3fc715d1b11b22adadbff0a024e0a3",
+        "predictions_file": "provenance/historical/reference/results/paper5/targets/Cv/training/residual_block/predictions.npz",
+        "predictions_sha256": "61402f902f5f415eb9e33c0f90aa3eafe4ee0a6eb121f486d1c36706c74a4e4d"
+      }
+    ]
+  },
+  "historical_evidence_preserved": true,
+  "current_model_training_performed": false
+}

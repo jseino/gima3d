@@ -1,0 +1,2501 @@
+{
+  "status": "passed",
+  "identity_sha256": "f191d1cd96c075b69eff3b59bc4d22a443e1f1e001b98f95bd92bef234003554",
+  "family": "residual_block",
+  "full_model_metrics": {
+    "family": "residual_block",
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "n_seeds": 5,
+    "valid_nmse": 0.02572350863207776,
+    "test_nmse": 0.019611566920373493,
+    "valid_metrics": [
+      {
+        "target": "gap",
+        "unit": "meV",
+        "n": 1000,
+        "mae": 108.175910615987,
+        "rmse": 215.0013673262619,
+        "r2": 0.9754643238979299
+      }
+    ],
+    "test_metrics": [
+      {
+        "target": "gap",
+        "unit": "meV",
+        "n": 1000,
+        "mae": 114.15650801843502,
+        "rmse": 187.729382916117,
+        "r2": 0.9806298509204723
+      }
+    ],
+    "seed_test_metrics": [
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 124.09396442961207,
+          "rmse": 205.59258881839816,
+          "r2": 0.9767681728148002
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 124.7665120314066,
+          "rmse": 190.765614906401,
+          "r2": 0.97999821974983
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 139.7161544797938,
+          "rmse": 213.42698119323413,
+          "r2": 0.9749638755793338
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 141.1467935982193,
+          "rmse": 217.56657176776903,
+          "r2": 0.9739832648940291
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 122.64736010624944,
+          "rmse": 200.6135130410573,
+          "r2": 0.977879811461576
+        }
+      ]
+    ],
+    "seed_valid_metrics": [
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 114.41521277258194,
+          "rmse": 227.2511404280099,
+          "r2": 0.972588820171051
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 123.31226937415771,
+          "rmse": 230.2419967651406,
+          "r2": 0.9718625541557591
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 134.71189314323317,
+          "rmse": 223.15317651335903,
+          "r2": 0.9735685047237939
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 135.93431211581094,
+          "rmse": 240.4160979322078,
+          "r2": 0.9693208958173538
+        }
+      ],
+      [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 123.80073430667818,
+          "rmse": 241.16291774317355,
+          "r2": 0.9691299988756231
+        }
+      ]
+    ],
+    "seed_metric_summary": {
+      "valid": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "mae_mean": 126.43488434249238,
+          "mae_sd": 8.943013725923123,
+          "rmse_mean": 232.44506587637815,
+          "rmse_sd": 8.02664120621347,
+          "r2_mean": 0.9712941547487162,
+          "r2_sd": 0.0019842647066417576
+        }
+      ],
+      "test": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "mae_mean": 130.47415692905625,
+          "mae_sd": 9.13595243136876,
+          "rmse_mean": 205.5930539453719,
+          "rmse_sd": 10.599343393066192,
+          "r2_mean": 0.9767186688999138,
+          "r2_sd": 0.002380540439513735
+        }
+      ]
+    },
+    "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+    "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+    "parameter_counts": [
+      6913994,
+      6913994,
+      6913994,
+      6913994,
+      6913994
+    ],
+    "model_metadata": [
+      {
+        "best_epoch": 42,
+        "epochs_run": 122,
+        "valid_nmse": 0.028738222712484853,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5248900055885315,
+          "global": 0.4826990067958832,
+          "fixed_polarity": 0.4848317801952362,
+          "bond_polarity": 0.49975401163101196,
+          "graph3d": 0.4919142723083496,
+          "angles": 0.5128442049026489,
+          "polar_joint3": 0.5103429555892944,
+          "torsion_even_odd": 0.5265804529190063,
+          "gasteiger": 0.48997074365615845
+        }
+      },
+      {
+        "best_epoch": 15,
+        "epochs_run": 95,
+        "valid_nmse": 0.029499648837721913,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5084731578826904,
+          "global": 0.4896388351917267,
+          "fixed_polarity": 0.49226874113082886,
+          "bond_polarity": 0.5029533505439758,
+          "graph3d": 0.4939669370651245,
+          "angles": 0.5089045763015747,
+          "polar_joint3": 0.5070613026618958,
+          "torsion_even_odd": 0.5129706859588623,
+          "gasteiger": 0.4939563572406769
+        }
+      },
+      {
+        "best_epoch": 10,
+        "epochs_run": 90,
+        "valid_nmse": 0.027711109078045595,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5052616000175476,
+          "global": 0.4916219413280487,
+          "fixed_polarity": 0.4906671643257141,
+          "bond_polarity": 0.5026372075080872,
+          "graph3d": 0.492815226316452,
+          "angles": 0.5093340277671814,
+          "polar_joint3": 0.5060189366340637,
+          "torsion_even_odd": 0.5073570609092712,
+          "gasteiger": 0.4961415231227875
+        }
+      },
+      {
+        "best_epoch": 10,
+        "epochs_run": 90,
+        "valid_nmse": 0.03216435596936893,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5057125091552734,
+          "global": 0.4904986619949341,
+          "fixed_polarity": 0.491845041513443,
+          "bond_polarity": 0.5006423592567444,
+          "graph3d": 0.49245935678482056,
+          "angles": 0.5076090097427368,
+          "polar_joint3": 0.5077643394470215,
+          "torsion_even_odd": 0.5066887736320496,
+          "gasteiger": 0.496859610080719
+        }
+      },
+      {
+        "best_epoch": 17,
+        "epochs_run": 97,
+        "valid_nmse": 0.032364494179485136,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5112186074256897,
+          "global": 0.4874228537082672,
+          "fixed_polarity": 0.48899513483047485,
+          "bond_polarity": 0.5013546943664551,
+          "graph3d": 0.4933754503726959,
+          "angles": 0.5076597929000854,
+          "polar_joint3": 0.5092283487319946,
+          "torsion_even_odd": 0.5129382014274597,
+          "gasteiger": 0.49326634407043457
+        }
+      }
+    ],
+    "predictions_file": "residual_block/predictions.npz"
+  },
+  "ablations": [
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.023279548957451004,
+      "test_nmse": 0.0205556329769297,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 110.08232707567532,
+          "rmse": 204.53300570822432,
+          "r2": 0.9777954289818593
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 112.41812252404523,
+          "rmse": 192.1947552773192,
+          "r2": 0.9796974063488222,
+          "delta_mae_from_full": -1.7383854943897887,
+          "delta_rmse_from_full": 4.465372361202185
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.97654762596078,
+            "rmse": 212.5253688939473,
+            "r2": 0.9751749566576979
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 128.87360446583244,
+            "rmse": 235.87240579133226,
+            "r2": 0.9694210385528497
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 131.74010214070825,
+            "rmse": 206.59619229348812,
+            "r2": 0.9765408061550886
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 133.18526014504735,
+            "rmse": 213.37841883982853,
+            "r2": 0.9749752675298221
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 139.31982201893018,
+            "rmse": 205.19038280651378,
+            "r2": 0.9768589819308404
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 121.72649383839972,
+            "rmse": 197.6192907851504,
+            "r2": 0.9792711953447938
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 123.65239129317567,
+            "rmse": 233.40506114141738,
+            "r2": 0.9710841392826237
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 133.56911786104837,
+            "rmse": 225.41319352829117,
+            "r2": 0.9730304158582864
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.9099086783212,
+            "rmse": 244.6187240261678,
+            "r2": 0.9682389406691979
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.61802542658558,
+            "rmse": 245.3856725302923,
+            "r2": 0.9680394687493724
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 130.0951874195061,
+            "mae_sd": 6.854297372137084,
+            "rmse_mean": 229.28838840226382,
+            "rmse_sd": 19.551455318433646,
+            "r2_mean": 0.9719328319808549,
+            "r2_sd": 0.004598359946758838
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 131.81906727929578,
+            "mae_sd": 5.023565148099299,
+            "rmse_mean": 214.71255372502202,
+            "rmse_sd": 12.35769087182029,
+            "r2_mean": 0.9745942101652597,
+            "r2_sd": 0.0030067674848914296
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "base_even",
+      "n_features": 1356,
+      "n_removed": 1400,
+      "parameter_counts": [
+        6791433,
+        6791433,
+        6791433,
+        6791433,
+        6791433
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 1.8825831963487047,
+            "delta_rmse": 6.932780075549147,
+            "delta_r2": -0.001593216157102284
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 4.107092434425837,
+            "delta_rmse": 45.10679088493126,
+            "delta_r2": -0.010577181196980368
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -7.976052339085555,
+            "delta_rmse": -6.830788899746011,
+            "delta_r2": 0.001576930575754809
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -7.961533453171938,
+            "delta_rmse": -4.188152927940507,
+            "delta_r2": 0.0009920026357930212
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 16.672461912680745,
+            "delta_rmse": 4.576869765456479,
+            "delta_r2": -0.0010208295307355675
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": 1.3449103502395587,
+          "delta_mae_sd": 10.202240202239691,
+          "delta_rmse_mean": 9.119499779650074,
+          "delta_rmse_sd": 20.928495413839,
+          "delta_r2_mean": -0.0021244587346540777,
+          "delta_r2_sd": 0.004908190792485539
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.02435126635240403,
+      "test_nmse": 0.018634255380090673,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 108.7983165673391,
+          "rmse": 209.18806148388063,
+          "r2": 0.9767732001845818
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 113.3401454708353,
+          "rmse": 182.99201040756168,
+          "r2": 0.9815951316633722,
+          "delta_mae_from_full": -0.8163625475997236,
+          "delta_rmse_from_full": -4.737372508555325
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.3468795743627,
+            "rmse": 204.6909540779043,
+            "r2": 0.9769714942619298
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 124.85186332965313,
+            "rmse": 199.02865195758483,
+            "r2": 0.9782279330547784
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 124.56832065396684,
+            "rmse": 191.13320699385685,
+            "r2": 0.9799210613999537
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 142.25970997358013,
+            "rmse": 211.109367573878,
+            "r2": 0.9755046602504883
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 119.04187097168851,
+            "rmse": 198.87249109104886,
+            "r2": 0.9782620850322263
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 126.78544830636574,
+            "rmse": 237.11913794641643,
+            "r2": 0.9701565655733526
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.42371356050933,
+            "rmse": 232.6166372182209,
+            "r2": 0.9712791603450388
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.22920517528827,
+            "rmse": 222.6285252858811,
+            "r2": 0.9736926438022869
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 134.88097174864816,
+            "rmse": 213.28447394463535,
+            "r2": 0.9758546185763908
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.01821378194005,
+            "rmse": 227.10356907971055,
+            "r2": 0.9726244089153981
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 126.46751051455033,
+            "mae_sd": 5.36432090102977,
+            "rmse_mean": 226.55046869497286,
+            "rmse_sd": 9.221840206197346,
+            "r2_mean": 0.9727214794424934,
+            "r2_sd": 0.0022038722324760522
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 129.21372890065027,
+            "mae_sd": 9.379306239089466,
+            "rmse_mean": 200.96693433885457,
+            "rmse_sd": 7.442833794115574,
+            "r2_mean": 0.9777774467998753,
+            "r2_sd": 0.001646816157641584
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "global",
+      "n_features": 2711,
+      "n_removed": 45,
+      "parameter_counts": [
+        6878153,
+        6878153,
+        6878153,
+        6878153,
+        6878153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 11.25291514475063,
+            "delta_rmse": -0.9016347404938472,
+            "delta_r2": 0.00020332144712953415
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 0.08535129824652188,
+            "delta_rmse": 8.26303705118383,
+            "delta_r2": -0.0017702866950516372
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -15.147833825826964,
+            "delta_rmse": -22.29377419937728,
+            "delta_r2": 0.0049571858206198804
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 1.1129163753608395,
+            "delta_rmse": -6.4572041938910445,
+            "delta_r2": 0.001521395356459232
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -3.6054891345609263,
+            "delta_rmse": -1.7410219500084452,
+            "delta_r2": 0.00038227357065034884
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -1.2604280284059797,
+          "delta_mae_sd": 9.518232430419582,
+          "delta_rmse_mean": -4.626119606517358,
+          "delta_rmse_sd": 11.22302126134398,
+          "delta_r2_mean": 0.0010587778999614716,
+          "delta_r2_sd": 0.0024801547108967746
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.028086286504847468,
+      "test_nmse": 0.018615009504530492,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 103.98280641643575,
+          "rmse": 224.65872028432204,
+          "r2": 0.9732106517755825
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 104.95932847145863,
+          "rmse": 182.89748672114095,
+          "r2": 0.9816141406538017,
+          "delta_mae_from_full": -9.197179546976386,
+          "delta_rmse_from_full": -4.8318961949760535
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 123.68526967790055,
+            "rmse": 188.25890170216672,
+            "r2": 0.9805204240085315
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 123.15188130673337,
+            "rmse": 188.35618242008914,
+            "r2": 0.9805002870936018
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 115.42374679055888,
+            "rmse": 192.69296096733288,
+            "r2": 0.9795920134882987
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.78091186567238,
+            "rmse": 230.85496255930929,
+            "r2": 0.9707081441939288
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 112.93341705810974,
+            "rmse": 209.302818094361,
+            "r2": 0.9759220998206569
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.8300805450565,
+            "rmse": 239.0716969123258,
+            "r2": 0.9696630500967924
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 121.50968211772631,
+            "rmse": 226.7433616653462,
+            "r2": 0.9727111805216347
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 117.28278088202221,
+            "rmse": 235.67699693366077,
+            "r2": 0.9705184727801455
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 134.30048075682666,
+            "rmse": 268.1699187460799,
+            "r2": 0.9618288093423355
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 111.67644570050709,
+            "rmse": 241.89523699866774,
+            "r2": 0.9689422335227743
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 121.11989400042776,
+            "mae_sd": 8.334655762762102,
+            "rmse_mean": 242.31144225121608,
+            "rmse_sd": 15.537945336403903,
+            "r2_mean": 0.9687327492527364,
+            "r2_sd": 0.004110670671677599
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 122.19504533979497,
+            "mae_sd": 8.935047780726524,
+            "rmse_mean": 201.8931651486518,
+            "rmse_sd": 18.35398774198229,
+            "r2_mean": 0.9774485937210036,
+            "r2_sd": 0.004216250274515353
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "fixed_polarity",
+      "n_features": 2720,
+      "n_removed": 36,
+      "parameter_counts": [
+        6878729,
+        6878729,
+        6878729,
+        6878729,
+        6878729
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -0.40869475171152203,
+            "delta_rmse": -17.33368711623143,
+            "delta_r2": 0.0037522511937312375
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -1.6146307246732334,
+            "delta_rmse": -2.4094324863118572,
+            "delta_r2": 0.0005020673437717837
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -24.29240768923492,
+            "delta_rmse": -20.734020225901247,
+            "delta_r2": 0.00462813790896488
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -5.36588173254691,
+            "delta_rmse": 13.288390791540252,
+            "delta_r2": -0.003275120700100276
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -9.713943048139697,
+            "delta_rmse": 8.689305053303684,
+            "delta_r2": -0.0019577116409190687
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -8.279111589261257,
+          "delta_mae_sd": 9.660875580014956,
+          "delta_rmse_mean": -3.6998887967201197,
+          "delta_rmse_sd": 15.16411170556299,
+          "delta_r2_mean": 0.0007299248210897114,
+          "delta_r2_sd": 0.003451312083466898
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.024391700078958623,
+      "test_nmse": 0.01709908884814385,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 104.2879752484303,
+          "rmse": 209.36166086120912,
+          "r2": 0.97673463363308
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 107.01450005854815,
+          "rmse": 175.29219951377314,
+          "r2": 0.9831114004183529,
+          "delta_mae_from_full": -7.142007959886868,
+          "delta_rmse_from_full": -12.437183402343862
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 129.14199031112653,
+            "rmse": 200.23081364316485,
+            "r2": 0.9779641259051387
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.35023874667465,
+            "rmse": 185.75775893322398,
+            "r2": 0.9810345835374629
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 131.16120378910648,
+            "rmse": 198.76777673159697,
+            "r2": 0.9782849707773074
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 105.05387541092072,
+            "rmse": 172.9650391007353,
+            "r2": 0.9835568462822566
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 123.93028159325375,
+            "rmse": 192.86055136251588,
+            "r2": 0.9795564992710606
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.97435792887511,
+            "rmse": 213.06149233677075,
+            "r2": 0.975905078523068
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 116.74917700813602,
+            "rmse": 219.26163302230705,
+            "r2": 0.9744823383417225
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 130.36479096852673,
+            "rmse": 235.9187103314921,
+            "r2": 0.9704579684924074
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 107.36265930905569,
+            "rmse": 224.25694952838072,
+            "r2": 0.9733063841153223
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 122.61265640528804,
+            "rmse": 235.3329706613627,
+            "r2": 0.9706044804721443
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 120.61272832397633,
+            "mae_sd": 8.921054700035095,
+            "rmse_mean": 225.56635117606265,
+            "rmse_sd": 10.004919971163073,
+            "r2_mean": 0.9729512499889328,
+            "r2_sd": 0.002393701870883745
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 121.92751797021643,
+            "mae_sd": 10.350461946905819,
+            "rmse_mean": 190.11638795424741,
+            "rmse_sd": 11.156220036850979,
+            "r2_mean": 0.9800794051546452,
+            "r2_sd": 0.002289803165124536
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "bond_polarity",
+      "n_features": 2563,
+      "n_removed": 193,
+      "parameter_counts": [
+        6868681,
+        6868681,
+        6868681,
+        6868681,
+        6868681
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 5.048025881514462,
+            "delta_rmse": -5.361775175233305,
+            "delta_r2": 0.0011959530903384863
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -4.4162732847319575,
+            "delta_rmse": -5.007855973177016,
+            "delta_r2": 0.0010363637876328324
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -8.55495069068732,
+            "delta_rmse": -14.65920446163716,
+            "delta_r2": 0.0033210951979735226
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -36.092918187298565,
+            "delta_rmse": -44.60153266703372,
+            "delta_r2": 0.009573581388227503
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 1.282921487004316,
+            "delta_rmse": -7.752961678541425,
+            "delta_r2": 0.0016766878094846005
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -8.546638958839813,
+          "delta_mae_sd": 16.258018480883678,
+          "delta_rmse_mean": -15.476665991124525,
+          "delta_rmse_sd": 16.736850883299187,
+          "delta_r2_mean": 0.003360736254731389,
+          "delta_r2_sd": 0.003589081663419284
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.02600793796089194,
+      "test_nmse": 0.01889355641046658,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 108.31783018759545,
+          "rmse": 216.1867542897633,
+          "r2": 0.9751930284410035
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 109.84157251754405,
+          "rmse": 184.2608046448631,
+          "r2": 0.9813390226937312,
+          "delta_mae_from_full": -4.314935500890968,
+          "delta_rmse_from_full": -3.4685782712539037
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 110.22598801109454,
+            "rmse": 184.17554102775023,
+            "r2": 0.9813562888106245
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 117.89545084496312,
+            "rmse": 199.77457032161567,
+            "r2": 0.9780644328066536
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 139.8869628859285,
+            "rmse": 212.77458035911775,
+            "r2": 0.9751167018453758
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 142.58667945595863,
+            "rmse": 223.91355552162455,
+            "r2": 0.9724431716923002
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 124.5686857282857,
+            "rmse": 192.23062046990114,
+            "r2": 0.9796898283650184
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 108.30592233477297,
+            "rmse": 209.54026898629203,
+            "r2": 0.9766949209565118
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.03808435237032,
+            "rmse": 230.50556374275612,
+            "r2": 0.9717980972242407
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 134.39641797023364,
+            "rmse": 231.988854815474,
+            "r2": 0.9714339739284614
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 137.21035267740186,
+            "rmse": 264.8854559749249,
+            "r2": 0.9627581014661533
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 127.8677533013139,
+            "rmse": 227.23278832793576,
+            "r2": 0.9725932472766922
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 125.56370612721852,
+            "mae_sd": 11.697578864583118,
+            "rmse_mean": 232.83058636947658,
+            "rmse_sd": 20.046216191400113,
+            "r2_mean": 0.9710556681704118,
+            "r2_sd": 0.005091886950133738
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 127.03275338524611,
+            "mae_sd": 13.956939202177754,
+            "rmse_mean": 202.57377354000187,
+            "rmse_sd": 15.911898601740932,
+            "r2_mean": 0.9773340847039945,
+            "r2_sd": 0.0035741740043176394
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "graph3d",
+      "n_features": 2585,
+      "n_removed": 171,
+      "parameter_counts": [
+        6870089,
+        6870089,
+        6870089,
+        6870089,
+        6870089
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -13.867976418517529,
+            "delta_rmse": -21.417047790647928,
+            "delta_r2": 0.004588115995824316
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -6.871061186443484,
+            "delta_rmse": 9.008955415214672,
+            "delta_r2": -0.0019337869431764743
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 0.17080840613471082,
+            "delta_rmse": -0.6524008341163778,
+            "delta_r2": 0.00015282626604196103
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 1.4398858577393412,
+            "delta_rmse": 6.346983753855511,
+            "delta_r2": -0.001540093201728876
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 1.9213256220362638,
+            "delta_rmse": -8.382892571156162,
+            "delta_r2": 0.0018100169034424018
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -3.4414035438101394,
+          "delta_mae_sd": 6.8211050966188855,
+          "delta_rmse_mean": -3.019280405370057,
+          "delta_rmse_sd": 12.300951796391324,
+          "delta_r2_mean": 0.0006154158040806657,
+          "delta_r2_sd": 0.002672454929532421
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0387764501705331,
+      "test_nmse": 0.023538895786254135,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 104.99940379991598,
+          "rmse": 263.97338564444965,
+          "r2": 0.9630141272379082
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 108.49728451821382,
+          "rmse": 205.6691477079979,
+          "r2": 0.9767508673850437,
+          "delta_mae_from_full": -5.659223500221202,
+          "delta_rmse_from_full": 17.93976479188089
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.6259605941994,
+            "rmse": 217.0556555942954,
+            "r2": 0.9741053127183923
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 114.1847973637388,
+            "rmse": 218.0401011044672,
+            "r2": 0.9738698918331277
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.3380859467621,
+            "rmse": 226.20607345969447,
+            "r2": 0.9718760070445032
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.48248324932646,
+            "rmse": 202.71504500486142,
+            "r2": 0.9774139428700493
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 129.05341133495804,
+            "rmse": 224.33480725361403,
+            "r2": 0.9723393880592549
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 114.22858496428411,
+            "rmse": 272.522292275528,
+            "r2": 0.9605797247255932
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 116.61291236805306,
+            "rmse": 286.38267344129235,
+            "r2": 0.9564679555352249
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 115.40084826913994,
+            "rmse": 261.43742978309916,
+            "r2": 0.9637213500891058
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.6694377096461,
+            "rmse": 271.05193952462344,
+            "r2": 0.9610039494588751
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.19229452327096,
+            "rmse": 277.21054196592837,
+            "r2": 0.9592117502415457
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 120.42081556687883,
+            "mae_sd": 8.606717170424442,
+            "rmse_mean": 273.7209753980943,
+            "rmse_sd": 9.10963444335634,
+            "r2_mean": 0.960196946010069,
+            "r2_sd": 0.002650244275890831
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 121.93694769779695,
+            "mae_sd": 5.615642993173433,
+            "rmse_mean": 217.67033648338648,
+            "rmse_sd": 9.239173096846786,
+            "r2_mean": 0.9739209085050655,
+            "r2_sd": 0.0021748980202295288
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "angles",
+      "n_features": 2536,
+      "n_removed": 220,
+      "parameter_counts": [
+        6866953,
+        6866953,
+        6866953,
+        6866953,
+        6866953
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -3.4680038354126737,
+            "delta_rmse": 11.463066775897232,
+            "delta_r2": -0.0026628600964079263
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -10.58171466766781,
+            "delta_rmse": 27.2744861980662,
+            "delta_r2": -0.00612832791670237
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -14.378068533031694,
+            "delta_rmse": 12.779092266460339,
+            "delta_r2": -0.0030878685348306734
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -20.664310348892826,
+            "delta_rmse": -14.85152676290761,
+            "delta_r2": 0.0034306779760202577
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 6.4060512287086055,
+            "delta_rmse": 23.721294212556728,
+            "delta_r2": -0.005540423402321082
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -8.537209231259279,
+          "delta_mae_sd": 10.420653745082816,
+          "delta_rmse_mean": 12.077282538014577,
+          "delta_rmse_sd": 16.527012549344544,
+          "delta_r2_mean": -0.0027977603948483587,
+          "delta_r2_sd": 0.0037917900045130373
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.030269820116443958,
+      "test_nmse": 0.01856225123505159,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 113.08981706194389,
+          "rmse": 233.2281893508943,
+          "r2": 0.9711279469208687
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 114.82764477257345,
+          "rmse": 182.63811988209898,
+          "r2": 0.9816662496365344,
+          "delta_mae_from_full": 0.6711367541384305,
+          "delta_rmse_from_full": -5.091263034018027
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 132.5757952216774,
+            "rmse": 204.56735921440796,
+            "r2": 0.9769992956442586
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 139.48639189688987,
+            "rmse": 209.793215741185,
+            "r2": 0.9758091383373642
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 133.4121816241982,
+            "rmse": 201.0421835504651,
+            "r2": 0.9777851777233549
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.74192037954766,
+            "rmse": 187.26787284015705,
+            "r2": 0.9807249722112263
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 128.54347340501172,
+            "rmse": 194.0921694578456,
+            "r2": 0.97929455890879
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 122.89163445394219,
+            "rmse": 258.2688967199315,
+            "r2": 0.9645953911449942
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 141.1042177917441,
+            "rmse": 266.2078876632846,
+            "r2": 0.9623853153822822
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 131.73056943139062,
+            "rmse": 233.62538932957165,
+            "r2": 0.9710295219046857
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 128.47761520483485,
+            "rmse": 259.5190887345704,
+            "r2": 0.9642517981700456
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 128.4361677954243,
+            "rmse": 219.31934310219316,
+            "r2": 0.9744689039795723
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 130.5280409354672,
+            "mae_sd": 6.711864020909252,
+            "rmse_mean": 247.3881211099103,
+            "rmse_sd": 19.981268424537888,
+            "r2_mean": 0.967346186116316,
+            "r2_sd": 0.005149087794588032
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 130.95195250546496,
+            "mae_sd": 6.920472812589246,
+            "rmse_mean": 199.35256016081212,
+            "rmse_sd": 8.842618719899606,
+            "r2_mean": 0.9781226285649988,
+            "r2_sd": 0.0019283153358868313
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "polar_joint3",
+      "n_features": 2496,
+      "n_removed": 260,
+      "parameter_counts": [
+        6864393,
+        6864393,
+        6864393,
+        6864393,
+        6864393
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 8.481830792065324,
+            "delta_rmse": -1.0252296039901978,
+            "delta_r2": 0.00023112282945836338
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 14.719879865483264,
+            "delta_rmse": 19.02760083478401,
+            "delta_r2": -0.004189081412465878
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -6.303972855595589,
+            "delta_rmse": -12.38479764276903,
+            "delta_r2": 0.0028213021440210984
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -20.404873218671625,
+            "delta_rmse": -30.29869892761198,
+            "delta_r2": 0.006741707317197254
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 5.8961132987622875,
+            "delta_rmse": -6.521343583211689,
+            "delta_r2": 0.0014147474472140376
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.4777955764087324,
+          "delta_mae_sd": 13.949354381487503,
+          "delta_rmse_mean": -6.240493784559777,
+          "delta_rmse_sd": 17.904637439653964,
+          "delta_r2_mean": 0.0014039596650849751,
+          "delta_r2_sd": 0.003973606070518443
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.028512469313698687,
+      "test_nmse": 0.018299744036835305,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 108.5885212653155,
+          "rmse": 226.35679461118326,
+          "r2": 0.9728041487673147
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 108.0948019790102,
+          "rmse": 181.3420888123563,
+          "r2": 0.9819255252322092,
+          "delta_mae_from_full": -6.06170603942482,
+          "delta_rmse_from_full": -6.387294103760695
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 122.68400766119987,
+            "rmse": 196.79250387684067,
+            "r2": 0.978714416448898
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 138.79878426105697,
+            "rmse": 214.09270805075312,
+            "r2": 0.9748074453590287
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 120.473992366727,
+            "rmse": 190.14937883262968,
+            "r2": 0.980127235770869
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 117.4416476098476,
+            "rmse": 199.94412538144462,
+            "r2": 0.9780271821721964
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 115.61379701836573,
+            "rmse": 185.40597275423613,
+            "r2": 0.9811063485497209
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 117.6509635049965,
+            "rmse": 227.77198279775746,
+            "r2": 0.9724630274940778
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 140.63759396863765,
+            "rmse": 249.815877602365,
+            "r2": 0.9668750172308547
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 117.23027948597462,
+            "rmse": 224.18552193369032,
+            "r2": 0.9733233856587488
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 121.69951706768272,
+            "rmse": 274.6094044223665,
+            "r2": 0.9599736122167212
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 115.13891310845975,
+            "rmse": 221.65470181058805,
+            "r2": 0.9739222881409736
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 122.47145342715025,
+            "mae_sd": 10.42925839660479,
+            "rmse_mean": 239.60749771335344,
+            "rmse_sd": 22.525341974190916,
+            "r2_mean": 0.9693114661482751,
+            "r2_sd": 0.00592493282446023
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 123.00244578343943,
+            "mae_sd": 9.240311084031314,
+            "rmse_mean": 197.27693777918083,
+            "rmse_sd": 10.975433965198393,
+            "r2_mean": 0.9785565256601426,
+            "r2_sd": 0.002415029200328663
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "torsion_even_odd",
+      "n_features": 2336,
+      "n_removed": 420,
+      "parameter_counts": [
+        6854153,
+        6854153,
+        6854153,
+        6854153,
+        6854153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -1.4099567684122007,
+            "delta_rmse": -8.800084941557486,
+            "delta_r2": 0.0019462436340977884
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 14.03227222965036,
+            "delta_rmse": 23.32709314435212,
+            "delta_r2": -0.005190774390801289
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -19.242162113066797,
+            "delta_rmse": -23.277602360604448,
+            "delta_r2": 0.005163360191535182
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -23.705145988371683,
+            "delta_rmse": -17.622446386324413,
+            "delta_r2": 0.0040439172781673305
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -7.0335630878837065,
+            "delta_rmse": -15.207540286821171,
+            "delta_r2": 0.0032265370881449096
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": -7.471711145616806,
+          "delta_mae_sd": 15.011879159726588,
+          "delta_rmse_mean": -8.31611616619108,
+          "delta_rmse_sd": 18.435512597759306,
+          "delta_r2_mean": 0.0018378567602287843,
+          "delta_r2_sd": 0.0041008387162029605
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.02919886177168402,
+      "test_nmse": 0.02061456055923546,
+      "valid_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 110.31646768093944,
+          "rmse": 229.06518092565005,
+          "r2": 0.9721494520255183
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n": 1000,
+          "mae": 114.53402616827003,
+          "rmse": 192.47004358395859,
+          "r2": 0.9796392042470903,
+          "delta_mae_from_full": 0.3775181498350122,
+          "delta_rmse_from_full": 4.740660667841581
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 137.56047647492076,
+            "rmse": 217.26550170774422,
+            "r2": 0.9740552193340397
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 122.60474706982812,
+            "rmse": 212.8489862561009,
+            "r2": 0.9750992957450936
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 140.36629009776075,
+            "rmse": 211.5029414604552,
+            "r2": 0.9754132411643206
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 125.39427248153152,
+            "rmse": 194.82968601992548,
+            "r2": 0.9791369057834881
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 141.06849683451313,
+            "rmse": 217.3782857115364,
+            "r2": 0.9740282761174514
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 132.77314624126566,
+            "rmse": 240.77862049705772,
+            "r2": 0.9692283042401404
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 115.86999751428156,
+            "rmse": 251.65574322162118,
+            "r2": 0.9663852969942212
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 135.405114591638,
+            "rmse": 240.06131102457013,
+            "r2": 0.9694113765574053
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 127.62708620199832,
+            "rmse": 248.31815542454993,
+            "r2": 0.9672710152933327
+          }
+        ],
+        [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n": 1000,
+            "mae": 136.29351447998116,
+            "rmse": 248.77701401262252,
+            "r2": 0.9671499460039242
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 129.59377180583294,
+            "mae_sd": 8.38117700183559,
+            "rmse_mean": 245.9181688360843,
+            "rmse_sd": 5.185808320582363,
+            "r2_mean": 0.9678891878178048,
+            "r2_sd": 0.0013509806336691236
+          }
+        ],
+        "test": [
+          {
+            "target": "gap",
+            "unit": "meV",
+            "n_seeds": 5,
+            "mae_mean": 133.39885659171085,
+            "mae_sd": 8.736042558202511,
+            "rmse_mean": 210.76508023115244,
+            "rmse_sd": 9.284582089152511,
+            "r2_mean": 0.9755465876288787,
+            "r2_sd": 0.002099862197669876
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "gasteiger",
+      "n_features": 2745,
+      "n_removed": 11,
+      "parameter_counts": [
+        6880329,
+        6880329,
+        6880329,
+        6880329,
+        6880329
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 13.46651204530869,
+            "delta_rmse": 11.672912889346065,
+            "delta_r2": -0.002712953480760505
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -2.161764961578484,
+            "delta_rmse": 22.08337134969989,
+            "delta_r2": -0.00489892400473646
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 0.6501356179669529,
+            "delta_rmse": -1.9240397327789367,
+            "delta_r2": 0.0004493655849867606
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": -15.752521116687774,
+            "delta_rmse": -22.73688574784356,
+            "delta_r2": 0.005153640889459021
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "gap",
+            "unit": "meV",
+            "delta_mae": 18.42113672826369,
+            "delta_rmse": 16.76477267047909,
+            "delta_r2": -0.0038515353441246347
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "gap",
+          "unit": "meV",
+          "n_seeds": 5,
+          "delta_mae_mean": 2.924699662654615,
+          "delta_mae_sd": 13.519927052749965,
+          "delta_rmse_mean": 5.172026285780509,
+          "delta_rmse_sd": 17.971563726368046,
+          "delta_r2_mean": -0.0011720812710351637,
+          "delta_r2_sd": 0.004064694601594084
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    }
+  ],
+  "interpretation": "群を除いた再学習の差。特徴間相関があるため個別群の因果寄与や独立性を証明しない。",
+  "no_refit_of_descriptor_basis_columns_or_scaler": true
+}

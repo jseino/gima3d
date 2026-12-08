@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+outputs/
+runs/
+scratch/
+downloads/
+.env
+.env.*
+*.partial
+*.sqlite3*
+.DS_Store
+# HDAD author assets are imported locally; their redistribution terms are separate.
+src/vendor/hdad_faber2017/category-bins-*

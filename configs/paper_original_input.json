@@ -1,0 +1,120 @@
+{
+  "edition": "2.0.0",
+  "scope": "GIMA_only_paper_primary_five_independent_targets",
+  "targets": [
+    "mu",
+    "alpha",
+    "gap",
+    "U0",
+    "Cv"
+  ],
+  "models": [
+    "xgboost",
+    "residual_flat",
+    "residual_block"
+  ],
+  "seeds": [
+    11,
+    22,
+    33,
+    42,
+    55
+  ],
+  "device": "auto",
+  "ablation_family": "residual_block",
+  "nn": {
+    "max_epochs": 800,
+    "patience": 80,
+    "batch_size": 128,
+    "learning_rate": 0.00075,
+    "weight_decay": 1e-06,
+    "dropout": 0.08,
+    "depth": 6,
+    "width": 512,
+    "group_width": 64,
+    "min_delta": 1e-07,
+    "predict_batch_size": 512,
+    "checkpoint_every": 5,
+    "eta_min": 1e-07,
+    "gradient_clip": 1.0
+  },
+  "xgboost": {
+    "max_rounds": 6000,
+    "learning_rate": 0.02,
+    "max_depth": 8,
+    "subsample": 0.9,
+    "colsample_bytree": 0.85,
+    "early_stopping_rounds": 250,
+    "nthread": 2,
+    "min_child_weight": 2,
+    "reg_alpha": 0.0001,
+    "reg_lambda": 1.0
+  },
+  "stress": {
+    "enabled": true,
+    "n_background": 1500,
+    "n_local": 40,
+    "n_torsion": 150,
+    "n_mirror": 250,
+    "seed": 42,
+    "noise_levels": [
+      0,
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "stretch_levels": [
+      0,
+      0.0001,
+      0.001,
+      0.01,
+      0.05
+    ],
+    "bend_levels": [
+      0,
+      0.01,
+      0.1,
+      1,
+      5
+    ],
+    "torsion_angles_deg": [
+      -180,
+      -165,
+      -150,
+      -135,
+      -120,
+      -105,
+      -90,
+      -75,
+      -60,
+      -45,
+      -30,
+      -15,
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "prediction_responses": false
+  },
+  "protocol_notes": {
+    "paper_source": "GIMA_3D_manuscript_methods_revised_20261113.docx",
+    "xgboost_source": "revised manuscript profile; older exploratory notebook differed",
+    "primary_metric": "individual seed mean and sample SD, not ensemble score",
+    "split": "validated fixed10000 seed42 8000/1000/1000",
+    "parity_change": "2756-column fixed mapping includes100oddcolumns; scalar model output averaged over original and affine-reflected input",
+    "cross_descriptor_status": "not included in this GIMA-only next-stage notebook; old test scores cannot be transplanted to changed molecules",
+    "prior_stress_cohort_change": "same sample counts and levels, selected from the new fixed training IDs; no reuse of old rows"
+  },
+  "input_kind": "historical-paper"
+}

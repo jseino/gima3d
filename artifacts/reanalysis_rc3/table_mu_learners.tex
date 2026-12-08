@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{双極子モーメントの大きさのテストMAE（D）。}
+\label{tab:mu-learners}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrr}
+\toprule
+Representation & XGBoost & Flat residual MLP & Block residual MLP \\
+\midrule
+GIMA-3D & {\boldmath$0.2609 \pm 0.0017$} & {\boldmath$0.2134 \pm 0.0037$} & {\boldmath$0.1996 \pm 0.0066$} \\
+SOAP & $0.3307 \pm 0.0025$ & $0.2425 \pm 0.0044$ & $0.2613 \pm 0.0060$ \\
+MBTR & $0.3912 \pm 0.0029$ & $0.3098 \pm 0.0030$ & $0.3175 \pm 0.0032$ \\
+HDAD-adapted & $0.3950 \pm 0.0019$ & $0.4045 \pm 0.0142$ & $0.3827 \pm 0.0094$ \\
+MBDF & $0.4473 \pm 0.0022$ & $0.6234 \pm 0.0078$ & $0.6240 \pm 0.0092$ \\
+RDKit-All & $0.4781 \pm 0.0020$ & $0.5115 \pm 0.0115$ & $0.5264 \pm 0.0070$ \\
+RDKit-FP+2D & $0.5045 \pm 0.0011$ & $0.5745 \pm 0.0076$ & $0.5443 \pm 0.0080$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize Flat residual MLPは単一分岐型、Block residual MLPは群別分岐型を表す。同一のテスト1,000分子に対する5シードの平均 $\pm$ 標本標準偏差。太字は各学習器における最小の平均MAE。\end{minipage}
+\end{table}

@@ -1,0 +1,19 @@
+{
+  "scientific_run_sha256": "fe7e6ec1ac05d12e7b7f7796e69391914901818489f60622b96d2c4fa80764dc",
+  "fresh_driver_sha256": {
+    "fresh_worker.py": "209c3cb2192fd299e7b22547cf7d092096c256659f637b99f6a0db36ee0aa69a",
+    "fresh_store.py": "89aee4e3bfbbd4951469f525c062aaa7c3d2bdb52f6c6d55e066122118c15486",
+    "fresh_cloud.py": "6ca51cd938357f854c10f94aabd32b234c6b181cf2a2859ee28e255e5daef052",
+    "fresh_session.py": "c33dfab072fe267744c442f3561d3f30fffe3e573b9b1bd426ca38da05239ba9",
+    "fresh_runner.py": "1c18d8512684829f5e5604975ceed53b0c8ccd4419da84f1fe94ccdaca75d445",
+    "fresh_input.py": "e72541afdebbcfcfc8d70f2387f4da9158b8455ef644c186ab3b62f39756a450"
+  },
+  "frozen_checkpoint_candidate_period_epochs": 5,
+  "neural_checkpoint_interval_epochs": 100,
+  "extra_checkpoints": [
+    "first save opportunity for a new fit",
+    "early stopping or last epoch"
+  ],
+  "completed_fits": "model, validation predictions and completion metadata",
+  "stress_cache_batch_molecules": 25
+}

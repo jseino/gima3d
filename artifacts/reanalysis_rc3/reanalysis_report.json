@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "evaluation_counts": {
+    "GIMA-3D": 75,
+    "external_fixed_length": 210,
+    "ViSNet": 5,
+    "total": 290
+  },
+  "summary_count": 62,
+  "outputs": {
+    "seed_metrics": "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/prediction_metrics_by_seed.csv",
+    "summary": "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/prediction_summary.csv",
+    "model_sizes": "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/comparison_model_sizes.csv",
+    "verification": "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/comparison_verification.json"
+  },
+  "model_training_performed": false,
+  "figure1": "maintained_separately_as_editable_powerpoint",
+  "figures_and_tables": {
+    "figures": [
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/figures/group_response.pdf",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/figures/cumulative_response.pdf",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/figures/property_mae.pdf",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/figures/ablation.pdf"
+    ],
+    "tables": [
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_A1a.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_A1b.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_A2.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_descriptor_response.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_group_response.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_mu_learners.tex",
+      "/workspace/scratch/04084ac1a473/paper_finalize_20261208/verification_runs/reanalysis/table_property_mae.tex"
+    ],
+    "all_seed_same_direction": 3,
+    "gima_mae": [
+      0.19964103421216212,
+      0.31750257758789435,
+      130.47415692905625,
+      135.4688728598203,
+      0.11171244984747646
+    ],
+    "figure1": "maintained_separately_as_editable_powerpoint"
+  }
+}

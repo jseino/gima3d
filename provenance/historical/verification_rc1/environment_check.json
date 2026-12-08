@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "gima3d": "1.0.0rc1",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": {
+      "required": "2.3.5",
+      "observed": "2.3.5",
+      "matches": true
+    },
+    "rdkit": {
+      "required": "2026.9.2",
+      "observed": "2026.9.2",
+      "matches": true
+    },
+    "networkx": {
+      "required": "3.7",
+      "observed": "3.7",
+      "matches": true
+    },
+    "torch": {
+      "required": "2.9.1",
+      "observed": "2.9.1+cpu",
+      "matches": true
+    },
+    "scikit-learn": {
+      "required": "1.8.0",
+      "observed": "1.8.0",
+      "matches": true
+    },
+    "xgboost": {
+      "required": "2.1.4",
+      "observed": "2.1.4",
+      "matches": true
+    }
+  },
+  "recorded_descriptor_python": "3.13.18",
+  "recorded_training_python": "3.13.16",
+  "note": "Package versions are checked here; functional tests and GPU behavior are separate checks."
+}

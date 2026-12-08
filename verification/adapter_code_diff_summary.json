@@ -1,0 +1,97 @@
+{
+  "status": "implementation_frozen",
+  "review_date": "2026-12-08",
+  "input_kind": "historical-paper",
+  "files": [
+    {
+      "path": "src/gima3d/paper_input.py",
+      "new_file": true,
+      "old_sha256": null,
+      "new_sha256": "7007c8ff0ad3864dae05b6fe93a8eb69717347a1d617e0bfcf2af24343a1c76f",
+      "added_lines": 230,
+      "removed_lines": 0
+    },
+    {
+      "path": "src/gima3d_next/core.py",
+      "new_file": false,
+      "old_sha256": "11f6d2917c6a3a34bd34bdd8efe51a521c2bcc217dec444d1724c62743d1d748",
+      "new_sha256": "9f147b42a3107ffeee4e174101d5d20e296cf8cec49d9d485939b0432487cec7",
+      "added_lines": 35,
+      "removed_lines": 26
+    },
+    {
+      "path": "src/gima3d_next/stress.py",
+      "new_file": false,
+      "old_sha256": "6ef41083e2166c38342fcd63687b6cde7fdfdaa133b7b9022a125440bb21ae75",
+      "new_sha256": "b6cae3f423e1fe8f9222ab9079d15eb15d83b40625afda5971eb8440c6f7aaeb",
+      "added_lines": 12,
+      "removed_lines": 3
+    },
+    {
+      "path": "src/gima3d_next/baseline.py",
+      "new_file": false,
+      "old_sha256": "4ed249e44eb0804dd173c20ee2ef936049ecdf2d35b3d35e57604a97edeaa483",
+      "new_sha256": "d2d5be10a35fe760d6495bdeb86909fff27592b2dc456e2272512f4575bb6285",
+      "added_lines": 2,
+      "removed_lines": 1
+    },
+    {
+      "path": "src/gima3d_visnet.py",
+      "new_file": false,
+      "old_sha256": "04fa457ce4d99008d27425b869c0cf6e32e33baf8ff92f4716f5c1353be0a36a",
+      "new_sha256": "10bc4f4e19a5742d917b31678f5c244bfc8a1dd6f1f9e1ec09eccde460d869b8",
+      "added_lines": 2,
+      "removed_lines": 1
+    },
+    {
+      "path": "src/gima3d_external_run.py",
+      "new_file": false,
+      "old_sha256": "b95afcf894a947dde3fa73f857564875ff32bbcb94bfb744420207264bb20789",
+      "new_sha256": "ed9f5aa506d0f671d055d020755edb4397132146f6e280465f12109a89df380d",
+      "added_lines": 9,
+      "removed_lines": 3
+    },
+    {
+      "path": "src/gima3d_external_stress.py",
+      "new_file": false,
+      "old_sha256": "39ffdab75ccebf34f469e909ea54d93a04aa03e5fb864ce5165a6e41977648d2",
+      "new_sha256": "49828326746fddbbf7176fff42023c4eef23d50574d4b74d4f9174ea93cc0857",
+      "added_lines": 6,
+      "removed_lines": 2
+    },
+    {
+      "path": "src/gima3d_parallel.py",
+      "new_file": false,
+      "old_sha256": "010e5a99eb454e40141350f2d7c3533cf02b55dbf631935c19ddfa6a52af79c2",
+      "new_sha256": "1f2773415c5c552e09052f0258f0c28bcd3cd7dd40713aaecf03b8a7a1c72fa0",
+      "added_lines": 13,
+      "removed_lines": 2
+    },
+    {
+      "path": "tests/test_historical_paper_input.py",
+      "new_file": true,
+      "old_sha256": null,
+      "new_sha256": "b69974104b0da92037a230f7fd8ad9c8fa778f7730c1fa027e0e47b80130bc9f",
+      "added_lines": 184,
+      "removed_lines": 0
+    },
+    {
+      "path": "tests/test_training_namespace.py",
+      "new_file": false,
+      "old_sha256": "67cb9539df661ed22ba8a1c384b9e9ecb6ebdb2e657f6a147b62d26fed6ff27d",
+      "new_sha256": "553e5dd970559b0b74c2ab3493a25f9abdba2f47337ce2e46390898744952025",
+      "added_lines": 2,
+      "removed_lines": 1
+    }
+  ],
+  "test_command": "python -m pytest -q tests/test_historical_paper_input.py tests/test_training_namespace.py tests/test_native_input_and_history.py",
+  "test_exit_code": 0,
+  "test_result": "33 passed in 5.45s",
+  "test_stdout": "adapter_tests_final_stdout.txt",
+  "full_original_context_verification": "adapter_context_test/historical_adapter_context_verification.json",
+  "native_input_verifier_changed": false,
+  "descriptor_math_changed": false,
+  "model_math_changed": false,
+  "original_109_input_files_changed": false,
+  "old_training_source_executed": false
+}

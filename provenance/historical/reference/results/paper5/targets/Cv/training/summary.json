@@ -1,0 +1,872 @@
+{
+  "status": "passed",
+  "experiment_hash": "02c316b5d8465dc39d8e9afac257b3d00832e11efc85121c1365bbb43fdae560",
+  "input_manifest": {
+    "version": "2.0.0",
+    "source": {
+      "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+      "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+      "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+      "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+    },
+    "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13",
+    "n_molecules": 10000,
+    "n_features": 2756,
+    "target_names": [
+      "Cv"
+    ],
+    "target_units": [
+      "cal/(mol K)"
+    ],
+    "y_mean": [
+      28.13533099999996
+    ],
+    "y_scale": [
+      4.9108048169764436
+    ],
+    "target_scaler_fit": "training8000_only",
+    "input_dir": "/content/TRACE3D_Paper5_Independent_Runtime_v1/jobs/run_30972a8bdaf2464fafd80c6d484e0647/inputs",
+    "group_counts": {
+      "base_even": 1400,
+      "global": 45,
+      "fixed_polarity": 36,
+      "bond_polarity": 193,
+      "graph3d": 171,
+      "angles": 220,
+      "polar_joint3": 260,
+      "torsion_even_odd": 420,
+      "gasteiger": 11
+    },
+    "reflection_policy": "mean_of_f(z)_and_f(sign*z+(sign-1)*feature_mean/feature_scale)",
+    "target_transform": {
+      "gap": "QM9_Hartree_times_27211.386245988",
+      "U0": "1000*(QM9_U0_Hartree*27.211386245988-sum_atomic_reference_eV)",
+      "atomic_reference_eV": {
+        "H": -13.61312172,
+        "C": -1029.86312267,
+        "N": -1485.30251237,
+        "O": -2042.61123593,
+        "F": -2713.48485589
+      },
+      "fitted_on_targets": false,
+      "atomic_counts_input_audit": {
+        "manifest_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+        "identity_sha256": "ae78d47ae7f01d7b006db56be679f3d9028e91e58590953633de868abe5fd58c",
+        "chunks_read": 100,
+        "records_loaded": 10000
+      }
+    },
+    "energies": "gap_meV; U0_atom_reference_corrected_meV_as_paper",
+    "schema_full_dataset_validation_passed": "fit_time_snapshot_false; final_outcome_verified_by_bound_validation_summary",
+    "learning_scope": "independent_single_target"
+  },
+  "selected_family": "residual_block",
+  "test_used_for_selection": false,
+  "configuration": {
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "ablation_family": "residual_block",
+    "device": "auto",
+    "ridge": {
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0,
+      "nthread": 2
+    },
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5
+    }
+  },
+  "runtime": {
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.3.5",
+      "torch": "2.9.1+cu126",
+      "xgboost": "2.1.4"
+    },
+    "device": "cuda"
+  },
+  "models": [
+    {
+      "family": "xgboost",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.00833118147148933,
+      "test_nmse": 0.010114579559739361,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.33408617588646733,
+          "rmse": 0.4482352112595594,
+          "r2": 0.9915793066975654
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.34732661474404514,
+          "rmse": 0.49388585731159806,
+          "r2": 0.9898108938687972
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.3586992130924724,
+            "rmse": 0.5036045364912703,
+            "r2": 0.989405946227436
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.35848355448814084,
+            "rmse": 0.5065479547101313,
+            "r2": 0.9892817461637053
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.35980237086720207,
+            "rmse": 0.5077251266909577,
+            "r2": 0.9892318717593777
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.35389349120038255,
+            "rmse": 0.5029872563432684,
+            "r2": 0.9894319010820759
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.3479083802256055,
+            "rmse": 0.49372873338982254,
+            "r2": 0.9898173759238269
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.33980542034332634,
+            "rmse": 0.45683814804917094,
+            "r2": 0.9912529696169399
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.33885770927834075,
+            "rmse": 0.45851709687074244,
+            "r2": 0.9911885581718478
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.3444512201481008,
+            "rmse": 0.4603277737891794,
+            "r2": 0.9911188282672205
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.34165673345873654,
+            "rmse": 0.46315358938057277,
+            "r2": 0.9910094558368225
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.33796826748070125,
+            "rmse": 0.44893706435990555,
+            "r2": 0.991552915568068
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.3405478701418411,
+            "mae_sd": 0.0025752642808121043,
+            "rmse_mean": 0.45755473448991424,
+            "rmse_sd": 0.00535585658393348,
+            "r2_mean": 0.9912245454921799,
+            "r2_sd": 0.00020455415928714342
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.3557574019747607,
+            "mae_sd": 0.004937844654119692,
+            "rmse_mean": 0.50291872152509,
+            "rmse_sd": 0.005504629534432378,
+            "r2_mean": 0.9894337682312843,
+            "r2_sd": 0.00023011155247047534
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "model_metadata": [
+        {
+          "best_round": 4298,
+          "rounds_run": 4548,
+          "valid_nmse": 0.008654049572716418,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4298,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4637,
+          "rounds_run": 4887,
+          "valid_nmse": 0.008717776392939653,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4637,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4611,
+          "rounds_run": 4861,
+          "valid_nmse": 0.008786764981656052,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4611,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4374,
+          "rounds_run": 4624,
+          "valid_nmse": 0.008894974856479498,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4374,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4326,
+          "rounds_run": 4576,
+          "valid_nmse": 0.008357292045956246,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4326,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        }
+      ],
+      "predictions_file": "xgboost/predictions.npz"
+    },
+    {
+      "family": "residual_flat",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0015915791563109734,
+      "test_nmse": 0.0015571155649522976,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.12641061423079542,
+          "rmse": 0.19591459528428581,
+          "r2": 0.9983913206270808
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.12969309610650773,
+          "rmse": 0.19378184593933495,
+          "r2": 0.9984314112965572
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15831813068972242,
+            "rmse": 0.2219153911399851,
+            "r2": 0.9979428888693008
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.16287216850604244,
+            "rmse": 0.23228761729400904,
+            "r2": 0.99774609802468
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.16363219198697737,
+            "rmse": 0.23157195383783175,
+            "r2": 0.9977599648890998
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15807989625478944,
+            "rmse": 0.22570623299771386,
+            "r2": 0.9978720079026263
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1568434198755786,
+            "rmse": 0.2226996019266899,
+            "r2": 0.9979283242270666
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1542653431604612,
+            "rmse": 0.2300468531001983,
+            "r2": 0.9977819644430254
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15759355302202102,
+            "rmse": 0.2230107883539261,
+            "r2": 0.9979155683620186
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15940894343754114,
+            "rmse": 0.22636969871966003,
+            "r2": 0.9978523055436779
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15106650223958926,
+            "rmse": 0.2217694634309326,
+            "r2": 0.9979387085499614
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.15314077163498088,
+            "rmse": 0.23096214963180167,
+            "r2": 0.9977642793587532
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.15509502269891867,
+            "mae_sd": 0.00337598164847099,
+            "rmse_mean": 0.22643179064730376,
+            "rmse_sd": 0.004093813510592471,
+            "r2_mean": 0.9978505652514873,
+            "r2_sd": 7.769974303059655e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.15994916146262206,
+            "mae_sd": 0.0030785032330691376,
+            "rmse_mean": 0.22683615943924593,
+            "rmse_sd": 0.004866927773269876,
+            "r2_mean": 0.9978498567825547,
+            "r2_sd": 9.239752902216546e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        7852033,
+        7852033,
+        7852033,
+        7852033,
+        7852033
+      ],
+      "model_metadata": [
+        {
+          "best_epoch": 45,
+          "epochs_run": 125,
+          "valid_nmse": 0.0021944577891696055,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 82,
+          "epochs_run": 162,
+          "valid_nmse": 0.0020622741624326045,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 98,
+          "epochs_run": 178,
+          "valid_nmse": 0.002124864544822036,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 119,
+          "epochs_run": 199,
+          "valid_nmse": 0.0020393800434442525,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 101,
+          "epochs_run": 181,
+          "valid_nmse": 0.0022119550071684852,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        }
+      ],
+      "predictions_file": "residual_flat/predictions.npz"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.000897356131474746,
+      "test_nmse": 0.000978216183229998,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09163818959449063,
+          "rmse": 0.14710758919468642,
+          "r2": 0.9990930025478896
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09792207936977457,
+          "rmse": 0.15359252508224283,
+          "r2": 0.999014576156351
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1091879655555598,
+            "rmse": 0.17175798800735317,
+            "r2": 0.9987676990197702
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11602148050807792,
+            "rmse": 0.17354894180792874,
+            "r2": 0.9987418661542683
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10491791224168989,
+            "rmse": 0.15681658137475019,
+            "r2": 0.9989727719507063
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11726110548576302,
+            "rmse": 0.17139308939350625,
+            "r2": 0.9987729294870085
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1111737854462916,
+            "rmse": 0.16898120166565292,
+            "r2": 0.9988072217971862
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10638112248097366,
+            "rmse": 0.16621717363135702,
+            "r2": 0.9988420556260588
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11098994542827513,
+            "rmse": 0.166047960336381,
+            "r2": 0.9988444120594273
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.09809180908250033,
+            "rmse": 0.15044492885464647,
+            "r2": 0.9990513827516367
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10826126039302462,
+            "rmse": 0.16757672713676453,
+            "r2": 0.9988230356217396
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10505772143978175,
+            "rmse": 0.1590170793593328,
+            "r2": 0.9989402011214639
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10575637176491111,
+            "mae_sd": 0.004829303965783731,
+            "rmse_mean": 0.16186077386369635,
+            "rmse_sd": 0.007204009075115789,
+            "r2_mean": 0.9989002174360653,
+            "r2_sd": 9.605170013776357e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11171244984747646,
+            "mae_sd": 0.005054311184028402,
+            "rmse_mean": 0.16849956044983824,
+            "rmse_sd": 0.006730714864049841,
+            "r2_mean": 0.9988124976817879,
+            "r2_sd": 9.257031256306566e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        6913994,
+        6913994,
+        6913994,
+        6913994,
+        6913994
+      ],
+      "model_metadata": [
+        {
+          "best_epoch": 393,
+          "epochs_run": 473,
+          "valid_nmse": 0.0011456355773934526,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5111649632453918,
+            "global": 0.5319586396217346,
+            "fixed_polarity": 0.5318532586097717,
+            "bond_polarity": 0.41308560967445374,
+            "graph3d": 0.5161064863204956,
+            "angles": 0.4432247579097748,
+            "polar_joint3": 0.4218188524246216,
+            "torsion_even_odd": 0.4435451030731201,
+            "gasteiger": 0.49274829030036926
+          }
+        },
+        {
+          "best_epoch": 344,
+          "epochs_run": 424,
+          "valid_nmse": 0.0011433041010383534,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5125888586044312,
+            "global": 0.5366693139076233,
+            "fixed_polarity": 0.521062970161438,
+            "bond_polarity": 0.40601256489753723,
+            "graph3d": 0.5157440900802612,
+            "angles": 0.43786942958831787,
+            "polar_joint3": 0.42457523941993713,
+            "torsion_even_odd": 0.4226967394351959,
+            "gasteiger": 0.49762123823165894
+          }
+        },
+        {
+          "best_epoch": 552,
+          "epochs_run": 632,
+          "valid_nmse": 0.0009385334610186266,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5209276676177979,
+            "global": 0.5342164635658264,
+            "fixed_polarity": 0.5249383449554443,
+            "bond_polarity": 0.41845443844795227,
+            "graph3d": 0.5183936953544617,
+            "angles": 0.44285479187965393,
+            "polar_joint3": 0.4235723316669464,
+            "torsion_even_odd": 0.4559949040412903,
+            "gasteiger": 0.48879581689834595
+          }
+        },
+        {
+          "best_epoch": 183,
+          "epochs_run": 263,
+          "valid_nmse": 0.0011644532971899493,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.511303722858429,
+            "global": 0.535018265247345,
+            "fixed_polarity": 0.5233532190322876,
+            "bond_polarity": 0.4221563935279846,
+            "graph3d": 0.5075485110282898,
+            "angles": 0.444883793592453,
+            "polar_joint3": 0.43216750025749207,
+            "torsion_even_odd": 0.4190780520439148,
+            "gasteiger": 0.5047546625137329
+          }
+        },
+        {
+          "best_epoch": 411,
+          "epochs_run": 491,
+          "valid_nmse": 0.0010485332638987448,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5128540396690369,
+            "global": 0.537649929523468,
+            "fixed_polarity": 0.5235791206359863,
+            "bond_polarity": 0.4169692099094391,
+            "graph3d": 0.515979528427124,
+            "angles": 0.4402792155742645,
+            "polar_joint3": 0.42937642335891724,
+            "torsion_even_odd": 0.4339847266674042,
+            "gasteiger": 0.4960237741470337
+          }
+        }
+      ],
+      "predictions_file": "residual_block/predictions.npz"
+    }
+  ],
+  "n_features": 2756,
+  "n_targets": 1,
+  "limitation": "同一の固定分割でのモデル比較。文献ベンチマークや他記述子比較の完了を意味しない。"
+}

@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "metrics": {
+    "prediction_metrics_by_seed.csv": {
+      "same_bytes": true,
+      "sha256": "79136364c1f8337279c3aaa326b297b39cfdaf067be6b8e1cd3fe62f85ddf7c5"
+    },
+    "prediction_summary.csv": {
+      "same_bytes": true,
+      "sha256": "21c1e7a0cf57dbf44160dbfc5bf44db7dab7ce053c35b3f5b983225399bad349"
+    },
+    "comparison_model_sizes.csv": {
+      "same_bytes": true,
+      "sha256": "7a87830b7c6a59d223a99b5c4cac203ec60dedcabdfb8e4a054382960d0fc891"
+    }
+  },
+  "verification_json_equal_after_documented_path_relocation": true,
+  "path_relocations": {
+    "results/": "artifacts/reference/results/",
+    "code/": "src/"
+  },
+  "latex_tables_same_bytes": {
+    "table_A2.tex": true,
+    "table_property_mae.tex": true,
+    "table_A1a.tex": true,
+    "table_group_response.tex": true,
+    "table_descriptor_response.tex": true,
+    "table_mu_learners.tex": true,
+    "table_A1b.tex": true
+  },
+  "figures_generated": [
+    "ablation.pdf",
+    "cumulative_response.pdf",
+    "group_response.pdf",
+    "property_mae.pdf"
+  ],
+  "model_training_performed": false
+}

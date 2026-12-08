@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "synthetic_only": true,
+  "n_rows": 16,
+  "n_features": 2756,
+  "same_network_width_depth_groups_as_paper": true,
+  "checks": {
+    "xgboost": {
+      "status": "passed",
+      "device": "cuda"
+    },
+    "residual_flat": {
+      "status": "passed",
+      "n_parameters": 7852033,
+      "device": "cuda"
+    },
+    "residual_block": {
+      "status": "passed",
+      "n_parameters": 6913994,
+      "device": "cuda"
+    }
+  },
+  "interpretation": "Runtime smoke only; no QM9 accuracy estimate and no retained trained model."
+}

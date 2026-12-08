@@ -1,0 +1,2501 @@
+{
+  "status": "passed",
+  "identity_sha256": "9acb1d0ffd71e44a2121b3cefb513a921a43edf34a492811b2c78c1ed5a3b623",
+  "family": "residual_block",
+  "full_model_metrics": {
+    "family": "residual_block",
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "n_seeds": 5,
+    "valid_nmse": 0.0031489615070434077,
+    "test_nmse": 0.0017569940868590295,
+    "valid_metrics": [
+      {
+        "target": "alpha",
+        "unit": "Bohr^3",
+        "n": 1000,
+        "mae": 0.26518292819826045,
+        "rmse": 0.524968674806091,
+        "r2": 0.9968937398213736
+      }
+    ],
+    "test_metrics": [
+      {
+        "target": "alpha",
+        "unit": "Bohr^3",
+        "n": 1000,
+        "mae": 0.2505647411583767,
+        "rmse": 0.3921343172411352,
+        "r2": 0.9983266351868415
+      }
+    ],
+    "seed_test_metrics": [
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3121290751333373,
+          "rmse": 0.4862768512984567,
+          "r2": 0.9974267136114009
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.32369070869295025,
+          "rmse": 0.46610657391662647,
+          "r2": 0.9976357609438959
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3002376737892955,
+          "rmse": 0.46348617603349557,
+          "r2": 0.9976622691841921
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.35156438767881254,
+          "rmse": 0.5009705665619476,
+          "r2": 0.9972688512637048
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.29989104264507604,
+          "rmse": 0.4415184279251761,
+          "r2": 0.997878619363581
+        }
+      ]
+    ],
+    "seed_valid_metrics": [
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3212870932791668,
+          "rmse": 0.6192362179103736,
+          "r2": 0.995678010087157
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.34215909842177583,
+          "rmse": 0.5724631197779564,
+          "r2": 0.9963062620953171
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3043419266985807,
+          "rmse": 0.5523182503547427,
+          "r2": 0.9965616519383583
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3580064267945094,
+          "rmse": 0.5849880462600051,
+          "r2": 0.9961428632767204
+        }
+      ],
+      [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.3258379417928397,
+          "rmse": 0.5867284816286065,
+          "r2": 0.9961198779063348
+        }
+      ]
+    ],
+    "seed_metric_summary": {
+      "valid": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "mae_mean": 0.33032649739737446,
+          "mae_sd": 0.02051368330566771,
+          "rmse_mean": 0.5831468231863368,
+          "rmse_sd": 0.02440904142168722,
+          "r2_mean": 0.9961617330607775,
+          "r2_sd": 0.0003228465534826716
+        }
+      ],
+      "test": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "mae_mean": 0.31750257758789435,
+          "mae_sd": 0.021422053286795657,
+          "rmse_mean": 0.4716717191471405,
+          "rmse_sd": 0.022797627475310937,
+          "r2_mean": 0.9975744428733548,
+          "r2_sd": 0.0002340976668948501
+        }
+      ]
+    },
+    "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+    "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+    "parameter_counts": [
+      6913994,
+      6913994,
+      6913994,
+      6913994,
+      6913994
+    ],
+    "model_metadata": [
+      {
+        "best_epoch": 71,
+        "epochs_run": 151,
+        "valid_nmse": 0.004381403744031383,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5044121146202087,
+          "global": 0.5199330449104309,
+          "fixed_polarity": 0.5213671922683716,
+          "bond_polarity": 0.4557037949562073,
+          "graph3d": 0.5067294239997864,
+          "angles": 0.46615907549858093,
+          "polar_joint3": 0.4688473343849182,
+          "torsion_even_odd": 0.45348915457725525,
+          "gasteiger": 0.4998463988304138
+        }
+      },
+      {
+        "best_epoch": 112,
+        "epochs_run": 192,
+        "valid_nmse": 0.003744515193878046,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.505215048789978,
+          "global": 0.5341382622718811,
+          "fixed_polarity": 0.512870728969574,
+          "bond_polarity": 0.4435485899448395,
+          "graph3d": 0.505927562713623,
+          "angles": 0.45396703481674194,
+          "polar_joint3": 0.46178850531578064,
+          "torsion_even_odd": 0.4288106858730316,
+          "gasteiger": 0.5022664666175842
+        }
+      },
+      {
+        "best_epoch": 113,
+        "epochs_run": 193,
+        "valid_nmse": 0.003485614619202722,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5033681988716125,
+          "global": 0.5346380472183228,
+          "fixed_polarity": 0.5204675197601318,
+          "bond_polarity": 0.43900057673454285,
+          "graph3d": 0.5020981431007385,
+          "angles": 0.44961729645729065,
+          "polar_joint3": 0.46254709362983704,
+          "torsion_even_odd": 0.43682247400283813,
+          "gasteiger": 0.5022799968719482
+        }
+      },
+      {
+        "best_epoch": 68,
+        "epochs_run": 148,
+        "valid_nmse": 0.003910160252698643,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5018537044525146,
+          "global": 0.5251057147979736,
+          "fixed_polarity": 0.512854278087616,
+          "bond_polarity": 0.4599302113056183,
+          "graph3d": 0.5053988695144653,
+          "angles": 0.462022602558136,
+          "polar_joint3": 0.4686008393764496,
+          "torsion_even_odd": 0.45213016867637634,
+          "gasteiger": 0.5044676661491394
+        }
+      },
+      {
+        "best_epoch": 95,
+        "epochs_run": 175,
+        "valid_nmse": 0.003933461597150683,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5056009292602539,
+          "global": 0.5283392667770386,
+          "fixed_polarity": 0.5147687792778015,
+          "bond_polarity": 0.4489392638206482,
+          "graph3d": 0.5037807822227478,
+          "angles": 0.46084436774253845,
+          "polar_joint3": 0.467411607503891,
+          "torsion_even_odd": 0.4368540644645691,
+          "gasteiger": 0.5011572241783142
+        }
+      }
+    ],
+    "predictions_file": "residual_block/predictions.npz"
+  },
+  "ablations": [
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.002728019288097868,
+      "test_nmse": 0.0018110370262974058,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.26954412523523796,
+          "rmse": 0.4886224684960669,
+          "r2": 0.9973089738572465
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2657693708253239,
+          "rmse": 0.39811943712860537,
+          "r2": 0.9982751644538699,
+          "delta_mae_from_full": 0.015204629666947245,
+          "delta_rmse_from_full": 0.005985119887470192
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.35603547309156386,
+            "rmse": 0.4719590814082463,
+            "r2": 0.9975760166895709
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.35891982099912284,
+            "rmse": 0.5222665333590434,
+            "r2": 0.9970317168579919
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.31556252066261825,
+            "rmse": 0.4765941143540436,
+            "r2": 0.9975281718119611
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2867073266963791,
+            "rmse": 0.438025488874551,
+            "r2": 0.9979120519108846
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3341309079456002,
+            "rmse": 0.5005307233278978,
+            "r2": 0.9972736449582766
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3652582222208963,
+            "rmse": 0.5659232982026361,
+            "r2": 0.9963901745943763
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.360151760950176,
+            "rmse": 0.5616185961767554,
+            "r2": 0.9964448820897146
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33407731695779674,
+            "rmse": 0.5476816720852311,
+            "r2": 0.9966191378337206
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2903669850534876,
+            "rmse": 0.5344193285752448,
+            "r2": 0.9967808933578169
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.35277110109780313,
+            "rmse": 0.6050196022095141,
+            "r2": 0.9958741831854508
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.340525077256032,
+            "mae_sd": 0.03043151367775944,
+            "rmse_mean": 0.5629324994498763,
+            "rmse_sd": 0.02658751627325824,
+            "r2_mean": 0.9964218542122157,
+            "r2_sd": 0.0003425300608247319
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.33027120987905684,
+            "mae_sd": 0.030056592053893764,
+            "rmse_mean": 0.4818751882647564,
+            "rmse_sd": 0.03173525169456435,
+            "r2_mean": 0.9974643204457371,
+            "r2_sd": 0.00033185822213210127
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "base_even",
+      "n_features": 1356,
+      "n_removed": 1400,
+      "parameter_counts": [
+        6791433,
+        6791433,
+        6791433,
+        6791433,
+        6791433
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.04390639795822654,
+            "delta_rmse": -0.014317769890210441,
+            "delta_r2": 0.00014930307816996002
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.035229112306172594,
+            "delta_rmse": 0.05615995944241692,
+            "delta_r2": -0.0006040440859040874
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.01532484687332275,
+            "delta_rmse": 0.013107938320548018,
+            "delta_r2": -0.00013409737223102347
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.06485706098243343,
+            "delta_rmse": -0.0629450776873966,
+            "delta_r2": 0.0006432006471798202
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.03423986530052414,
+            "delta_rmse": 0.05901229540272174,
+            "delta_r2": -0.0006049744053043815
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.012768632291162518,
+          "delta_mae_sd": 0.044629950564000195,
+          "delta_rmse_mean": 0.010203469117615927,
+          "delta_rmse_sd": 0.0511242054457035,
+          "delta_r2_mean": -0.00011012242761794244,
+          "delta_r2_sd": 0.0005301436433622448
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0031181416917297217,
+      "test_nmse": 0.0018036383097778505,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2651747724993901,
+          "rmse": 0.5223933497875834,
+          "r2": 0.9969241416649458
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.25451166405862813,
+          "rmse": 0.39730536650463827,
+          "r2": 0.9982822110948267,
+          "delta_mae_from_full": 0.003946922900251448,
+          "delta_rmse_from_full": 0.005171049263503091
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.29895875897633484,
+            "rmse": 0.442079687701548,
+            "r2": 0.9978732225224859
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3799406978471185,
+            "rmse": 0.558059376390193,
+            "r2": 0.9966109205518484
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.321280702304531,
+            "rmse": 0.4797531816929759,
+            "r2": 0.9974952945646369
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.31890342551151435,
+            "rmse": 0.472303940603261,
+            "r2": 0.9975724729995645
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3317048061440172,
+            "rmse": 0.4993694061978659,
+            "r2": 0.9972862815044254
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2910820296590798,
+            "rmse": 0.5764425319419921,
+            "r2": 0.9962547304108372
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3884099012450558,
+            "rmse": 0.6280722949861118,
+            "r2": 0.9955537863953349
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33690877481360054,
+            "rmse": 0.5773633556805152,
+            "r2": 0.9962427552788857
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3374410258887369,
+            "rmse": 0.6186299191160316,
+            "r2": 0.9956864693289214
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3578981320532274,
+            "rmse": 0.5911033776051191,
+            "r2": 0.9960617985120335
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3423479727319402,
+            "mae_sd": 0.03551537918188205,
+            "rmse_mean": 0.598322295865954,
+            "rmse_sd": 0.02380953608135931,
+            "r2_mean": 0.9959599079852026,
+            "r2_sd": 0.0003228807744990454
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3301576781567032,
+            "mae_sd": 0.030247206959529135,
+            "rmse_mean": 0.4903131185171687,
+            "rmse_sd": 0.04310997102024324,
+            "r2_mean": 0.9973676384285923,
+            "r2_sd": 0.0004725223435529521
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "global",
+      "n_features": 2711,
+      "n_removed": 45,
+      "parameter_counts": [
+        6878153,
+        6878153,
+        6878153,
+        6878153,
+        6878153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.013170316157002482,
+            "delta_rmse": -0.04419716359690873,
+            "delta_r2": 0.00044650891108499735
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.056249989154168234,
+            "delta_rmse": 0.09195280247356652,
+            "delta_r2": -0.0010248403920475324
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.021043028515235485,
+            "delta_rmse": 0.01626700565948036,
+            "delta_r2": -0.00016697461955517134
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.03266096216729819,
+            "delta_rmse": -0.02866662595868663,
+            "delta_r2": 0.0003036217358597382
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.03181376349894116,
+            "delta_rmse": 0.05785097827268981,
+            "delta_r2": -0.0005923378591555784
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.012655100568808841,
+          "delta_mae_sd": 0.035561298142219776,
+          "delta_rmse_mean": 0.018641399370028268,
+          "delta_rmse_sd": 0.0572370616481975,
+          "delta_r2_mean": -0.00020680444476270932,
+          "delta_r2_sd": 0.0006137504514119472
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.00335899718773737,
+      "test_nmse": 0.0019574575838727367,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.27548579626186015,
+          "rmse": 0.5421937824771813,
+          "r2": 0.9966865523291832
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2580738292926229,
+          "rmse": 0.4139004514807096,
+          "r2": 0.9981357131715366,
+          "delta_mae_from_full": 0.007509088134246222,
+          "delta_rmse_from_full": 0.02176613423957441
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33411302882548033,
+            "rmse": 0.4775683329920534,
+            "r2": 0.9975180560247546
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.41242828553278404,
+            "rmse": 0.5995766984378974,
+            "r2": 0.9960878957111854
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3072399418271382,
+            "rmse": 0.4834163505960241,
+            "r2": 0.9974568990395795
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.29099661979248126,
+            "rmse": 0.4682564503016097,
+            "r2": 0.9976139009486127
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3015842573071118,
+            "rmse": 0.4772321591822298,
+            "r2": 0.9975215490155496
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.35305473586531183,
+            "rmse": 0.6075236799362858,
+            "r2": 0.9958399603408555
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.4180949776694107,
+            "rmse": 0.6405347126896879,
+            "r2": 0.9953755893660923
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3219472273512057,
+            "rmse": 0.5902398657781099,
+            "r2": 0.9960732963303539
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3152252258226801,
+            "rmse": 0.6019360449863894,
+            "r2": 0.9959161314862345
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32060915016555164,
+            "rmse": 0.6140050329255552,
+            "r2": 0.9957507242771978
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.345786263374832,
+            "mae_sd": 0.04306258393208825,
+            "rmse_mean": 0.6108478672632056,
+            "rmse_sd": 0.018751246687107814,
+            "r2_mean": 0.9957911403601468,
+            "r2_sd": 0.0002607365778238778
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3292724266569991,
+            "mae_sd": 0.0491310258278283,
+            "rmse_mean": 0.5012099983019629,
+            "rmse_sd": 0.055254916133329446,
+            "r2_mean": 0.9972396601479362,
+            "r2_sd": 0.000646292470289406
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "fixed_polarity",
+      "n_features": 2720,
+      "n_removed": 36,
+      "parameter_counts": [
+        6878729,
+        6878729,
+        6878729,
+        6878729,
+        6878729
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.02198395369214301,
+            "delta_rmse": -0.00870851830640329,
+            "delta_r2": 9.134241335373439e-05
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.0887375768398338,
+            "delta_rmse": 0.13347012452127094,
+            "delta_r2": -0.0015478652327105547
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.007002268037842707,
+            "delta_rmse": 0.019930174562528546,
+            "delta_r2": -0.0002053701446126377
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.06056776788633128,
+            "delta_rmse": -0.03271411626033793,
+            "delta_r2": 0.00034504968490789434
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.001693214662035758,
+            "delta_rmse": 0.03571373125705368,
+            "delta_r2": -0.0003570703480314519
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.011769849069104799,
+          "delta_mae_sd": 0.0533510971492016,
+          "delta_rmse_mean": 0.029538279154822388,
+          "delta_rmse_sd": 0.06377785394391276,
+          "delta_r2_mean": -0.0003347827254186031,
+          "delta_r2_sd": 0.0007301657797573097
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0031747244651929244,
+      "test_nmse": 0.0017239335453861182,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2624169165446938,
+          "rmse": 0.5271117959307996,
+          "r2": 0.9968683261899938
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2514584141097389,
+          "rmse": 0.3884275032402399,
+          "r2": 0.9983581220234522,
+          "delta_mae_from_full": 0.0008936729513622232,
+          "delta_rmse_from_full": -0.0037068140008952866
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3275830469943999,
+            "rmse": 0.5081100003998286,
+            "r2": 0.9971904522594438
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.312600813770867,
+            "rmse": 0.4379435033208469,
+            "r2": 0.9979128334433043
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.27700005025228813,
+            "rmse": 0.42581698968470144,
+            "r2": 0.9980268191055198
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33093767806542457,
+            "rmse": 0.47958018435135974,
+            "r2": 0.9974971006152221
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3183652259174329,
+            "rmse": 0.4859613113640191,
+            "r2": 0.9974300520848458
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3262073285372097,
+            "rmse": 0.6191248489104797,
+            "r2": 0.9956795645582823
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32282444624640155,
+            "rmse": 0.5954254674051892,
+            "r2": 0.996003996475974
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3041609654377919,
+            "rmse": 0.553477498988734,
+            "r2": 0.9965472034451197
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3481633619064519,
+            "rmse": 0.6065648992658635,
+            "r2": 0.9958530805480547
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3328308617786745,
+            "rmse": 0.570125301765971,
+            "r2": 0.9963363693786222
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.32683739278130586,
+            "mae_sd": 0.015979985197571815,
+            "rmse_mean": 0.5889436032672475,
+            "rmse_sd": 0.026811402649050454,
+            "r2_mean": 0.9960840428812107,
+            "r2_sd": 0.00035409748280086477
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3132973630000825,
+            "mae_sd": 0.02155762516419075,
+            "rmse_mean": 0.4674823978241512,
+            "rmse_sd": 0.03444917016207819,
+            "r2_mean": 0.9976114515016672,
+            "r2_sd": 0.00034877770738745524
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "bond_polarity",
+      "n_features": 2563,
+      "n_removed": 193,
+      "parameter_counts": [
+        6868681,
+        6868681,
+        6868681,
+        6868681,
+        6868681
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.015453971861062565,
+            "delta_rmse": 0.02183314910137185,
+            "delta_r2": -0.00023626135195708997
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.011089894922083232,
+            "delta_rmse": -0.02816307059577955,
+            "delta_r2": 0.00027707249940833734
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.023237623537007368,
+            "delta_rmse": -0.037669186348794126,
+            "delta_r2": 0.0003645499213277281
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.020626709613387972,
+            "delta_rmse": -0.021390382210587866,
+            "delta_r2": 0.00022824935151732895
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.018474183272356837,
+            "delta_rmse": 0.044442883438843006,
+            "delta_r2": -0.0004485672787352124
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.0042052145878118345,
+          "delta_mae_sd": 0.019875459816825456,
+          "delta_rmse_mean": -0.004189321322989337,
+          "delta_rmse_sd": 0.035474564193880974,
+          "delta_r2_mean": 3.7008628312218404e-05,
+          "delta_r2_sd": 0.0003577525047673542
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0027581557627234118,
+      "test_nmse": 0.0016922154474415768,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.24836653863792132,
+          "rmse": 0.4913139715940934,
+          "r2": 0.9972792459839157
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.23990750579647532,
+          "rmse": 0.38483763636266793,
+          "r2": 0.9983883304222967,
+          "delta_mae_from_full": -0.010657235361901357,
+          "delta_rmse_from_full": -0.007296680878467243
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2320024876158073,
+            "rmse": 0.3779147476348505,
+            "r2": 0.9984457938933616
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32493787223712023,
+            "rmse": 0.4861247381083939,
+            "r2": 0.9974283232688558
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33363414697951643,
+            "rmse": 0.4790321449691512,
+            "r2": 0.9975028177141793
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2922190886701291,
+            "rmse": 0.45056489079398215,
+            "r2": 0.9977907969932833
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32098750957304173,
+            "rmse": 0.46338000744999325,
+            "r2": 0.9976633400473846
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2311756409556734,
+            "rmse": 0.4660506551723174,
+            "r2": 0.997551854104432
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32860289079956784,
+            "rmse": 0.5895442793781708,
+            "r2": 0.9960825459673192
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3429414718635709,
+            "rmse": 0.5452846688062648,
+            "r2": 0.9966486666790993
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3088504643432082,
+            "rmse": 0.5655424502580823,
+            "r2": 0.9963950315493535
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32553440628936037,
+            "rmse": 0.57297044745639,
+            "r2": 0.9962997122730849
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.30742097485027614,
+            "mae_sd": 0.04431103150109069,
+            "rmse_mean": 0.547878500214245,
+            "rmse_sd": 0.04842567058510789,
+            "r2_mean": 0.9965955621146577,
+            "r2_sd": 0.0005718915256150104
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.30075622101512295,
+            "mae_sd": 0.04145773086312235,
+            "rmse_mean": 0.4514033057912742,
+            "rmse_sd": 0.04334063658597157,
+            "r2_mean": 0.997766214383413,
+            "r2_sd": 0.00040514317059636685
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "graph3d",
+      "n_features": 2585,
+      "n_removed": 171,
+      "parameter_counts": [
+        6870089,
+        6870089,
+        6870089,
+        6870089,
+        6870089
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.08012658751753002,
+            "delta_rmse": -0.10836210366360621,
+            "delta_r2": 0.001019080281960738
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.0012471635441699824,
+            "delta_rmse": 0.02001816419176744,
+            "delta_r2": -0.0002074376750401674
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.03339647319022093,
+            "delta_rmse": 0.01554596893565563,
+            "delta_r2": -0.0001594514700128391
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.05934529900868346,
+            "delta_rmse": -0.05040567576796545,
+            "delta_r2": 0.0005219457295785324
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.021096466927965685,
+            "delta_rmse": 0.021861579524817154,
+            "delta_r2": -0.00021527931619647056
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.016746356572771376,
+          "delta_mae_sd": 0.050254037162740045,
+          "delta_rmse_mean": -0.020268413355866287,
+          "delta_rmse_sd": 0.05776973140685989,
+          "delta_r2_mean": 0.00019177151005795868,
+          "delta_r2_sd": 0.0005571962736895861
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.002900846675568637,
+      "test_nmse": 0.0016132715867550403,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2751845072591996,
+          "rmse": 0.5038625751867425,
+          "r2": 0.9971384900920919
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.26085548655477564,
+          "rmse": 0.3757538601889643,
+          "r2": 0.998463516740985,
+          "delta_mae_from_full": 0.01029074539639896,
+          "delta_rmse_from_full": -0.016380457052170894
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.30124669594394116,
+            "rmse": 0.4477894998124519,
+            "r2": 0.9978179296798795
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.298440993010291,
+            "rmse": 0.42872781448356995,
+            "r2": 0.9979997501290158
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3452217611912123,
+            "rmse": 0.4648150761622893,
+            "r2": 0.9976488445577183
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3403835551181143,
+            "rmse": 0.509598777862464,
+            "r2": 0.9971739640218386
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3293293076110277,
+            "rmse": 0.4752055176846577,
+            "r2": 0.9975425545835249
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.31183896027861074,
+            "rmse": 0.5795153200120041,
+            "r2": 0.9962146948739042
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3132972571510819,
+            "rmse": 0.5886167667210244,
+            "r2": 0.996094862701095
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3659634646713555,
+            "rmse": 0.5750893737051874,
+            "r2": 0.9962722932858655
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.34825757062138724,
+            "rmse": 0.5571392809663444,
+            "r2": 0.9965013652231106
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33057414926802203,
+            "rmse": 0.5599648197865722,
+            "r2": 0.9964657884974738
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3339862803980915,
+            "mae_sd": 0.02321848481771941,
+            "rmse_mean": 0.5720651122382265,
+            "rmse_sd": 0.013302316865711598,
+            "r2_mean": 0.9963098009162898,
+            "r2_sd": 0.0001715221757680121
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3229244625749173,
+            "mae_sd": 0.021865368313738632,
+            "rmse_mean": 0.46522733720108655,
+            "rmse_sd": 0.030433748219254656,
+            "r2_mean": 0.9976366085943953,
+            "r2_sd": 0.00031136192223966833
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "angles",
+      "n_features": 2536,
+      "n_removed": 220,
+      "parameter_counts": [
+        6866953,
+        6866953,
+        6866953,
+        6866953,
+        6866953
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.010882379189396163,
+            "delta_rmse": -0.038487351486004795,
+            "delta_r2": 0.0003912160684785837
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.02524971568265927,
+            "delta_rmse": -0.03737875943305652,
+            "delta_r2": 0.00036398918511981737
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.044984087401916784,
+            "delta_rmse": 0.0013289001287937197,
+            "delta_r2": -1.3424626473801382e-05
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.01118083256069824,
+            "delta_rmse": 0.008628211300516386,
+            "delta_r2": -9.48872418662372e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.029438264965951644,
+            "delta_rmse": 0.03368708975948159,
+            "delta_r2": -0.0003360647800561001
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.005421884987022951,
+          "delta_mae_sd": 0.030100584359583626,
+          "delta_rmse_mean": -0.0064443819460539235,
+          "delta_rmse_sd": 0.031152165294287708,
+          "delta_r2_mean": 6.216572104045248e-05,
+          "delta_r2_sd": 0.00031158409796422923
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.002849031064406479,
+      "test_nmse": 0.0016656483688335644,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.255412867482503,
+          "rmse": 0.4993422400827947,
+          "r2": 0.9971896030823824
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2420276846198608,
+          "rmse": 0.3818047914087626,
+          "r2": 0.9984136329547254,
+          "delta_mae_from_full": -0.008537056538515886,
+          "delta_rmse_from_full": -0.010329525832372566
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3473843496665352,
+            "rmse": 0.5014782292647118,
+            "r2": 0.9972633131943907
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.292729297848834,
+            "rmse": 0.4209461212691344,
+            "r2": 0.9980717028682853
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.24884079838470166,
+            "rmse": 0.41619205181303165,
+            "r2": 0.9981150124111109
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3575330447591788,
+            "rmse": 0.5027207973610432,
+            "r2": 0.9972497344089615
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.28376763753910555,
+            "rmse": 0.42904209826753376,
+            "r2": 0.9979968164424428
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3452158202284006,
+            "rmse": 0.5693432865919774,
+            "r2": 0.9963464129596498
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3024018981148059,
+            "rmse": 0.5523084245792923,
+            "r2": 0.9965617742741147
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.25568724930020337,
+            "rmse": 0.5268230263521976,
+            "r2": 0.9968717565226921
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.37152661260199,
+            "rmse": 0.592161682596574,
+            "r2": 0.996047684062825
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.29793300486508634,
+            "rmse": 0.5471405573860256,
+            "r2": 0.9966258151813777
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3145529170220972,
+            "mae_sd": 0.04493120073514047,
+            "rmse_mean": 0.5575553955012134,
+            "rmse_sd": 0.024581637217782438,
+            "r2_mean": 0.9964906886001318,
+            "r2_sd": 0.0003104809205572064
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.30605102563967107,
+            "mae_sd": 0.04556827264355632,
+            "rmse_mean": 0.45407585959509095,
+            "rmse_sd": 0.04408164663544293,
+            "r2_mean": 0.9977393158650383,
+            "r2_sd": 0.00044277649740586056
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "polar_joint3",
+      "n_features": 2496,
+      "n_removed": 260,
+      "parameter_counts": [
+        6864393,
+        6864393,
+        6864393,
+        6864393,
+        6864393
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.03525527453319788,
+            "delta_rmse": 0.015201377966255036,
+            "delta_r2": -0.00016340041701023988
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.030961410844116244,
+            "delta_rmse": -0.04516045264749208,
+            "delta_r2": 0.0004359419243893381
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.05139687540459384,
+            "delta_rmse": -0.04729412422046392,
+            "delta_r2": 0.00045274322691879476
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.0059686570803662575,
+            "delta_rmse": 0.0017502307990956423,
+            "delta_r2": -1.911685474331737e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.01612340510597049,
+            "delta_rmse": -0.012476329657642338,
+            "delta_r2": 0.00011819707886173703
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.011451551948223287,
+          "delta_mae_sd": 0.03347790687402893,
+          "delta_rmse_mean": -0.01759585955204953,
+          "delta_rmse_sd": 0.027919228606280454,
+          "delta_r2_mean": 0.00016487299168326252,
+          "delta_r2_sd": 0.0002739260730078564
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.00315844024561998,
+      "test_nmse": 0.0017892936970555237,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.26115769901822583,
+          "rmse": 0.5257581835950444,
+          "r2": 0.9968843896869896
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.24610103430139033,
+          "rmse": 0.3957222987062202,
+          "r2": 0.9982958729219049,
+          "delta_mae_from_full": -0.004463706856986355,
+          "delta_rmse_from_full": 0.003587981465085044
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3200517162121539,
+            "rmse": 0.476480602289294,
+            "r2": 0.9975293491194404
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2980850380224938,
+            "rmse": 0.4295268585735332,
+            "r2": 0.997992287225079
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3232249524888634,
+            "rmse": 0.4916096476450268,
+            "r2": 0.9973699638055759
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3235171433893446,
+            "rmse": 0.47868119301010104,
+            "r2": 0.9975064753809584
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.2915343318112778,
+            "rmse": 0.45514263727977095,
+            "r2": 0.9977456778706041
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3373804966270343,
+            "rmse": 0.6049875802798352,
+            "r2": 0.9958746199088864
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3152479934526516,
+            "rmse": 0.5523977371627932,
+            "r2": 0.9965606622083307
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3369733259182741,
+            "rmse": 0.5787008176616479,
+            "r2": 0.9962253278051009
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3362848748122102,
+            "rmse": 0.5905398965376474,
+            "r2": 0.996069303271305
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3009318576116888,
+            "rmse": 0.5626497173762546,
+            "r2": 0.9964318158465385
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.32536370968437184,
+            "mae_sd": 0.016565787906522127,
+            "rmse_mean": 0.5778551498036357,
+            "rmse_sd": 0.02107766454714373,
+            "r2_mean": 0.9962323458080322,
+            "r2_sd": 0.00027485445922976624
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.31128263638482667,
+            "mae_sd": 0.015275560322402851,
+            "rmse_mean": 0.4662881877595453,
+            "rmse_sd": 0.02436322455483945,
+            "r2_mean": 0.9976287506803315,
+            "r2_sd": 0.00024373825760546971
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "torsion_even_odd",
+      "n_features": 2336,
+      "n_removed": 420,
+      "parameter_counts": [
+        6854153,
+        6854153,
+        6854153,
+        6854153,
+        6854153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.007922641078816572,
+            "delta_rmse": -0.009796249009162705,
+            "delta_r2": 0.00010263550803946142
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.025605670670456437,
+            "delta_rmse": -0.03657971534309329,
+            "delta_r2": 0.0003565262811831005
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.022987278699567903,
+            "delta_rmse": 0.028123471611531226,
+            "delta_r2": -0.0002923053786162422
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.02804724428946792,
+            "delta_rmse": -0.02228937355184657,
+            "delta_r2": 0.00023762411725358756
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.008356710833798242,
+            "delta_rmse": 0.013624209354594852,
+            "delta_r2": -0.00013294149297693458
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.006219941203067625,
+          "delta_mae_sd": 0.021851074227048618,
+          "delta_rmse_mean": -0.005383531387595297,
+          "delta_rmse_sd": 0.026279720924989515,
+          "delta_r2_mean": 5.430780697659454e-05,
+          "delta_r2_sd": 0.000265743976044238
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0033795741950053922,
+      "test_nmse": 0.0018807341292509014,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.27183347355017873,
+          "rmse": 0.5438519622615383,
+          "r2": 0.9966662544443289
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.25643768716931786,
+          "rmse": 0.40570784630694073,
+          "r2": 0.998208784886967,
+          "delta_mae_from_full": 0.005872946010941182,
+          "delta_rmse_from_full": 0.013573529065805556
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.30846730007470535,
+            "rmse": 0.4612434853402189,
+            "r2": 0.99768483780917
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3121922118109779,
+            "rmse": 0.44742377781317805,
+            "r2": 0.9978214925380233
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32823799819897054,
+            "rmse": 0.5042393962671391,
+            "r2": 0.9972330935279071
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3625964051342683,
+            "rmse": 0.5283229173270152,
+            "r2": 0.996962475214478
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.316245255757467,
+            "rmse": 0.5243156284319925,
+            "r2": 0.9970083792485139
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33414110963670834,
+            "rmse": 0.608284510331148,
+            "r2": 0.9958295341908533
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3289053354666097,
+            "rmse": 0.6067519476741479,
+            "r2": 0.9958505225553902
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3322975393164813,
+            "rmse": 0.6024170746744519,
+            "r2": 0.995909601732945
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3669844738293933,
+            "rmse": 0.5999424269821664,
+            "r2": 0.9959431383126655
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3328029712106263,
+            "rmse": 0.62881613530154,
+            "r2": 0.9955432486550273
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.33902628589196376,
+            "mae_sd": 0.015747734229104467,
+            "rmse_mean": 0.6092424189926909,
+            "rmse_sd": 0.01143815525980902,
+            "r2_mean": 0.9958152090893762,
+            "r2_sd": 0.00015865889873938906
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.32554783419527783,
+            "mae_sd": 0.02200277739113774,
+            "rmse_mean": 0.49310904103590875,
+            "rmse_sd": 0.03687922824386867,
+            "r2_mean": 0.9973420556676185,
+            "r2_sd": 0.00039199914867047727
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "gasteiger",
+      "n_features": 2745,
+      "n_removed": 11,
+      "parameter_counts": [
+        6880329,
+        6880329,
+        6880329,
+        6880329,
+        6880329
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.0036617750586319664,
+            "delta_rmse": -0.025033365958237797,
+            "delta_r2": 0.0002581241977691606
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": -0.011498496881972353,
+            "delta_rmse": -0.018682796103448418,
+            "delta_r2": 0.00018573159412738072
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.028000324409675037,
+            "delta_rmse": 0.04075322023364353,
+            "delta_r2": -0.00042917565628497467
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.011032017455455734,
+            "delta_rmse": 0.02735235076506759,
+            "delta_r2": -0.0003063760492267864
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "delta_mae": 0.016354213112390936,
+            "delta_rmse": 0.08279720050681644,
+            "delta_r2": -0.0008702401150670891
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.008045256607383477,
+          "delta_mae_sd": 0.015773214006992463,
+          "delta_rmse_mean": 0.02143732188876827,
+          "delta_rmse_sd": 0.04455972087037205,
+          "delta_r2_mean": -0.00023238720573646177,
+          "delta_r2_sd": 0.0004654248448838172
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    }
+  ],
+  "interpretation": "群を除いた再学習の差。特徴間相関があるため個別群の因果寄与や独立性を証明しない。",
+  "no_refit_of_descriptor_basis_columns_or_scaler": true
+}

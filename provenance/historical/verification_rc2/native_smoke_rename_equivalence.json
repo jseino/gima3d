@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "current_release": "1.0.0rc2",
+  "new_native_smoke": {
+    "status": "passed",
+    "mode": "smoke",
+    "n_expected": 46,
+    "n_validated": 46,
+    "n_checks": 4164,
+    "all_fixed_10000_validated": false,
+    "property_training_run": false,
+    "n_features": 72,
+    "group_counts": {
+      "base_even": 8,
+      "global": 8,
+      "fixed_polarity": 8,
+      "bond_polarity": 8,
+      "graph3d": 8,
+      "angles": 8,
+      "polar_joint3": 8,
+      "torsion_even_odd": 8,
+      "gasteiger": 8
+    },
+    "n_mirror_odd_columns": 0,
+    "schema_hash": "3fa35a731febfa42fe6f8016fdb24a7fd3b8ca7790e0c1c6986caee524f53431",
+    "protocol_hash": "0476a90e5ea8f5d6759c884aeac185279aab678e9b583e7e16725048c400cfc9",
+    "feature_matrix_sha256": "2d02501177bf45e1eb2f620da158a59ff527ba0a981dba4b117df986d5df615d",
+    "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+    "elapsed_seconds": 119.74108359099955,
+    "limitation": "記述子・入力・実装の検証。物性予測精度、全stress曲線、比較手法の学習、scalar予測の鏡映整合性は別段階。"
+  },
+  "old_workstation_matrix_identical_bytes": true,
+  "old_workstation_schema_identical_except_policy_version_and_hash": true,
+  "matrix_sha256_verified": "2d02501177bf45e1eb2f620da158a59ff527ba0a981dba4b117df986d5df615d",
+  "all_10000_rerun": false,
+  "comparison": "New native GIMA computation versus actual uploaded rc1 workstation output; full array bytes and every numerical schema field compared."
+}

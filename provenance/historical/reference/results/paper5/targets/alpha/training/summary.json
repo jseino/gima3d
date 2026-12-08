@@ -1,0 +1,872 @@
+{
+  "status": "passed",
+  "experiment_hash": "5701fb77ac17a59a8bb20ae6693200486e1663f624fbe88fa5ec3076e082d917",
+  "input_manifest": {
+    "version": "2.0.0",
+    "source": {
+      "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+      "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+      "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+      "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+    },
+    "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13",
+    "n_molecules": 10000,
+    "n_features": 2756,
+    "target_names": [
+      "alpha"
+    ],
+    "target_units": [
+      "Bohr^3"
+    ],
+    "y_mean": [
+      64.60825125000007
+    ],
+    "y_scale": [
+      9.355127445918294
+    ],
+    "target_scaler_fit": "training8000_only",
+    "input_dir": "/content/TRACE3D_Paper5_Independent_Runtime_v1/jobs/run_30972a8bdaf2464fafd80c6d484e0647/inputs",
+    "group_counts": {
+      "base_even": 1400,
+      "global": 45,
+      "fixed_polarity": 36,
+      "bond_polarity": 193,
+      "graph3d": 171,
+      "angles": 220,
+      "polar_joint3": 260,
+      "torsion_even_odd": 420,
+      "gasteiger": 11
+    },
+    "reflection_policy": "mean_of_f(z)_and_f(sign*z+(sign-1)*feature_mean/feature_scale)",
+    "target_transform": {
+      "gap": "QM9_Hartree_times_27211.386245988",
+      "U0": "1000*(QM9_U0_Hartree*27.211386245988-sum_atomic_reference_eV)",
+      "atomic_reference_eV": {
+        "H": -13.61312172,
+        "C": -1029.86312267,
+        "N": -1485.30251237,
+        "O": -2042.61123593,
+        "F": -2713.48485589
+      },
+      "fitted_on_targets": false,
+      "atomic_counts_input_audit": {
+        "manifest_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+        "identity_sha256": "ae78d47ae7f01d7b006db56be679f3d9028e91e58590953633de868abe5fd58c",
+        "chunks_read": 100,
+        "records_loaded": 10000
+      }
+    },
+    "energies": "gap_meV; U0_atom_reference_corrected_meV_as_paper",
+    "schema_full_dataset_validation_passed": "fit_time_snapshot_false; final_outcome_verified_by_bound_validation_summary",
+    "learning_scope": "independent_single_target"
+  },
+  "selected_family": "residual_block",
+  "test_used_for_selection": false,
+  "configuration": {
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "ablation_family": "residual_block",
+    "device": "auto",
+    "ridge": {
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0,
+      "nthread": 2
+    },
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5
+    }
+  },
+  "runtime": {
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.3.5",
+      "torch": "2.9.1+cu126",
+      "xgboost": "2.1.4"
+    },
+    "device": "cuda"
+  },
+  "models": [
+    {
+      "family": "xgboost",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.015306734487555143,
+      "test_nmse": 0.012137592370853963,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.6327975995061084,
+          "rmse": 1.1574200133509902,
+          "r2": 0.9849008317216452
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.6174280636354709,
+          "rmse": 1.0306613401722862,
+          "r2": 0.9884401312509752
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6318979136367451,
+            "rmse": 1.0386536380125564,
+            "r2": 0.988260153345991
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6298671752102462,
+            "rmse": 1.0357021497076206,
+            "r2": 0.9883267795768154
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6220107885698873,
+            "rmse": 1.032806877985144,
+            "r2": 0.9883919525719673
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6288580304538582,
+            "rmse": 1.0476056689467896,
+            "r2": 0.9880569125943791
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6320160165424913,
+            "rmse": 1.0624748215982376,
+            "r2": 0.9877154790604643
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6348434129683278,
+            "rmse": 1.1742913057626827,
+            "r2": 0.9844574332583339
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6431321928459047,
+            "rmse": 1.1598759402469618,
+            "r2": 0.9848366859566847
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6433471967571863,
+            "rmse": 1.1727931872259816,
+            "r2": 0.9844970652549225
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6454518747624417,
+            "rmse": 1.1567707725359742,
+            "r2": 0.9849177663638143
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.6552751517376312,
+            "rmse": 1.1793439352018358,
+            "r2": 0.9843233953455893
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.6444099658142983,
+            "mae_sd": 0.00730443280801238,
+            "rmse_mean": 1.1686150281946872,
+            "rmse_sd": 0.009765303832380131,
+            "r2_mean": 0.9846064692358689,
+            "r2_sd": 0.00025701041876498293
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.6289299848826456,
+            "mae_sd": 0.004095453981533612,
+            "rmse_mean": 1.0434486312500695,
+            "rmse_sd": 0.011995037834074615,
+            "r2_mean": 0.9881502554299235,
+            "r2_sd": 0.0002735869200325668
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "model_metadata": [
+        {
+          "best_round": 4375,
+          "rounds_run": 4625,
+          "valid_nmse": 0.015756228318832777,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4375,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4306,
+          "rounds_run": 4556,
+          "valid_nmse": 0.015371762128937495,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4306,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4312,
+          "rounds_run": 4562,
+          "valid_nmse": 0.01571605141486437,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4312,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4379,
+          "rounds_run": 4629,
+          "valid_nmse": 0.015289567068647302,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4379,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        },
+        {
+          "best_round": 4248,
+          "rounds_run": 4498,
+          "valid_nmse": 0.01589210877357833,
+          "n_parameters": null,
+          "number_of_target_trees_at_best": 4248,
+          "resume_policy": "completed_model; interrupted_model_retrains_same_seed"
+        }
+      ],
+      "predictions_file": "xgboost/predictions.npz"
+    },
+    {
+      "family": "residual_flat",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0034130399990905396,
+      "test_nmse": 0.0026128596237896947,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.29058789408880953,
+          "rmse": 0.5465380547299191,
+          "r2": 0.9966332422893068
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.28361823152948784,
+          "rmse": 0.4781980011492101,
+          "r2": 0.9975115068829948
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32057030077916265,
+            "rmse": 0.5219671144034994,
+            "r2": 0.9970351193562002
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3572930511413748,
+            "rmse": 0.5540737162072545,
+            "r2": 0.9966591572933735
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.36304457640468024,
+            "rmse": 0.5653632865369178,
+            "r2": 0.9965216271161346
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32245802551697206,
+            "rmse": 0.5065531117514133,
+            "r2": 0.9972076432283606
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32341430691437956,
+            "rmse": 0.5176100573039367,
+            "r2": 0.9970844107293212
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3338868537465728,
+            "rmse": 0.5976402925617257,
+            "r2": 0.9959742130344511
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3539865583548124,
+            "rmse": 0.601477765073975,
+            "r2": 0.9959223475700614
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3717560563916635,
+            "rmse": 0.6054917077968339,
+            "r2": 0.9958677418036513
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3337992077685183,
+            "rmse": 0.600828930469236,
+            "r2": 0.9959311402308739
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.33943251160891863,
+            "rmse": 0.587897844300997,
+            "r2": 0.9961043961578877
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.3465722375740971,
+            "mae_sd": 0.01631135971492736,
+            "rmse_mean": 0.5986673080405535,
+            "rmse_sd": 0.0066366373700426405,
+            "r2_mean": 0.995959967759385,
+            "r2_sd": 8.918298900512758e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.33735605215131387,
+            "mae_sd": 0.020949159374675973,
+            "rmse_mean": 0.5331134572406043,
+            "rmse_sd": 0.025245951488972136,
+            "r2_mean": 0.9969015915446781,
+            "r2_sd": 0.0002949862272091619
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        7852033,
+        7852033,
+        7852033,
+        7852033,
+        7852033
+      ],
+      "model_metadata": [
+        {
+          "best_epoch": 112,
+          "epochs_run": 192,
+          "valid_nmse": 0.004081128857775457,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 77,
+          "epochs_run": 157,
+          "valid_nmse": 0.004133707258590473,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 100,
+          "epochs_run": 180,
+          "valid_nmse": 0.004189063771987751,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 148,
+          "epochs_run": 228,
+          "valid_nmse": 0.0041247937990170945,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        },
+        {
+          "best_epoch": 83,
+          "epochs_run": 163,
+          "valid_nmse": 0.003949156099950892,
+          "n_parameters": 7852033,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {}
+        }
+      ],
+      "predictions_file": "residual_flat/predictions.npz"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0031489615070434077,
+      "test_nmse": 0.0017569940868590295,
+      "valid_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.26518292819826045,
+          "rmse": 0.524968674806091,
+          "r2": 0.9968937398213736
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "alpha",
+          "unit": "Bohr^3",
+          "n": 1000,
+          "mae": 0.2505647411583767,
+          "rmse": 0.3921343172411352,
+          "r2": 0.9983266351868415
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3121290751333373,
+            "rmse": 0.4862768512984567,
+            "r2": 0.9974267136114009
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.32369070869295025,
+            "rmse": 0.46610657391662647,
+            "r2": 0.9976357609438959
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3002376737892955,
+            "rmse": 0.46348617603349557,
+            "r2": 0.9976622691841921
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.35156438767881254,
+            "rmse": 0.5009705665619476,
+            "r2": 0.9972688512637048
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.29989104264507604,
+            "rmse": 0.4415184279251761,
+            "r2": 0.997878619363581
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3212870932791668,
+            "rmse": 0.6192362179103736,
+            "r2": 0.995678010087157
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.34215909842177583,
+            "rmse": 0.5724631197779564,
+            "r2": 0.9963062620953171
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3043419266985807,
+            "rmse": 0.5523182503547427,
+            "r2": 0.9965616519383583
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3580064267945094,
+            "rmse": 0.5849880462600051,
+            "r2": 0.9961428632767204
+          }
+        ],
+        [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n": 1000,
+            "mae": 0.3258379417928397,
+            "rmse": 0.5867284816286065,
+            "r2": 0.9961198779063348
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.33032649739737446,
+            "mae_sd": 0.02051368330566771,
+            "rmse_mean": 0.5831468231863368,
+            "rmse_sd": 0.02440904142168722,
+            "r2_mean": 0.9961617330607775,
+            "r2_sd": 0.0003228465534826716
+          }
+        ],
+        "test": [
+          {
+            "target": "alpha",
+            "unit": "Bohr^3",
+            "n_seeds": 5,
+            "mae_mean": 0.31750257758789435,
+            "mae_sd": 0.021422053286795657,
+            "rmse_mean": 0.4716717191471405,
+            "rmse_sd": 0.022797627475310937,
+            "r2_mean": 0.9975744428733548,
+            "r2_sd": 0.0002340976668948501
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "parameter_counts": [
+        6913994,
+        6913994,
+        6913994,
+        6913994,
+        6913994
+      ],
+      "model_metadata": [
+        {
+          "best_epoch": 71,
+          "epochs_run": 151,
+          "valid_nmse": 0.004381403744031383,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5044121146202087,
+            "global": 0.5199330449104309,
+            "fixed_polarity": 0.5213671922683716,
+            "bond_polarity": 0.4557037949562073,
+            "graph3d": 0.5067294239997864,
+            "angles": 0.46615907549858093,
+            "polar_joint3": 0.4688473343849182,
+            "torsion_even_odd": 0.45348915457725525,
+            "gasteiger": 0.4998463988304138
+          }
+        },
+        {
+          "best_epoch": 112,
+          "epochs_run": 192,
+          "valid_nmse": 0.003744515193878046,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.505215048789978,
+            "global": 0.5341382622718811,
+            "fixed_polarity": 0.512870728969574,
+            "bond_polarity": 0.4435485899448395,
+            "graph3d": 0.505927562713623,
+            "angles": 0.45396703481674194,
+            "polar_joint3": 0.46178850531578064,
+            "torsion_even_odd": 0.4288106858730316,
+            "gasteiger": 0.5022664666175842
+          }
+        },
+        {
+          "best_epoch": 113,
+          "epochs_run": 193,
+          "valid_nmse": 0.003485614619202722,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5033681988716125,
+            "global": 0.5346380472183228,
+            "fixed_polarity": 0.5204675197601318,
+            "bond_polarity": 0.43900057673454285,
+            "graph3d": 0.5020981431007385,
+            "angles": 0.44961729645729065,
+            "polar_joint3": 0.46254709362983704,
+            "torsion_even_odd": 0.43682247400283813,
+            "gasteiger": 0.5022799968719482
+          }
+        },
+        {
+          "best_epoch": 68,
+          "epochs_run": 148,
+          "valid_nmse": 0.003910160252698643,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5018537044525146,
+            "global": 0.5251057147979736,
+            "fixed_polarity": 0.512854278087616,
+            "bond_polarity": 0.4599302113056183,
+            "graph3d": 0.5053988695144653,
+            "angles": 0.462022602558136,
+            "polar_joint3": 0.4686008393764496,
+            "torsion_even_odd": 0.45213016867637634,
+            "gasteiger": 0.5044676661491394
+          }
+        },
+        {
+          "best_epoch": 95,
+          "epochs_run": 175,
+          "valid_nmse": 0.003933461597150683,
+          "n_parameters": 6913994,
+          "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+          "checkpoint_every": 100,
+          "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+          "optimizer": "Adam",
+          "scheduler": "CosineAnnealingLR",
+          "group_gates": {
+            "base_even": 0.5056009292602539,
+            "global": 0.5283392667770386,
+            "fixed_polarity": 0.5147687792778015,
+            "bond_polarity": 0.4489392638206482,
+            "graph3d": 0.5037807822227478,
+            "angles": 0.46084436774253845,
+            "polar_joint3": 0.467411607503891,
+            "torsion_even_odd": 0.4368540644645691,
+            "gasteiger": 0.5011572241783142
+          }
+        }
+      ],
+      "predictions_file": "residual_block/predictions.npz"
+    }
+  ],
+  "n_features": 2756,
+  "n_targets": 1,
+  "limitation": "同一の固定分割でのモデル比較。文献ベンチマークや他記述子比較の完了を意味しない。"
+}

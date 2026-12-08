@@ -1,0 +1,1736 @@
+{
+  "status": "passed",
+  "audit_utc": "2026-12-08T01:34:24.629363+00:00",
+  "elapsed_seconds": 12.302,
+  "scope": "Read-only byte, identity, shape, structural-input and receipt audit; no uploaded code execution, feature computation or training.",
+  "source_archive": {
+    "path": "/workspace/scratch/04084ac1a473/upload/GIMA3D_Original_Paper_Input_20261208T012745196625Z.zip",
+    "sha256": "f411d4376b362d0838959f21311fa72bd2375a77f34a441d72d58b9e4f1eabac",
+    "bytes": 82051094,
+    "entries": 111,
+    "uncompressed_bytes": 238834359,
+    "crc_passed": true,
+    "paths_safe": true,
+    "duplicate_paths": 0,
+    "unexpected_files": 0
+  },
+  "trusted_anchor": {
+    "public_rc2_zip": "/workspace/scratch/04084ac1a473/paper_review_20261208/sources/GIMA3D_Public_Code_v1.0.0rc2_20261207.zip",
+    "public_rc2_sha256": "fe7c7c4b0f4b028e029f7d88a5244f850765898bd0336e4d834b0f1ca8f5b703",
+    "historical_source_zip_sha256": "e455a7709ffac23f3459c37dc978f3bff27ef603be9b4c02a8960e6a72270f05",
+    "reference_files": {
+      "source_rc1.zip": {
+        "public_zip_member": "gima3d/provenance/historical/source_rc1.zip",
+        "bytes": 302244,
+        "sha256": "e455a7709ffac23f3459c37dc978f3bff27ef603be9b4c02a8960e6a72270f05"
+      },
+      "fresh/fresh_input.py": {
+        "public_zip_member": "gima3d/provenance/historical/fresh/fresh_input.py",
+        "bytes": 8274,
+        "sha256": "e72541afdebbcfcfc8d70f2387f4da9158b8455ef644c186ab3b62f39756a450"
+      },
+      "frozen/validation_summary.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/validation_summary.json",
+        "bytes": 1025,
+        "sha256": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335"
+      },
+      "frozen/protocol.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/protocol.json",
+        "bytes": 3753,
+        "sha256": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce"
+      },
+      "frozen/dataset.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/dataset.json",
+        "bytes": 534807,
+        "sha256": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8"
+      },
+      "frozen/descriptor_schema.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/descriptor_schema.json",
+        "bytes": 1533582,
+        "sha256": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43"
+      },
+      "frozen/basis.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/basis.json",
+        "bytes": 129853,
+        "sha256": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9"
+      },
+      "frozen/targets.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/targets.json",
+        "bytes": 2581239,
+        "sha256": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92"
+      },
+      "frozen/input_summary.json": {
+        "public_zip_member": "gima3d/provenance/historical/frozen/input_summary.json",
+        "bytes": 167,
+        "sha256": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53"
+      },
+      "reference/results/paper5/input_receipt.json": {
+        "public_zip_member": "gima3d/provenance/historical/reference/results/paper5/input_receipt.json",
+        "bytes": 2278,
+        "sha256": "4a72b51add748c5cc5648bc896c067568927a44c077db02cefa5bd7e1eee5dda"
+      }
+    },
+    "source_py_files": 13,
+    "source_txt_files": 1,
+    "protocol_sources_match": true
+  },
+  "collector_check": {
+    "files_sha256_checked": 109,
+    "prior_audit_report_sha256_match": true,
+    "scientific_contents_independently_verified": true,
+    "collector_operational_statements": {
+      "computation_performed": false,
+      "training_performed": false,
+      "source_files_modified": false
+    },
+    "operational_statement_scope": "These are collector assertions; archive inspection verifies content identity, not past workstation process activity.",
+    "prior_audit_status": "workstation_reproduction_review_complete_original_input_collection_pending",
+    "prior_audit_scope": "Historical report predating collection; its pending-collection status describes that earlier stage."
+  },
+  "historically_pinned_files": {
+    "count": 9,
+    "sha256": {
+      "validation_summary.json": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335",
+      "protocol.json": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce",
+      "dataset.json": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8",
+      "descriptor_schema.json": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43",
+      "basis.json": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9",
+      "targets.json": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92",
+      "input_summary.json": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53",
+      "features_raw_float64.npy": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+      "checkpoints/inputs/manifest.json": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f"
+    },
+    "metadata_byte_equal_to_trusted_public_release": [
+      "validation_summary.json",
+      "protocol.json",
+      "dataset.json",
+      "descriptor_schema.json",
+      "basis.json",
+      "targets.json",
+      "input_summary.json"
+    ],
+    "chunk_byte_anchor_scope": "100 gzip file hashes match the received collection report; historical equivalence is independently pinned by manifest and all ordered molecular identities, not by a prior gzip-byte hash list."
+  },
+  "matrix": {
+    "shape": [
+      10000,
+      2756
+    ],
+    "dtype": "float64",
+    "all_finite": true,
+    "element_count": 27560000,
+    "bytes": 220480128,
+    "sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+    "minimum": -5.3221627773865725,
+    "maximum": 141.34584256473067,
+    "matches_original_prediction_input_receipt": true,
+    "allow_pickle": false
+  },
+  "features": {
+    "count": 2756,
+    "names_unique": true,
+    "group_counts": {
+      "base_even": 1400,
+      "global": 45,
+      "fixed_polarity": 36,
+      "bond_polarity": 193,
+      "graph3d": 171,
+      "angles": 220,
+      "polar_joint3": 260,
+      "torsion_even_odd": 420,
+      "gasteiger": 11
+    },
+    "reflection_odd_columns": 100,
+    "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+    "basis_hash": "24377ec62a9a059a491b1c7bff14b9fb2f280ea95d30ff0ca22db2f0c87cdf8d",
+    "scaler_finite_positive": true
+  },
+  "dataset": {
+    "count": 10000,
+    "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+    "split_sizes": {
+      "train": 8000,
+      "valid": 1000,
+      "test": 1000
+    },
+    "splits_disjoint_complete": true,
+    "row_order_identical_across_inputs_targets_dataset": true,
+    "targets_shape": [
+      10000,
+      15
+    ],
+    "targets_all_finite": true,
+    "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13"
+  },
+  "molecular_inputs": {
+    "chunks": 100,
+    "records": 10000,
+    "assignment_members": 10033,
+    "assignment_count_distribution": {
+      "1": 9975,
+      "2": 21,
+      "4": 4
+    },
+    "atom_count_distribution": {
+      "5": 5,
+      "4": 4,
+      "3": 2,
+      "8": 53,
+      "6": 12,
+      "7": 20,
+      "11": 377,
+      "9": 107,
+      "10": 227,
+      "14": 1144,
+      "12": 653,
+      "17": 1169,
+      "15": 1237,
+      "13": 971,
+      "16": 1225,
+      "18": 896,
+      "20": 644,
+      "19": 619,
+      "21": 168,
+      "23": 20,
+      "22": 330,
+      "26": 16,
+      "24": 101
+    },
+    "ordered_molecule_input_sha256": "0734c9f861f92cef9db229a730c878fabd28c279c7fd5222f3b42f7e53ce30d0",
+    "manifest_file_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+    "manifest_canonical_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+    "manifest_identity_sha256": "ae78d47ae7f01d7b006db56be679f3d9028e91e58590953633de868abe5fd58c",
+    "all_record_chunk_graph_serialization_digests_verified": true,
+    "coordinate_values_finite_and_atom_order_bound": true,
+    "molecular_binary_base64_valid": true,
+    "molecular_binary_scope": "Serialization bytes and encoding checked; RDKit binaries were not deserialized in this standard-library/NumPy audit."
+  },
+  "prediction_receipt_binding": {
+    "all_four_source_identities_match": true,
+    "targets_match": true,
+    "input_manifest_and_molecule_count_match": true,
+    "groups_and_dimensions_match": true,
+    "receipt_member": {
+      "public_zip_member": "gima3d/provenance/historical/reference/results/paper5/input_receipt.json",
+      "bytes": 2278,
+      "sha256": "4a72b51add748c5cc5648bc896c067568927a44c077db02cefa5bd7e1eee5dda"
+    },
+    "target_names": [
+      "mu",
+      "alpha",
+      "gap",
+      "U0",
+      "Cv"
+    ],
+    "target_units": [
+      "D",
+      "Bohr^3",
+      "meV",
+      "meV",
+      "cal/(mol K)"
+    ]
+  },
+  "validation_scope": {
+    "historical_summary_byte_identical_to_trusted": true,
+    "bound_recorded_checks": 900051,
+    "validation_chunks_in_this_archive": 0,
+    "geometric_checks_rerun_in_this_audit": 0,
+    "statement": "The 900051 figure is a historically bound validation-summary value. This original-input archive contains molecular input chunks, not the detailed geometry-validation chunks."
+  },
+  "publication_review": {
+    "scientific_input_files": [
+      "validation_summary.json",
+      "protocol.json",
+      "dataset.json",
+      "descriptor_schema.json",
+      "basis.json",
+      "targets.json",
+      "input_summary.json",
+      "features_raw_float64.npy",
+      "checkpoints/inputs/manifest.json",
+      "checkpoints/inputs/chunk_000000.json.gz",
+      "checkpoints/inputs/chunk_000001.json.gz",
+      "checkpoints/inputs/chunk_000002.json.gz",
+      "checkpoints/inputs/chunk_000003.json.gz",
+      "checkpoints/inputs/chunk_000004.json.gz",
+      "checkpoints/inputs/chunk_000005.json.gz",
+      "checkpoints/inputs/chunk_000006.json.gz",
+      "checkpoints/inputs/chunk_000007.json.gz",
+      "checkpoints/inputs/chunk_000008.json.gz",
+      "checkpoints/inputs/chunk_000009.json.gz",
+      "checkpoints/inputs/chunk_000010.json.gz",
+      "checkpoints/inputs/chunk_000011.json.gz",
+      "checkpoints/inputs/chunk_000012.json.gz",
+      "checkpoints/inputs/chunk_000013.json.gz",
+      "checkpoints/inputs/chunk_000014.json.gz",
+      "checkpoints/inputs/chunk_000015.json.gz",
+      "checkpoints/inputs/chunk_000016.json.gz",
+      "checkpoints/inputs/chunk_000017.json.gz",
+      "checkpoints/inputs/chunk_000018.json.gz",
+      "checkpoints/inputs/chunk_000019.json.gz",
+      "checkpoints/inputs/chunk_000020.json.gz",
+      "checkpoints/inputs/chunk_000021.json.gz",
+      "checkpoints/inputs/chunk_000022.json.gz",
+      "checkpoints/inputs/chunk_000023.json.gz",
+      "checkpoints/inputs/chunk_000024.json.gz",
+      "checkpoints/inputs/chunk_000025.json.gz",
+      "checkpoints/inputs/chunk_000026.json.gz",
+      "checkpoints/inputs/chunk_000027.json.gz",
+      "checkpoints/inputs/chunk_000028.json.gz",
+      "checkpoints/inputs/chunk_000029.json.gz",
+      "checkpoints/inputs/chunk_000030.json.gz",
+      "checkpoints/inputs/chunk_000031.json.gz",
+      "checkpoints/inputs/chunk_000032.json.gz",
+      "checkpoints/inputs/chunk_000033.json.gz",
+      "checkpoints/inputs/chunk_000034.json.gz",
+      "checkpoints/inputs/chunk_000035.json.gz",
+      "checkpoints/inputs/chunk_000036.json.gz",
+      "checkpoints/inputs/chunk_000037.json.gz",
+      "checkpoints/inputs/chunk_000038.json.gz",
+      "checkpoints/inputs/chunk_000039.json.gz",
+      "checkpoints/inputs/chunk_000040.json.gz",
+      "checkpoints/inputs/chunk_000041.json.gz",
+      "checkpoints/inputs/chunk_000042.json.gz",
+      "checkpoints/inputs/chunk_000043.json.gz",
+      "checkpoints/inputs/chunk_000044.json.gz",
+      "checkpoints/inputs/chunk_000045.json.gz",
+      "checkpoints/inputs/chunk_000046.json.gz",
+      "checkpoints/inputs/chunk_000047.json.gz",
+      "checkpoints/inputs/chunk_000048.json.gz",
+      "checkpoints/inputs/chunk_000049.json.gz",
+      "checkpoints/inputs/chunk_000050.json.gz",
+      "checkpoints/inputs/chunk_000051.json.gz",
+      "checkpoints/inputs/chunk_000052.json.gz",
+      "checkpoints/inputs/chunk_000053.json.gz",
+      "checkpoints/inputs/chunk_000054.json.gz",
+      "checkpoints/inputs/chunk_000055.json.gz",
+      "checkpoints/inputs/chunk_000056.json.gz",
+      "checkpoints/inputs/chunk_000057.json.gz",
+      "checkpoints/inputs/chunk_000058.json.gz",
+      "checkpoints/inputs/chunk_000059.json.gz",
+      "checkpoints/inputs/chunk_000060.json.gz",
+      "checkpoints/inputs/chunk_000061.json.gz",
+      "checkpoints/inputs/chunk_000062.json.gz",
+      "checkpoints/inputs/chunk_000063.json.gz",
+      "checkpoints/inputs/chunk_000064.json.gz",
+      "checkpoints/inputs/chunk_000065.json.gz",
+      "checkpoints/inputs/chunk_000066.json.gz",
+      "checkpoints/inputs/chunk_000067.json.gz",
+      "checkpoints/inputs/chunk_000068.json.gz",
+      "checkpoints/inputs/chunk_000069.json.gz",
+      "checkpoints/inputs/chunk_000070.json.gz",
+      "checkpoints/inputs/chunk_000071.json.gz",
+      "checkpoints/inputs/chunk_000072.json.gz",
+      "checkpoints/inputs/chunk_000073.json.gz",
+      "checkpoints/inputs/chunk_000074.json.gz",
+      "checkpoints/inputs/chunk_000075.json.gz",
+      "checkpoints/inputs/chunk_000076.json.gz",
+      "checkpoints/inputs/chunk_000077.json.gz",
+      "checkpoints/inputs/chunk_000078.json.gz",
+      "checkpoints/inputs/chunk_000079.json.gz",
+      "checkpoints/inputs/chunk_000080.json.gz",
+      "checkpoints/inputs/chunk_000081.json.gz",
+      "checkpoints/inputs/chunk_000082.json.gz",
+      "checkpoints/inputs/chunk_000083.json.gz",
+      "checkpoints/inputs/chunk_000084.json.gz",
+      "checkpoints/inputs/chunk_000085.json.gz",
+      "checkpoints/inputs/chunk_000086.json.gz",
+      "checkpoints/inputs/chunk_000087.json.gz",
+      "checkpoints/inputs/chunk_000088.json.gz",
+      "checkpoints/inputs/chunk_000089.json.gz",
+      "checkpoints/inputs/chunk_000090.json.gz",
+      "checkpoints/inputs/chunk_000091.json.gz",
+      "checkpoints/inputs/chunk_000092.json.gz",
+      "checkpoints/inputs/chunk_000093.json.gz",
+      "checkpoints/inputs/chunk_000094.json.gz",
+      "checkpoints/inputs/chunk_000095.json.gz",
+      "checkpoints/inputs/chunk_000096.json.gz",
+      "checkpoints/inputs/chunk_000097.json.gz",
+      "checkpoints/inputs/chunk_000098.json.gz",
+      "checkpoints/inputs/chunk_000099.json.gz"
+    ],
+    "scientific_input_file_count": 109,
+    "report_files_separate_from_scientific_inputs": [
+      "COLLECTION_REPORT.json",
+      "WORKSTATION_REPRODUCTION_AUDIT.json"
+    ],
+    "environment_path_or_sensitive_key_findings": [],
+    "scientific_files_with_findings": [],
+    "scope": "Structured JSON string/key scan, including all decompressed molecular inputs; numeric NPY loaded with pickle disabled. Software versions and old namespace identifiers are scientific provenance."
+  },
+  "safe_extraction": {
+    "directory": "/workspace/scratch/04084ac1a473/paper_finalize_20261208/integrity/original_input",
+    "scientific_files": 109,
+    "all_original_bytes_preserved_and_rehashed": true
+  },
+  "files": [
+    {
+      "path": "COLLECTION_REPORT.json",
+      "bytes": 13094,
+      "sha256": "9f17da40e84086b62774b24d616ed3311a46b388575073e2926616688ab63e1c",
+      "classification": "collection_or_prior_audit_report"
+    },
+    {
+      "path": "WORKSTATION_REPRODUCTION_AUDIT.json",
+      "bytes": 11479,
+      "sha256": "cd555e6e63c35af12cffdd5d989b94e23661619b1963407856dea0702212e5fc",
+      "classification": "collection_or_prior_audit_report"
+    },
+    {
+      "path": "basis.json",
+      "bytes": 129853,
+      "sha256": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000000.json.gz",
+      "bytes": 102416,
+      "sha256": "38ada0cae55bbe02f800f29cee629fc3401a047af2cd3bafdf216d29b1a01ab1",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000001.json.gz",
+      "bytes": 106915,
+      "sha256": "d5439cf8069edc1736dc0b5b159284a8b0caa710afc3b99537469e2321bc0e43",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000002.json.gz",
+      "bytes": 125349,
+      "sha256": "84a8ea285f8f464b7730e052c1a0780cefe97f44d9944819efd11abfb3dd50e3",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000003.json.gz",
+      "bytes": 116654,
+      "sha256": "991dc5b4f48674a93288d8c0480426745634eed5747d7181912566fa76087f7e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000004.json.gz",
+      "bytes": 117764,
+      "sha256": "e29f0122dccb6fd22bab2349f3faf69d02c13b164aec405b8007f64b3e889b4e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000005.json.gz",
+      "bytes": 122577,
+      "sha256": "b7e596a226194b250ff36b044f0da0da0971faa8611095215f522708bdf27e1a",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000006.json.gz",
+      "bytes": 124347,
+      "sha256": "02b613d66a537a4fe2cbd1f37caceea16b23c2298ffc6dfa26e44e40385ee9e4",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000007.json.gz",
+      "bytes": 108448,
+      "sha256": "6a64bb1e291c813c2fa473269f1b05d9e141432b7f1cfc0dac9aa472e89f6095",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000008.json.gz",
+      "bytes": 114746,
+      "sha256": "42bccee68b0861d40bcb33eab6190296e0277f504f495ad763587ca7f04831f1",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000009.json.gz",
+      "bytes": 112865,
+      "sha256": "1a72d8422ff34526e308924cf40f62458a81188f13488d5cf2373e6146056c0e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000010.json.gz",
+      "bytes": 130235,
+      "sha256": "d2820f934d7e0375318d2d00a3e91bf222cbdd5d1ef823b48245528dd3e6a526",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000011.json.gz",
+      "bytes": 132313,
+      "sha256": "044ac4b3847ef335e344d4727e4a8516c095accd6e6ad9f8139b03d04ded10a5",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000012.json.gz",
+      "bytes": 138751,
+      "sha256": "52e2278ed31510abf5a0daea1b8baec01d7172144827de94ce2d2888962ad6f4",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000013.json.gz",
+      "bytes": 125163,
+      "sha256": "1328edf71201a5305d214234bdc526c40c21c9fb0d852e716dcf7bd25b34d783",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000014.json.gz",
+      "bytes": 130067,
+      "sha256": "fd924e285d082ce90aaaf756e6a919c9bf3c4f5862980628ae24060aa27ca0af",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000015.json.gz",
+      "bytes": 134408,
+      "sha256": "21025ff27c8e21a127ed9133deefdad3323fb34934986ec9ea1f2e9079bbc673",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000016.json.gz",
+      "bytes": 138204,
+      "sha256": "7c5adf7e2eee9afacfc4cb9c86263c408706e065b8059caf89142c99ce6d1515",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000017.json.gz",
+      "bytes": 131758,
+      "sha256": "2cdc24b6e921160ff1bb8a86149d887f9fed2894d2fc6150869e7471c8666b1e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000018.json.gz",
+      "bytes": 134925,
+      "sha256": "8db8973a9b15a789d14c0167a73384a21ebc1aed3a3f02b9fd58d1d15dbfd47c",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000019.json.gz",
+      "bytes": 137130,
+      "sha256": "ffe05081194a8197b89391d6d6c819835ea37df94128f3314aefd76f7ab52d29",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000020.json.gz",
+      "bytes": 129597,
+      "sha256": "c948670f4e7645d722144205edf1b7a1aed6b2045199c5467a34a06e04662103",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000021.json.gz",
+      "bytes": 134919,
+      "sha256": "e6ef84e8b9fc79cfc6c949212be5538c9dc63f3a681c088f6341185a27da9b58",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000022.json.gz",
+      "bytes": 136247,
+      "sha256": "4c22af1620810a3654322bac7ce3704c88ed2495fe8eed174ef4f7a490916d2e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000023.json.gz",
+      "bytes": 135549,
+      "sha256": "33559189de708c455527cae825c6e0f2750e07100fc232606fc2f53230b4706f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000024.json.gz",
+      "bytes": 130655,
+      "sha256": "a65c8581729119fc9a06861685fa0ff552c797461f7cbba18679cae8df130142",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000025.json.gz",
+      "bytes": 122072,
+      "sha256": "1d51f941f47e8421072650406e1c7342206254b926ce54387ba160c8b01139be",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000026.json.gz",
+      "bytes": 132446,
+      "sha256": "d2e85296d9c2f730c7f0ceb3ad8efdfa5a617d23cc3091cf25bf46298e0e7a30",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000027.json.gz",
+      "bytes": 128205,
+      "sha256": "9f56600026486a5979aeb7a116c40c97de41fa523a082fab4a53cddf9c08a903",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000028.json.gz",
+      "bytes": 131102,
+      "sha256": "9eed3953311cdbba1a45b2057664db1124b6dbcc337472395a04f32054864821",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000029.json.gz",
+      "bytes": 128924,
+      "sha256": "9def08560e9f18dd5878eec1bafd2606f46940ed8bc9769e7a67d64ef4321fa0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000030.json.gz",
+      "bytes": 133259,
+      "sha256": "ae9d601be8e6b4d931e4f9bfd3ffff7498452cbce4983245312b6c6d369480bf",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000031.json.gz",
+      "bytes": 134103,
+      "sha256": "4ea2a983b4770808c99b8c6cf4113b8096964875f8d35e190c88e0af93441880",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000032.json.gz",
+      "bytes": 132761,
+      "sha256": "ebe2ebd246922c9dbf04c6b2d5154cb52cd2b34802098d37e41c633e604f6422",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000033.json.gz",
+      "bytes": 129232,
+      "sha256": "fcef317677f6a8b4e5de8309d5a32e20f3dc296fbcc731f54f85b2bb2fc66cce",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000034.json.gz",
+      "bytes": 132620,
+      "sha256": "de9703a04b34031e3322b85229d7a9d18d8a12e2cc00d64dc2f022435d95de13",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000035.json.gz",
+      "bytes": 126484,
+      "sha256": "92a5c456f3f0381f566e6d31555f337a8ee786899ac27b2fd6ff04f2cd8e1214",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000036.json.gz",
+      "bytes": 116652,
+      "sha256": "8cfe1aff7dbd831f9c8939927550b6f1e820d41839f283dc98cd16d9c7d356f5",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000037.json.gz",
+      "bytes": 106314,
+      "sha256": "de18ba49e3e60b4feb4d1d1633acb1def7e4488ed4346ef9044e34de8b70eaf9",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000038.json.gz",
+      "bytes": 104682,
+      "sha256": "306694eceb526d6600b0e573b41ea409290e1c83a4901841bdcf83241b33a398",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000039.json.gz",
+      "bytes": 144398,
+      "sha256": "1d0d3c1dab18396d170423d620da3d95436469da168224c848e069821d01a51c",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000040.json.gz",
+      "bytes": 137471,
+      "sha256": "81e9b0c0b5780b71eea3310f3f84f786f25b1ff83727b19ddaf4714d0c7159a4",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000041.json.gz",
+      "bytes": 119158,
+      "sha256": "e24323407b270d0b9d0a85ecca8213491adf0cd8a79995260721eb3212959ef8",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000042.json.gz",
+      "bytes": 119864,
+      "sha256": "06b69a2799bd3fc70104667ec26bfa0dd6377c1e833a90ca4cfe7434d91d788f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000043.json.gz",
+      "bytes": 122947,
+      "sha256": "fa31d63dd53553067f5ce945ac4e6e0dfa994412f87aace5aec6d50ea7265c81",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000044.json.gz",
+      "bytes": 126054,
+      "sha256": "b770d3194c6a07da9181012d8472e28095857d1ca94ebe490a2d0e8e09257ffc",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000045.json.gz",
+      "bytes": 115926,
+      "sha256": "e203bb8b61d9db74e39163033015a76d5a227b7c56435f38e573c88772db726f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000046.json.gz",
+      "bytes": 126287,
+      "sha256": "024840d5f5eafd037db3dc6038cc352d31ec7e88e6b91d36bc1cfefcc472eaf9",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000047.json.gz",
+      "bytes": 130463,
+      "sha256": "d78a4cac086b24a1f308d0ada5ead149a0341f461182908927c3c3b84978afd8",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000048.json.gz",
+      "bytes": 122887,
+      "sha256": "a35471717d648003a12da2bed63975e379fc0dc316370b4d36da6b74500ca1d0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000049.json.gz",
+      "bytes": 128548,
+      "sha256": "714cbd1ee45800ee3ca337eded26947c0841f0245fcd6acbd515982dd47c74fa",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000050.json.gz",
+      "bytes": 123466,
+      "sha256": "bc938eba62a494d9337e9248863d6e09d50eaa67bb7e4176b1d3bf11501e6bf3",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000051.json.gz",
+      "bytes": 130234,
+      "sha256": "0bbd30574dc64f381b7f09b17dc14bb1b1fd7a8a34a41e278df2b07f8b8b4902",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000052.json.gz",
+      "bytes": 121184,
+      "sha256": "d9938e57dc9c92900bb2182223cb068745ba39be14833a540386e03353db6cd0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000053.json.gz",
+      "bytes": 124969,
+      "sha256": "b42e6724e106e0cb437ace916cd5c380478c5a5c9f9dfe08b2bb18ec43b37725",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000054.json.gz",
+      "bytes": 132402,
+      "sha256": "7c572461063a95c425ac0b9bd9c7e3abae73f493c6ce3c23eb8b7ce3af0d92fa",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000055.json.gz",
+      "bytes": 127326,
+      "sha256": "c1ff57f4d66198d29b3ccace1293e8e8e34725642a4dabb33cd12acb8e44b940",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000056.json.gz",
+      "bytes": 149981,
+      "sha256": "bf3697ad4349d666938c15680b60b927b548ec148ef826a40a45a19ba5de946e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000057.json.gz",
+      "bytes": 151036,
+      "sha256": "ae70ce9488899574f7991571aa8bcf74a48f1551d34a9164b91a03dcf53fe5f2",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000058.json.gz",
+      "bytes": 155322,
+      "sha256": "252dda27465545178365dabf1c58beb1c98b9711f8fc77da758b4ca9e1cca940",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000059.json.gz",
+      "bytes": 156122,
+      "sha256": "ed5cbe2a58ab2a262fb6787eadae71ed76cf6f97dbdf17c9e2e9e28fd7419568",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000060.json.gz",
+      "bytes": 147427,
+      "sha256": "623a30ce7ccba31862ab22db20f54c9edf4d8554cccbdd10f28d277317770e3f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000061.json.gz",
+      "bytes": 143585,
+      "sha256": "7f674d4f9d8070c1c6215740bbc8e43768dfbbb190af30ca1968970b8386a729",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000062.json.gz",
+      "bytes": 150760,
+      "sha256": "89b64af2167700c530208c3959998670ee41b8e9ca2ba0cfba503e917bfd95c0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000063.json.gz",
+      "bytes": 155737,
+      "sha256": "5a30be68d67ffff110077d32eacb366c23e084408edb91fa110874aa41cc21bf",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000064.json.gz",
+      "bytes": 140408,
+      "sha256": "1338a1387e1afdfe45f4b4e117dd8d9960870e1bd4fc805f7d3492502170d86d",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000065.json.gz",
+      "bytes": 153771,
+      "sha256": "2c1e950769b39467ca3dae042f3b3414ae5e6f8d51c93b9c6693820b37e9e4aa",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000066.json.gz",
+      "bytes": 153295,
+      "sha256": "e0a4a3630c911ca1b07d7f9eb437a26ad953faa708396cf83ecb94add6636ff1",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000067.json.gz",
+      "bytes": 152942,
+      "sha256": "fb2caf5d6ea1d401777388fdb8032227a3005c81ca19f970a1b12c71db11043b",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000068.json.gz",
+      "bytes": 132698,
+      "sha256": "ffb17f17959c60ad47a0c9dadbc667771c46887cd9110603c1a4187ffce3b10b",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000069.json.gz",
+      "bytes": 150730,
+      "sha256": "5b3d8b3829c2fa1bb8d0acb2e6c8dff4f705a72b12ef5ad92b4f505cba57e68a",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000070.json.gz",
+      "bytes": 140745,
+      "sha256": "7849f16c752c73a903b3d25f892a82199df678aadddfbdd5d9a8f0f55de9ea4a",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000071.json.gz",
+      "bytes": 152973,
+      "sha256": "53a51e8b59e817779f26a70d2de4758cc92c6e471f923f85b4ba5d17aef888c0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000072.json.gz",
+      "bytes": 153157,
+      "sha256": "2256bfb24bbd2555841c27355d21c232e9536772fee6548f825b8fda73cff110",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000073.json.gz",
+      "bytes": 152459,
+      "sha256": "56575c7305b9e3c23da6f0e9410cfc86f1f66d9f6a677c46b770106b772d653b",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000074.json.gz",
+      "bytes": 138262,
+      "sha256": "00d61a506a8de725c7b45d9b835fe635011c5b18768fbb067099d4f9820ad66a",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000075.json.gz",
+      "bytes": 151998,
+      "sha256": "d27ca1932f103e2d484d7f0b2e93c871837cd68d0995461369a199041b8bd55d",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000076.json.gz",
+      "bytes": 133103,
+      "sha256": "88298c64744a7e79fb179f00613963918d1e9b5649139720ca4381f9962f91aa",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000077.json.gz",
+      "bytes": 148002,
+      "sha256": "d733c8570ad034350312cfeff7352dee7a11aeb8ffd537de1137b74712281176",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000078.json.gz",
+      "bytes": 147216,
+      "sha256": "c2637c4a5fb000581851bcb2b27123e354fce5451b0e131e9885e0c70cc66ad8",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000079.json.gz",
+      "bytes": 146563,
+      "sha256": "281f8d4f43e40bd10e3a4ebf4ffa5169e9e948479f0e38995bb0cf366aff43d9",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000080.json.gz",
+      "bytes": 148303,
+      "sha256": "309db97a82dcf295214dcd22e156209ee890de033123c2fdfcf13c9627d93c30",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000081.json.gz",
+      "bytes": 151818,
+      "sha256": "487031d5b6520d277f5ebe8eb73635df542060b6b278565a7ef50ecbcc2f4553",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000082.json.gz",
+      "bytes": 145505,
+      "sha256": "cfce93b240fe2c80c80e893feb8c8fd1302100c372727fa91c8217884641a46b",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000083.json.gz",
+      "bytes": 131746,
+      "sha256": "741209c64ac5012ab772ef3f0f9e390c95cbc3fbae0f6f32f3f8f8436b8ff314",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000084.json.gz",
+      "bytes": 137082,
+      "sha256": "169902fed78834d63b3608d2a5a7b59025e1a472792f98b1549757eceeb6bb36",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000085.json.gz",
+      "bytes": 132167,
+      "sha256": "9c4ae21b639d2258f29620ae31b3a001d2f46b67fe17d2745de2e93d35a8448f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000086.json.gz",
+      "bytes": 147418,
+      "sha256": "af922e05a4b96048c50c325069703fb03bde993dd2eaa6c031e4bca857719ffd",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000087.json.gz",
+      "bytes": 123663,
+      "sha256": "002bf06f90097310a872e625f44499d230eed4ef4ad522f5dcc7aaa087e5176c",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000088.json.gz",
+      "bytes": 132747,
+      "sha256": "e89ecda237738786fdfa3e29c6c15ea4823f68e193513b89695b6dc2884b6fb0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000089.json.gz",
+      "bytes": 138049,
+      "sha256": "55dc00cfb740023d1a3a42b3c461be7a487785c4ccff3144835c722754144845",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000090.json.gz",
+      "bytes": 146756,
+      "sha256": "0a4e1e115d62ebcf797e6dc8ee3889f0ca7a191d9606b895d3f164d415ffd796",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000091.json.gz",
+      "bytes": 144181,
+      "sha256": "c5fcaca1600afc3bd2f07c5484fb6040595d3b26c6b2fb11a00516ab79f21648",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000092.json.gz",
+      "bytes": 142221,
+      "sha256": "6c506f0ddfe28f6657bccecb110b6ac235661a3ea55a1715dce7105557a3da1e",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000093.json.gz",
+      "bytes": 139322,
+      "sha256": "7b99a2d9ce9cfd8f523c74c39d340925969c0790aa03c5169f02a87422de700f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000094.json.gz",
+      "bytes": 148532,
+      "sha256": "b0946c397dcc7b68cfca76bd1bc978c09f808da02861a68ec2591d5b552d08df",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000095.json.gz",
+      "bytes": 143779,
+      "sha256": "2262511524849f9fd32f337284865ae2d8f9c5633bd79fc0b2b322a79651fdd0",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000096.json.gz",
+      "bytes": 148017,
+      "sha256": "6b2aaa6983ef66876abbabbf63bdd8c672bf71c739b83f9b4069aeabd611b996",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000097.json.gz",
+      "bytes": 133159,
+      "sha256": "f9cacc6c94e91549caeed3bd1a21763b47f61ef9c4ad9c6ff0ca5f0570692ab2",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000098.json.gz",
+      "bytes": 140711,
+      "sha256": "fb06438e858b10ae065b3e15ef28fbdfefb504dae532dac2fef2071f05e1a5a6",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000099.json.gz",
+      "bytes": 148468,
+      "sha256": "492dc42067f726157f03802a62fee016e3ef7aadcc000588b6e2063393651506",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "checkpoints/inputs/manifest.json",
+      "bytes": 98854,
+      "sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "dataset.json",
+      "bytes": 534807,
+      "sha256": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "descriptor_schema.json",
+      "bytes": 1533582,
+      "sha256": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "features_raw_float64.npy",
+      "bytes": 220480128,
+      "sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "input_summary.json",
+      "bytes": 167,
+      "sha256": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "protocol.json",
+      "bytes": 3753,
+      "sha256": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "targets.json",
+      "bytes": 2581239,
+      "sha256": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92",
+      "classification": "scientific_input"
+    },
+    {
+      "path": "validation_summary.json",
+      "bytes": 1025,
+      "sha256": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335",
+      "classification": "scientific_input"
+    }
+  ],
+  "chunks": [
+    {
+      "path": "checkpoints/inputs/chunk_000000.json.gz",
+      "records": 100,
+      "payload_sha256": "6ec535177a8440996f6acb1eee9bedd8484a3470b78e9b34cb37d46b64f3f508",
+      "first_gdb_id": 1,
+      "last_gdb_id": 103
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000001.json.gz",
+      "records": 100,
+      "payload_sha256": "5dea31437da306345cd4b854a07052baefa3c5dea0c2b19e901350338c2da8e3",
+      "first_gdb_id": 104,
+      "last_gdb_id": 205
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000002.json.gz",
+      "records": 100,
+      "payload_sha256": "96ff753f3252eca958ba967c446f96b9fd417fb38ac1e2760f8f8fa1f1e74c5b",
+      "first_gdb_id": 206,
+      "last_gdb_id": 309
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000003.json.gz",
+      "records": 100,
+      "payload_sha256": "8beaa0589ae0adde3541da9fa69fb729158320b384ac315cf75ebe2ea9e11fe1",
+      "first_gdb_id": 310,
+      "last_gdb_id": 409
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000004.json.gz",
+      "records": 100,
+      "payload_sha256": "6fff3b977bb62d4a642c924de293a7a693c9e42444d69143e2ea57de144f7e1e",
+      "first_gdb_id": 410,
+      "last_gdb_id": 509
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000005.json.gz",
+      "records": 100,
+      "payload_sha256": "b77ff0d629f27769c73410489052152a51f122eaa863e825524edea8b7ee4fa7",
+      "first_gdb_id": 510,
+      "last_gdb_id": 609
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000006.json.gz",
+      "records": 100,
+      "payload_sha256": "c815ea929366e1e5829fa556877d2aea0d0c728c7eb2042d437e850ba8660c23",
+      "first_gdb_id": 610,
+      "last_gdb_id": 709
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000007.json.gz",
+      "records": 100,
+      "payload_sha256": "3702c2c8da02266aa1b3336eb4745cfd36a824d059b7db6594051d44018d3acc",
+      "first_gdb_id": 710,
+      "last_gdb_id": 813
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000008.json.gz",
+      "records": 100,
+      "payload_sha256": "f9c186c416085640848a17355338ff105f19a00772d00cfcf088a818fd93e8ed",
+      "first_gdb_id": 814,
+      "last_gdb_id": 925
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000009.json.gz",
+      "records": 100,
+      "payload_sha256": "403878b35c3f4599c1c265c51180811f407a4a56c247fecbe15edd5979ef0372",
+      "first_gdb_id": 926,
+      "last_gdb_id": 1026
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000010.json.gz",
+      "records": 100,
+      "payload_sha256": "cbf015beea6e3ea6d3f4f9117748fa1598cc3a9244a9c9e0c381ab664ea29615",
+      "first_gdb_id": 1027,
+      "last_gdb_id": 1131
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000011.json.gz",
+      "records": 100,
+      "payload_sha256": "a884a6147c573320eca76670e567913008fe550c7b53cf2b36f6d57a610dd762",
+      "first_gdb_id": 1132,
+      "last_gdb_id": 1231
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000012.json.gz",
+      "records": 100,
+      "payload_sha256": "243eee7ffcdb734e251e0882739c6e27c567433b303ca6c002e69aff2c022ba1",
+      "first_gdb_id": 1233,
+      "last_gdb_id": 1337
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000013.json.gz",
+      "records": 100,
+      "payload_sha256": "ade6d1b0d6e010e399b2ee27f5d5836c2de8308e6b69339f95b96a55db78b585",
+      "first_gdb_id": 1338,
+      "last_gdb_id": 1437
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000014.json.gz",
+      "records": 100,
+      "payload_sha256": "5a819184df2c1de6f7ad20e5aff9656dd2017e6ccc22fa3cca58e1b1f74d83bd",
+      "first_gdb_id": 1438,
+      "last_gdb_id": 1537
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000015.json.gz",
+      "records": 100,
+      "payload_sha256": "5ecb1c55300ebbd5f09ab79cae7d3a34c38ae7705db5d2720c32dfaeff334fd8",
+      "first_gdb_id": 1538,
+      "last_gdb_id": 1643
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000016.json.gz",
+      "records": 100,
+      "payload_sha256": "0cae99c45dddf4f96307c90e2bfa3fad380fd232f2de1ae9fffc2d3898327363",
+      "first_gdb_id": 1644,
+      "last_gdb_id": 1751
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000017.json.gz",
+      "records": 100,
+      "payload_sha256": "e995c30c5ebba877678f3263868137bdf5417f045a64d4268239a8ecc0b60466",
+      "first_gdb_id": 1752,
+      "last_gdb_id": 1852
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000018.json.gz",
+      "records": 100,
+      "payload_sha256": "51f67dcfac0d61bc5bf52b3c82e467d71edeeffceea5a5ce843ab235d93fcb77",
+      "first_gdb_id": 1853,
+      "last_gdb_id": 1952
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000019.json.gz",
+      "records": 100,
+      "payload_sha256": "8c5cf415c18b6c5cdd1725d3d9c695896609375dcbaf407513087a8d1e62a71d",
+      "first_gdb_id": 1953,
+      "last_gdb_id": 2053
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000020.json.gz",
+      "records": 100,
+      "payload_sha256": "85d9e73c05e1c190a1c0e8f5400a767a6e6a256e9ba18b817289a9f26ed47b10",
+      "first_gdb_id": 2054,
+      "last_gdb_id": 2153
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000021.json.gz",
+      "records": 100,
+      "payload_sha256": "095b36dcb63188c5181a24adb0cdf414fa746c15724be2df93130d15781b0703",
+      "first_gdb_id": 2154,
+      "last_gdb_id": 2253
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000022.json.gz",
+      "records": 100,
+      "payload_sha256": "761ae3940e60b4d512850a40d993dbe8db3690eab206a416e43f2de15d4cca5e",
+      "first_gdb_id": 2254,
+      "last_gdb_id": 2353
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000023.json.gz",
+      "records": 100,
+      "payload_sha256": "26346b26c83e3e6fc7f6d0f3f913cd589ac2c0c052ece736f6901b72c1bce6ae",
+      "first_gdb_id": 2354,
+      "last_gdb_id": 2456
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000024.json.gz",
+      "records": 100,
+      "payload_sha256": "bf68bfeb21db500af85ed2d975bc61ca416345b0bdabfb7586b542d4124e1b5e",
+      "first_gdb_id": 2457,
+      "last_gdb_id": 2556
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000025.json.gz",
+      "records": 100,
+      "payload_sha256": "a56439eac53a4d2e1bf9eb54edd4e9af68f86cafaafb4bd21eceb5129b558453",
+      "first_gdb_id": 2557,
+      "last_gdb_id": 2656
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000026.json.gz",
+      "records": 100,
+      "payload_sha256": "513acdef76ea8600f58a42e7cfa582fd5067e75a40c32a527b3cebec83a1fc98",
+      "first_gdb_id": 2657,
+      "last_gdb_id": 2756
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000027.json.gz",
+      "records": 100,
+      "payload_sha256": "fd28747be8a1ef533728869070a7a11dfdff52978082d73232ee0d3c970ee8b0",
+      "first_gdb_id": 2757,
+      "last_gdb_id": 2856
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000028.json.gz",
+      "records": 100,
+      "payload_sha256": "2a1a27616bc472657722aead009381f52c75409ca9482deaf035722044486d36",
+      "first_gdb_id": 2857,
+      "last_gdb_id": 2956
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000029.json.gz",
+      "records": 100,
+      "payload_sha256": "df26565897c7f43b56ad60c49b661dcde1e18bc4fc24b9f3eda1575528f11e23",
+      "first_gdb_id": 2957,
+      "last_gdb_id": 3056
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000030.json.gz",
+      "records": 100,
+      "payload_sha256": "44decc3d1360e54137b73ee92272a69666aab882dae91377919066fe13976ef0",
+      "first_gdb_id": 3057,
+      "last_gdb_id": 3156
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000031.json.gz",
+      "records": 100,
+      "payload_sha256": "275828900279d29ca41a93b7e7414da40d1bf333a6de44c7f9001bc8e69fd4d8",
+      "first_gdb_id": 3157,
+      "last_gdb_id": 3256
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000032.json.gz",
+      "records": 100,
+      "payload_sha256": "e8de9282847d097488d20e901deeab2e5a5054c39f633cda529d1721be1904fd",
+      "first_gdb_id": 3257,
+      "last_gdb_id": 3356
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000033.json.gz",
+      "records": 100,
+      "payload_sha256": "d773aa0ed650d940a63a409296d94f8843278dee4139ea66e99198cf082e942e",
+      "first_gdb_id": 3357,
+      "last_gdb_id": 3456
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000034.json.gz",
+      "records": 100,
+      "payload_sha256": "4426d954249fed8d0551121a57cf67428ec4c0c89bc8ae9a1dd124d8cb4871ae",
+      "first_gdb_id": 3457,
+      "last_gdb_id": 3556
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000035.json.gz",
+      "records": 100,
+      "payload_sha256": "dfb0a4286aa6b09507ad588fcacb62e39636b1dfebc5d845fb6085ac4df8bff9",
+      "first_gdb_id": 3557,
+      "last_gdb_id": 3656
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000036.json.gz",
+      "records": 100,
+      "payload_sha256": "6bff274bf559bb9fc736ff30d2f8ccf876687b10ffb2adf173d5b5f545fe5437",
+      "first_gdb_id": 3657,
+      "last_gdb_id": 3758
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000037.json.gz",
+      "records": 100,
+      "payload_sha256": "4d8553e4c0eeadb92970d093360bc1afabde528523c83beddeda01e23187aa51",
+      "first_gdb_id": 3759,
+      "last_gdb_id": 3864
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000038.json.gz",
+      "records": 100,
+      "payload_sha256": "bb7c57921c9b5b7aa56b0c9c9494b7ef6219b6f7f789308377d550cbbde897c5",
+      "first_gdb_id": 3865,
+      "last_gdb_id": 3971
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000039.json.gz",
+      "records": 100,
+      "payload_sha256": "2f1c9fe02776ee079f6357a639ae9d05965d2c2aa8ff7a7875a9c1edbed9b95e",
+      "first_gdb_id": 3972,
+      "last_gdb_id": 4072
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000040.json.gz",
+      "records": 100,
+      "payload_sha256": "ef1330d62a9fff28dc6fd047b0a31edd5e9a8c7829022b5f79e8b2ff909cb8a6",
+      "first_gdb_id": 4073,
+      "last_gdb_id": 4172
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000041.json.gz",
+      "records": 100,
+      "payload_sha256": "8724b08c5886e2bd375c11c004d6c47d53c7cc88029ca83dd0f7a69935ed8c93",
+      "first_gdb_id": 4173,
+      "last_gdb_id": 4280
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000042.json.gz",
+      "records": 100,
+      "payload_sha256": "4fced5bf0c7cd5a8b186bbd4be8d800772cd42af342edaf0f75820a70401cb17",
+      "first_gdb_id": 4281,
+      "last_gdb_id": 4386
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000043.json.gz",
+      "records": 100,
+      "payload_sha256": "270722ea2eaae8379fa6124b7119b2d2f70818edb3d7c8b01bc2ed41515e85d8",
+      "first_gdb_id": 4387,
+      "last_gdb_id": 4502
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000044.json.gz",
+      "records": 100,
+      "payload_sha256": "e5f30e31fb8e0e460741513fc0b418e971d551ec037adedd9a0ee1ce7d0e84d7",
+      "first_gdb_id": 4503,
+      "last_gdb_id": 4605
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000045.json.gz",
+      "records": 100,
+      "payload_sha256": "cb2d8ab5103f333be684fcb71b218ade1f33b04d8424ce03132d69179d9a804e",
+      "first_gdb_id": 4606,
+      "last_gdb_id": 4715
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000046.json.gz",
+      "records": 100,
+      "payload_sha256": "e79d73500ae20dbdc7a6bc84b8d8a692bd2f239d0c875ed4857e6aaf4603ab2e",
+      "first_gdb_id": 4716,
+      "last_gdb_id": 4816
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000047.json.gz",
+      "records": 100,
+      "payload_sha256": "7469cb9ae5857ceeaf57c5302c49a3ec4b3922692d37d4639152b7c6d8747345",
+      "first_gdb_id": 4817,
+      "last_gdb_id": 4929
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000048.json.gz",
+      "records": 100,
+      "payload_sha256": "92189e9428f1db4360ec281e27a82fed11d46aa864a216ba0108cb3920f81994",
+      "first_gdb_id": 4930,
+      "last_gdb_id": 5044
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000049.json.gz",
+      "records": 100,
+      "payload_sha256": "5b36fa0faa10a87640298bc2c72382655decec7acf3e0552f9621b8bcb80afae",
+      "first_gdb_id": 5045,
+      "last_gdb_id": 5146
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000050.json.gz",
+      "records": 100,
+      "payload_sha256": "053c2ce10b52ca339ececee6bb5f69e1469c6c9dbef56f31e4b2af0e3c2d8a4f",
+      "first_gdb_id": 5147,
+      "last_gdb_id": 5246
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000051.json.gz",
+      "records": 100,
+      "payload_sha256": "11df2027d6ca1032847a3c9c20bed690d85ba44d6468aeb87bc5b5d7891b646b",
+      "first_gdb_id": 5247,
+      "last_gdb_id": 5350
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000052.json.gz",
+      "records": 100,
+      "payload_sha256": "9ca3c317899fb3d5aa3ba5798e93431cdf43680fbc4f4ec517ccd5a77d1152ff",
+      "first_gdb_id": 5351,
+      "last_gdb_id": 5456
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000053.json.gz",
+      "records": 100,
+      "payload_sha256": "b98ab9d8ee9c485e34c03ea5294b625d3cd1f4e3ff343b7a467fba6b156e2e77",
+      "first_gdb_id": 5457,
+      "last_gdb_id": 5556
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000054.json.gz",
+      "records": 100,
+      "payload_sha256": "c5e5a33ee361ef7fe1294f08eb65739515fbef028569d57b8723de450d2bb750",
+      "first_gdb_id": 5558,
+      "last_gdb_id": 5661
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000055.json.gz",
+      "records": 100,
+      "payload_sha256": "69fca9a29766acecbfa46543fdc69f3b01768eedd95dfb67efda98eed8dbda46",
+      "first_gdb_id": 5662,
+      "last_gdb_id": 5762
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000056.json.gz",
+      "records": 100,
+      "payload_sha256": "926136f4cdb6b3a52cdfe29082f7ee619080f1c9abcba0b1a827bf1eb69cb472",
+      "first_gdb_id": 5763,
+      "last_gdb_id": 5862
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000057.json.gz",
+      "records": 100,
+      "payload_sha256": "927107e18c262365364b974d0bb9e151cb1dbb396102d94ab40311ab79f8480c",
+      "first_gdb_id": 5863,
+      "last_gdb_id": 5962
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000058.json.gz",
+      "records": 100,
+      "payload_sha256": "422247c5daeeef3c9fdace0457c2a4afadbf8a642b8ebddcf40618b80b98b4ef",
+      "first_gdb_id": 5963,
+      "last_gdb_id": 6072
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000059.json.gz",
+      "records": 100,
+      "payload_sha256": "46d9a0ed334cf5d8467da3ba31f2641b6119417ce09ac57db330aad66232db19",
+      "first_gdb_id": 6075,
+      "last_gdb_id": 6178
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000060.json.gz",
+      "records": 100,
+      "payload_sha256": "5ba2fe2ea58557abf9ebf9921f82137ca5c34bcbeec8345d496f67d2a79d2844",
+      "first_gdb_id": 6179,
+      "last_gdb_id": 6280
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000061.json.gz",
+      "records": 100,
+      "payload_sha256": "87371cbd0618c6250d9a178e04e02dd5b35d7e1ea461567d78bd092b6a39c4c7",
+      "first_gdb_id": 6281,
+      "last_gdb_id": 6388
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000062.json.gz",
+      "records": 100,
+      "payload_sha256": "bcb65853e743820e2923aec19c0c9d184495f09a2e62d468f28ffb38cab82b1d",
+      "first_gdb_id": 6389,
+      "last_gdb_id": 6495
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000063.json.gz",
+      "records": 100,
+      "payload_sha256": "0851878b2c0e71b8048462ce0f3c55bba46cc9e42fbc331f9d4573589b4b83df",
+      "first_gdb_id": 6496,
+      "last_gdb_id": 6596
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000064.json.gz",
+      "records": 100,
+      "payload_sha256": "0ad023e72fbef255f15e35a4a9091f0d0cf8fc3376460d351971b393ebd5580d",
+      "first_gdb_id": 6597,
+      "last_gdb_id": 6698
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000065.json.gz",
+      "records": 100,
+      "payload_sha256": "b8463e4c84362468931e2e1851ab48873e399bbc3ece7ddbf780447a9c39dc61",
+      "first_gdb_id": 6699,
+      "last_gdb_id": 6811
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000066.json.gz",
+      "records": 100,
+      "payload_sha256": "1f8eb640389a0d4d4c02a65c6678157b47b4ba2d350533a5bbac08240d82738b",
+      "first_gdb_id": 6812,
+      "last_gdb_id": 6911
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000067.json.gz",
+      "records": 100,
+      "payload_sha256": "29e4f1d16305116305dac3ab9d44162ea63ef61fdbcdccfcbb774265170f8203",
+      "first_gdb_id": 6912,
+      "last_gdb_id": 7011
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000068.json.gz",
+      "records": 100,
+      "payload_sha256": "9d1f8390753841cdc0d83e573fe62533e248b4459b41428c133d780a719abd50",
+      "first_gdb_id": 7012,
+      "last_gdb_id": 7111
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000069.json.gz",
+      "records": 100,
+      "payload_sha256": "53a55d01d13c00688b2b34cb1cde8ab5b2f5271023869bf901de5990b027e51c",
+      "first_gdb_id": 7112,
+      "last_gdb_id": 7213
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000070.json.gz",
+      "records": 100,
+      "payload_sha256": "8a010a50c7b999e402fd0dff2d22a9f5186b90d9879ce1c2c0a429a9979f5f5e",
+      "first_gdb_id": 7214,
+      "last_gdb_id": 7326
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000071.json.gz",
+      "records": 100,
+      "payload_sha256": "3171e80d605c1142919c845384bf5066af8f5f38e27bb3301e7f8c67cfec776a",
+      "first_gdb_id": 7327,
+      "last_gdb_id": 7454
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000072.json.gz",
+      "records": 100,
+      "payload_sha256": "386b2dbfaf0628f7ae6a51a3fc6585a31b6d1c4716a54547add286150d0f09c6",
+      "first_gdb_id": 7455,
+      "last_gdb_id": 7554
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000073.json.gz",
+      "records": 100,
+      "payload_sha256": "36f5ae6827ef2aa13883fb9bf75ec922f4d9eb69192a60843aa68b1d7f6d74c2",
+      "first_gdb_id": 7555,
+      "last_gdb_id": 7666
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000074.json.gz",
+      "records": 100,
+      "payload_sha256": "03844a6cb42f99e16fc0529786321d7952eeeeb68b9b15c012fa95b69f3b22e3",
+      "first_gdb_id": 7667,
+      "last_gdb_id": 7766
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000075.json.gz",
+      "records": 100,
+      "payload_sha256": "3f75d827ce16058b8ac4afdb570db4a3761754e449b578222abe345f96fc8f11",
+      "first_gdb_id": 7767,
+      "last_gdb_id": 7868
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000076.json.gz",
+      "records": 100,
+      "payload_sha256": "449d10c52d25af190c419f2e47deeb710a9a643147cdffa55fc59db0c2cc9662",
+      "first_gdb_id": 7869,
+      "last_gdb_id": 7968
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000077.json.gz",
+      "records": 100,
+      "payload_sha256": "0cd33eaef597ebe212992d642f07c93c1418a8780c07d4902487eb759d7ec31e",
+      "first_gdb_id": 7969,
+      "last_gdb_id": 8068
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000078.json.gz",
+      "records": 100,
+      "payload_sha256": "d09e97786f14ab5b5e0034c0d07d6fffdd414f5c928ebcdb77ef51480b65dc27",
+      "first_gdb_id": 8069,
+      "last_gdb_id": 8168
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000079.json.gz",
+      "records": 100,
+      "payload_sha256": "9a08c69ed6c7fa3d1250c54552479e7b875c0b7a5872ee4c7ff7091dd98a5098",
+      "first_gdb_id": 8169,
+      "last_gdb_id": 8271
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000080.json.gz",
+      "records": 100,
+      "payload_sha256": "9574d6de73398e5e728926db4e41a8076232c247e269ab8bd2467ab69fa1220d",
+      "first_gdb_id": 8272,
+      "last_gdb_id": 8371
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000081.json.gz",
+      "records": 100,
+      "payload_sha256": "2dde34f5f1209fa31940a67c70e505a8e130cd33a614d20eace65cb39949339a",
+      "first_gdb_id": 8372,
+      "last_gdb_id": 8471
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000082.json.gz",
+      "records": 100,
+      "payload_sha256": "3313725dfbd94edc02333e2c3d616b73cd490d71b3715d995553fc81042565d6",
+      "first_gdb_id": 8472,
+      "last_gdb_id": 8571
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000083.json.gz",
+      "records": 100,
+      "payload_sha256": "ff2a787f2bf303e48d97436abb3382c42efc0f6c388a1dec5ce3562b1642d95d",
+      "first_gdb_id": 8572,
+      "last_gdb_id": 8671
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000084.json.gz",
+      "records": 100,
+      "payload_sha256": "1f00afc440f628807b4a6053024c9de8edb8199f4ccb30a3e22857fdd7acfac9",
+      "first_gdb_id": 8672,
+      "last_gdb_id": 8771
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000085.json.gz",
+      "records": 100,
+      "payload_sha256": "c14548fdac5b6fe43ab41c5116de6c3eb06339d9835b69c1aef9f7c357844ab1",
+      "first_gdb_id": 8772,
+      "last_gdb_id": 8871
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000086.json.gz",
+      "records": 100,
+      "payload_sha256": "19952a082b8b6a62d431af053c78f718692ba2c15504c628ad5319ae8fcb63b9",
+      "first_gdb_id": 8872,
+      "last_gdb_id": 8971
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000087.json.gz",
+      "records": 100,
+      "payload_sha256": "9276e6ffaadc68f6fba956f272150be0b153d9d712544afafbbf86e6deb447ba",
+      "first_gdb_id": 8972,
+      "last_gdb_id": 9071
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000088.json.gz",
+      "records": 100,
+      "payload_sha256": "8a27d39c3977d4485dafe20a807326695bc9b23de9a4d5815b5f6ea1e3d23eb8",
+      "first_gdb_id": 9072,
+      "last_gdb_id": 9171
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000089.json.gz",
+      "records": 100,
+      "payload_sha256": "ba5a5bf65236a2541f13e09de668d9668c06695823de6a5e4fdc59af901dadf4",
+      "first_gdb_id": 9172,
+      "last_gdb_id": 9272
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000090.json.gz",
+      "records": 100,
+      "payload_sha256": "34dc5bcf88a0f49b1efb9ef9cd105c08beb718470a6ce310cf1f64dfd23f76a3",
+      "first_gdb_id": 9273,
+      "last_gdb_id": 9373
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000091.json.gz",
+      "records": 100,
+      "payload_sha256": "57c21c4559e58acb2c6fc75c0d96fcdabfb929ec8bf66cf8970c5687334d0ca9",
+      "first_gdb_id": 9374,
+      "last_gdb_id": 9473
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000092.json.gz",
+      "records": 100,
+      "payload_sha256": "b24ac4debfec9aacd51ea19a5b79c50faec96120bc0c784cc69ea5f25958b15c",
+      "first_gdb_id": 9474,
+      "last_gdb_id": 9573
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000093.json.gz",
+      "records": 100,
+      "payload_sha256": "a8bb57d2b6ee60756befa490fee4b64e56579503e53194ec542fa01709b4b9c2",
+      "first_gdb_id": 9574,
+      "last_gdb_id": 9673
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000094.json.gz",
+      "records": 100,
+      "payload_sha256": "e6ec69128a7fd4a89a942ab46be70bfbbd76688b42d9111f06cbe7774557dd3a",
+      "first_gdb_id": 9674,
+      "last_gdb_id": 9773
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000095.json.gz",
+      "records": 100,
+      "payload_sha256": "0dc3927840b34b6cd44cf74306e86587f2db979bfc4799988e3ae2c2c5ed23fc",
+      "first_gdb_id": 9774,
+      "last_gdb_id": 9873
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000096.json.gz",
+      "records": 100,
+      "payload_sha256": "8aed65596acd564cb2b8cd97d7ac29168e8f64efb03bbc3f76a0a20daf21c4fa",
+      "first_gdb_id": 9874,
+      "last_gdb_id": 9973
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000097.json.gz",
+      "records": 100,
+      "payload_sha256": "442b67f62c9583aa8816de3a99ce39f73060fb8c49b2e320049e87dca3402492",
+      "first_gdb_id": 9974,
+      "last_gdb_id": 10073
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000098.json.gz",
+      "records": 100,
+      "payload_sha256": "e97ab6d313d9767ae551a1cb98e0f405021b009d740c5a48b48c140609efe4a8",
+      "first_gdb_id": 10074,
+      "last_gdb_id": 10174
+    },
+    {
+      "path": "checkpoints/inputs/chunk_000099.json.gz",
+      "records": 100,
+      "payload_sha256": "6330e924987f4acdc505acae3daadf5869984c54c6df9d604f01322e95890b70",
+      "first_gdb_id": 10175,
+      "last_gdb_id": 10276
+    }
+  ]
+}

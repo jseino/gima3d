@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gima3d"
+version = "1.0.0rc3"
+description = "Chemically structured molecular descriptors and the GIMA-3D QM9 reference workflow"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+license-files = ["LICENSE", "src/vendor/LICENSE"]
+authors = [{name = "Junji Seino"}]
+keywords = ["molecular descriptors", "QM9", "cheminformatics", "interpretability"]
+dependencies = ["numpy==2.3.5", "rdkit==2026.9.2", "networkx==3.7"]
+
+[project.optional-dependencies]
+analysis = ["pandas>=2.2,<3", "matplotlib>=3.10,<4"]
+train = ["torch==2.9.1", "scikit-learn==1.8.0", "xgboost==2.1.4"]
+comparators = ["dscribe==2.1.2", "ase==3.25.0", "numba==0.68.1", "llvmlite==0.50.0", "joblib>=1.4,<2"]
+visnet = ["torch==2.9.1", "torch-geometric==2.8.1", "scikit-learn==1.8.0", "xgboost==2.1.4"]
+dev = ["pytest>=8,<10", "build>=1.2,<2"]
+
+[project.scripts]
+gima3d = "gima3d.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["gima3d_completion_merge", "gima3d_external_features", "gima3d_external_run", "gima3d_external_stress", "gima3d_hdad", "gima3d_mbdf", "gima3d_parallel", "gima3d_rdkit", "gima3d_visnet", "gima3d_visnet_run"]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["gima3d*", "gima3d_fixed*", "gima3d_next*", "vendor*"]
+
+[tool.setuptools.package-data]
+gima3d_fixed = ["uncharacterized_official.txt"]
+vendor = ["LICENSE", "*.txt", "*.json", "hdad_faber2017/README", "hdad_faber2017/PROVENANCE.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

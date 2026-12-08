@@ -1,0 +1,54 @@
+{
+  "release": "1.0.0rc2",
+  "status": "passed",
+  "public_pytest_passed": 84,
+  "descriptor_smoke_molecules": 46,
+  "descriptor_smoke_checks_passed": 4164,
+  "descriptor_smoke_columns": 72,
+  "fresh_smoke_matches_uploaded_workstation_matrix_bytes": true,
+  "scratch_replacement_resume_verified": true,
+  "full_width_cpu_learner_smoke_passed": true,
+  "model_state_and_prediction_exact_equivalence_families": [
+    "mlp",
+    "residual_flat",
+    "residual_block"
+  ],
+  "reaggregated_individual_evaluations": 290,
+  "reaggregated_summary_rows": 62,
+  "regenerated_quantitative_figures": 4,
+  "regenerated_tables": 7,
+  "old_namespace_in_active_implementation": false,
+  "new_10000_recalculation_performed": false,
+  "new_full_property_training_performed": false,
+  "actual_v2_workstation_qsub_executed": false,
+  "reports": {
+    "source_verification.json": {
+      "sha256": "52ef44fc0dd087b3bf2fb2a91fab4611ab21893aaad3d024f301d20cb1b78b94",
+      "status": "passed"
+    },
+    "namespace_audit.json": {
+      "sha256": "445fa75d98564d27032036f4330507fc988698faeb5e23568b33e7b65089492d",
+      "status": "passed"
+    },
+    "native_smoke_rename_equivalence.json": {
+      "sha256": "1769a78aa0acef0c6f5bbcc2b9ddc8c43cb23b270bbb8b515d0a55873b598a62",
+      "status": "passed"
+    },
+    "native_checkpoint_resume.json": {
+      "sha256": "4b052113b39bc0eddff13f3880b3c9e2bef3d152ccb4ddf559a9b6e24e1ba943",
+      "status": "passed"
+    },
+    "reaggregation_rename_equivalence.json": {
+      "sha256": "bf0c2d9174e742f479ebb2d8807af0414aa7d5e419e80baaaa1d6aeb53dd0d0c",
+      "status": "passed"
+    },
+    "runtime_smoke.json": {
+      "sha256": "c2c9802fc22ecb08b74b0e5c7330b18ebf1b40a324e9cd56057a0b76df3abf9f",
+      "status": "passed"
+    },
+    "fixture_rename_equivalence.json": {
+      "sha256": "dcd4e5ee57930aaef816a0fe684675a65c097785ee39554355dabd2035c780f3",
+      "status": "passed"
+    }
+  }
+}

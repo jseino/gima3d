@@ -1,0 +1,142 @@
+{
+  "training_protocol": "trace3d_next_single_target_paper_v2",
+  "input": {
+    "version": "2.0.0",
+    "source": {
+      "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+      "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+      "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+      "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+    },
+    "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13",
+    "n_molecules": 10000,
+    "n_features": 2756,
+    "target_names": [
+      "U0"
+    ],
+    "target_units": [
+      "meV"
+    ],
+    "y_mean": [
+      -65794.26582285158
+    ],
+    "y_scale": [
+      11271.474059072441
+    ],
+    "target_scaler_fit": "training8000_only",
+    "input_dir": "/content/TRACE3D_Paper5_Independent_Runtime_v1/jobs/run_30972a8bdaf2464fafd80c6d484e0647/inputs",
+    "group_counts": {
+      "base_even": 1400,
+      "global": 45,
+      "fixed_polarity": 36,
+      "bond_polarity": 193,
+      "graph3d": 171,
+      "angles": 220,
+      "polar_joint3": 260,
+      "torsion_even_odd": 420,
+      "gasteiger": 11
+    },
+    "reflection_policy": "mean_of_f(z)_and_f(sign*z+(sign-1)*feature_mean/feature_scale)",
+    "target_transform": {
+      "gap": "QM9_Hartree_times_27211.386245988",
+      "U0": "1000*(QM9_U0_Hartree*27.211386245988-sum_atomic_reference_eV)",
+      "atomic_reference_eV": {
+        "H": -13.61312172,
+        "C": -1029.86312267,
+        "N": -1485.30251237,
+        "O": -2042.61123593,
+        "F": -2713.48485589
+      },
+      "fitted_on_targets": false,
+      "atomic_counts_input_audit": {
+        "manifest_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+        "identity_sha256": "ae78d47ae7f01d7b006db56be679f3d9028e91e58590953633de868abe5fd58c",
+        "chunks_read": 100,
+        "records_loaded": 10000
+      }
+    },
+    "energies": "gap_meV; U0_atom_reference_corrected_meV_as_paper",
+    "schema_full_dataset_validation_passed": "fit_time_snapshot_false; final_outcome_verified_by_bound_validation_summary",
+    "learning_scope": "independent_single_target"
+  },
+  "target_names": [
+    "U0"
+  ],
+  "target_units": [
+    "meV"
+  ],
+  "configuration": {
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "ablation_family": "residual_block",
+    "device": "auto",
+    "ridge": {
+      "alphas": [
+        0.1,
+        1.0,
+        10.0,
+        100.0
+      ]
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0,
+      "nthread": 2
+    },
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5
+    }
+  },
+  "runtime": {
+    "versions": {
+      "python": "3.13.16",
+      "numpy": "2.3.5",
+      "torch": "2.9.1+cu126",
+      "xgboost": "2.1.4"
+    },
+    "device": "cuda"
+  },
+  "sources": {
+    "train.py": "da5cfbae554e6ba61dd5d671625e75fbdb1af486b3336565739dd0e1b34b1944",
+    "models.py": "87afb9ed556e9c7f66e2d5e312ba1715191492cc462188470c0d846cb2d63488"
+  },
+  "selection": "minimum_ensemble_validation_mean_normalized_squared_error",
+  "scalar_reflection": "mean_of_original_and_affine_mirror_prediction",
+  "ridge_seeds": "deterministic_first_seed_only",
+  "nn_training_objective": "MSE_of_symmetrized_prediction",
+  "ridge_xgb_training_objective": "MSE_on_original_plus_mirrored_training_rows",
+  "xgb_early_stopping": "MAE_of_symmetrized_validation_prediction",
+  "primary_metrics": "mean_and_sample_SD_of_per_seed_metrics; not_ensemble_metrics",
+  "paper_profile": "independent_single_target; gated_block64; residual_width512_depth6",
+  "test_used_for_selection": false
+}

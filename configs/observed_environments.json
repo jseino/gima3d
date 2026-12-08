@@ -1,0 +1,34 @@
+{
+  "descriptor_generation": {
+    "python": "3.13.18",
+    "numpy": "2.3.5",
+    "rdkit": "2026.09.2",
+    "networkx": "3.7"
+  },
+  "model_training": {
+    "python": "3.13.16",
+    "numpy": "2.3.5",
+    "torch": "2.9.1+cu126",
+    "sklearn": "1.8.0",
+    "xgboost": "2.1.4",
+    "rdkit": "2026.09.2",
+    "networkx": "3.7",
+    "cuda_runtime": "12.6",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4"
+  },
+  "visnet": {
+    "cuda_available": true,
+    "cuda_runtime": "12.6",
+    "gpu_name": "Tesla T4",
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "python": "3.13.16",
+    "rdkit": "2026.09.2",
+    "sklearn": "1.8.0",
+    "torch": "2.9.1+cu126",
+    "torch_geometric": "2.8.1",
+    "xgboost": "2.1.4"
+  },
+  "note": "Observed runtime records; not a complete dependency lock. CUDA hardware and Python patch versions are recorded separately from the release test environment."
+}

@@ -1,0 +1,173 @@
+{
+  "version": "2.1.0",
+  "input_kind": "historical-paper",
+  "source_results": {
+    "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+    "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+    "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+    "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+  },
+  "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13",
+  "config": {
+    "edition": "2.0.0",
+    "scope": "GIMA_only_paper_primary_five_independent_targets",
+    "targets": [
+      "mu",
+      "alpha",
+      "gap",
+      "U0",
+      "Cv"
+    ],
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "device": "auto",
+    "ablation_family": "residual_block",
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "nthread": 2,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0
+    },
+    "stress": {
+      "enabled": true,
+      "n_background": 1500,
+      "n_local": 40,
+      "n_torsion": 150,
+      "n_mirror": 250,
+      "seed": 42,
+      "noise_levels": [
+        0,
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01
+      ],
+      "stretch_levels": [
+        0,
+        0.0001,
+        0.001,
+        0.01,
+        0.05
+      ],
+      "bend_levels": [
+        0,
+        0.01,
+        0.1,
+        1,
+        5
+      ],
+      "torsion_angles_deg": [
+        -180,
+        -165,
+        -150,
+        -135,
+        -120,
+        -105,
+        -90,
+        -75,
+        -60,
+        -45,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165
+      ],
+      "prediction_responses": false
+    },
+    "protocol_notes": {
+      "paper_source": "GIMA_3D_manuscript_methods_revised_20261113.docx",
+      "xgboost_source": "revised manuscript profile; older exploratory notebook differed",
+      "primary_metric": "individual seed mean and sample SD, not ensemble score",
+      "split": "validated fixed10000 seed42 8000/1000/1000",
+      "parity_change": "2756-column fixed mapping includes100oddcolumns; scalar model output averaged over original and affine-reflected input",
+      "cross_descriptor_status": "not included in this GIMA-only next-stage notebook; old test scores cannot be transplanted to changed molecules",
+      "prior_stress_cohort_change": "same sample counts and levels, selected from the new fixed training IDs; no reuse of old rows"
+    },
+    "input_kind": "historical-paper"
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "torch": "2.9.1+cpu",
+    "sklearn": "1.8.0",
+    "xgboost": "2.1.4",
+    "rdkit": "2026.09.2",
+    "networkx": "3.7",
+    "cuda_runtime": null,
+    "cuda_available": false,
+    "gpu_name": null
+  },
+  "source_hashes": {
+    "gima3d_next/__init__.py": "eb5580dc48ab4c779934de91a3bec74c5465d3a98f8c54ca340ad583c75d8b11",
+    "gima3d_next/baseline.py": "d2d5be10a35fe760d6495bdeb86909fff27592b2dc456e2272512f4575bb6285",
+    "gima3d_next/core.py": "9f147b42a3107ffeee4e174101d5d20e296cf8cec49d9d485939b0432487cec7",
+    "gima3d_next/models.py": "87afb9ed556e9c7f66e2d5e312ba1715191492cc462188470c0d846cb2d63488",
+    "gima3d_next/report.py": "ad8a22e952f1cedef32541130228fc8cd976bedfcfd698b353d8aa6c14793bdf",
+    "gima3d_next/run.py": "8103fd137262965c1421548fe01a40a378eed6dd0b01c46538e27314a217249c",
+    "gima3d_next/runtime_check.py": "39643bf773d3b8e9af480fc77ca3545e7ebde52e9f6bc2e1792dfa47cd93851b",
+    "gima3d_next/stress.py": "b6cae3f423e1fe8f9222ab9079d15eb15d83b40625afda5971eb8440c6f7aaeb",
+    "gima3d_next/train.py": "ae2204f3e1d75d1e8a1e616c8ca7cef435d4b9e7f19bb233cdebf052a884728d",
+    "gima3d_fixed/__init__.py": "924073840e6c42fc9e8732bb5f4a602f7d0bdaff46ae85cae85ea72222f99745",
+    "gima3d_fixed/bond_assignment.py": "e11d5b3b9514991bd0c72d14f4d4d67d8e577b5e0705021d46e3769981f9a494",
+    "gima3d_fixed/checkpoint.py": "f0cdc1ea57c13573abc40fa97a0c13d84f474fccd23d1c0c56ad888d2c7f677d",
+    "gima3d_fixed/common_input.py": "1a58d52eb3e64e93baf8beb5f0ff5b8287ce7ee2816fafea110faadae9a2d906",
+    "gima3d_fixed/dataset_policy.py": "74e6fda6afa02bfacf2c134456468f61ac7001ef68d5584ae4a72d4e3fc88b8c",
+    "gima3d_fixed/descriptor.py": "12dbfb41e230dc8b265d43914fb3d25be8138d2d4395c4e8a3d90e0db52cf1c8",
+    "gima3d_fixed/features.py": "175b0f444781f72f22461cc2c85bb0dd61d81d869d1274c62acdbc75ac296101",
+    "gima3d_fixed/formulas.py": "5a325b28c9663730af52b919daffab2a1be5264dec038b832acdae0c5a34db50",
+    "gima3d_fixed/geometry.py": "d8776c70d003310e50c4cff13d59a9111cf62ad12a06444e605214b800b87131",
+    "gima3d_fixed/molecule.py": "b6c7c07f0d27beb9612da2efa075efd73d40a1295071c3b025941d1475f5bd9e",
+    "gima3d_fixed/pipeline.py": "9f4e83f041db16e5d56c304633f0ca8f63e8a6752d7b1831b9adf56862a43c76",
+    "gima3d_fixed/public_data.py": "2467f27f64d8b367435a070f1e4562de65d7431a0e6c72aa268f636020752fdf",
+    "gima3d_fixed/uncharacterized_official.txt": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+    "gima3d_fixed/validation.py": "0050e6e2a825bbf034b211be08c87385c39d4d099f743d0f9d007c4e078a63d4",
+    "gima3d/paper_input.py": "7007c8ff0ad3864dae05b6fe93a8eb69717347a1d617e0bfcf2af24343a1c76f",
+    "gima3d/historical.py": "2999bab88dce400ff072e0ceefe65dd420b568bbf28424b9d116c152cb7bae63",
+    "gima3d/input_validation.py": "e25bfc947e5958f6981e76f76321db21086be4fdc6d51e589fde740af051585b",
+    "gima3d/reference.py": "f953af81011e85d74d95640258a4702af9338cef6f066f446cc8797feadb3854",
+    "gima3d/resources.py": "147e031f7264ca1c53ceefe9692e10f0f59716958abc340b42eea40481e68ead"
+  }
+}

@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\centering
+\caption{完成した固定長表現の構造応答と識別。}
+\label{tab:descriptor-response}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrrr}
+\toprule
+Representation & $D$ & Torsion & Mirror & Tor. pairs & Mir. pairs & NN $P_1$ \\
+\midrule
+GIMA-3D & 2756 & 0.2048 & 0.2304 & 0 & 13 & 0.2727 \\
+SOAP & 840 & 0.2531 & $\leq\tau$ & 0 & 250 & 0.1372 \\
+MBTR & 2868 & 0.1889 & $\leq\tau$ & 0 & 250 & 0.1554 \\
+HDAD-adapted & 5033 & 0.6906 & $\leq\tau$ & 0 & 250 & 0.2034 \\
+MBDF & 234 & 0.0160 & $\leq\tau$ & 2 & 250 & 0.0466 \\
+RDKit-All & 2654 & 0.1503 & $\leq\tau$ & 5 & 250 & 0.6275 \\
+RDKit-FP+2D & 2230 & $\leq\tau$ & $\leq\tau$ & 37800 & 250 & 0.5527 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $D$は採用特徴数を表す。応答距離は訓練標準偏差で規格化した無次元量である。Tor. pairsとMir. pairsは、距離が$\tau$以下となった配座対数（全37,800対）と鏡映対数（全250対）。NN $P_1$は背景1,500分子の最近傍距離の第1百分位。\end{minipage}
+\end{table}

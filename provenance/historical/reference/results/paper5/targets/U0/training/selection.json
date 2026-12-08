@@ -1,0 +1,11 @@
+{
+  "experiment_hash": "973d1e71bc7955ecdc469abad38d7287a10ec6810d0eeb795c8c6133a7167c02",
+  "selected_family": "residual_block",
+  "valid_nmse_by_family": {
+    "xgboost": 0.002197916404299808,
+    "residual_flat": 0.0007190658577750686,
+    "residual_block": 0.0003254615966286821
+  },
+  "rule": "minimum_ensemble_validation_mean_normalized_squared_error",
+  "test_used_for_selection": false
+}

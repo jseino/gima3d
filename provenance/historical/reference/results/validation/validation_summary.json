@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "mode": "paper",
+  "n_expected": 10000,
+  "n_validated": 10000,
+  "n_checks": 900051,
+  "all_fixed_10000_validated": true,
+  "property_training_run": false,
+  "n_features": 2756,
+  "group_counts": {
+    "base_even": 1400,
+    "global": 45,
+    "fixed_polarity": 36,
+    "bond_polarity": 193,
+    "graph3d": 171,
+    "angles": 220,
+    "polar_joint3": 260,
+    "torsion_even_odd": 420,
+    "gasteiger": 11
+  },
+  "n_mirror_odd_columns": 100,
+  "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+  "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+  "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+  "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+  "elapsed_seconds": 28206.376994274,
+  "limitation": "記述子・入力・実装の検証。物性予測精度、全stress曲線、比較手法の学習、scalar予測の鏡映整合性は別段階。"
+}

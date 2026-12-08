@@ -1,0 +1,1448 @@
+{
+  "status": "passed",
+  "audit_utc": "2026-12-08T01:38:44.845387+00:00",
+  "elapsed_seconds": 24.029,
+  "scope": "Independent read-only audit of saved historical validation records and binding to recovered original input; no geometry validation, feature calculation or training rerun.",
+  "trusted_anchor": {
+    "archive_name": "GIMA3D_Public_Code_v1.0.0rc2_20261207.zip",
+    "sha256": "fe7c7c4b0f4b028e029f7d88a5244f850765898bd0336e4d834b0f1ca8f5b703",
+    "historical_source_member": "gima3d/provenance/historical/source_rc1.zip",
+    "historical_source_sha256": "e455a7709ffac23f3459c37dc978f3bff27ef603be9b4c02a8960e6a72270f05"
+  },
+  "validation_source": {
+    "repository_relative_path": "provenance/historical/reference/results/validation",
+    "file_count": 122,
+    "metadata_files": 7,
+    "manifest_files": 1,
+    "validation_chunks": 100,
+    "historical_python_sources": 13,
+    "official_exclusion_list_files": 1,
+    "source_bytes_match_anchored_historical_source": true
+  },
+  "original_input_binding": {
+    "matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+    "shape": [
+      10000,
+      2756
+    ],
+    "ordered_molecule_input_sha256": "0734c9f861f92cef9db229a730c878fabd28c279c7fd5222f3b42f7e53ce30d0",
+    "input_manifest_canonical_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+    "seven_metadata_files_byte_equal": [
+      {
+        "path": "validation_summary.json",
+        "sha256": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335",
+        "byte_equal": true
+      },
+      {
+        "path": "protocol.json",
+        "sha256": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce",
+        "byte_equal": true
+      },
+      {
+        "path": "dataset.json",
+        "sha256": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8",
+        "byte_equal": true
+      },
+      {
+        "path": "descriptor_schema.json",
+        "sha256": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43",
+        "byte_equal": true
+      },
+      {
+        "path": "basis.json",
+        "sha256": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9",
+        "byte_equal": true
+      },
+      {
+        "path": "targets.json",
+        "sha256": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92",
+        "byte_equal": true
+      },
+      {
+        "path": "input_summary.json",
+        "sha256": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53",
+        "byte_equal": true
+      }
+    ],
+    "all_10000_validation_input_hashes_match_recovered_molecules": true,
+    "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+    "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+    "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f"
+  },
+  "validation_manifest": {
+    "file_sha256": "58911d793c5c22a81935dbba6bcb7da4f4d896d880a16816fc0b8199bc7f21bd",
+    "context_sha256": "54b4dc0112d2d0805125cb7b7b8d412f0186839d51ebeedaf2b1ba1e609c2e61",
+    "identity_sha256": "46431ada1fa252ea8690638e79f708f6e37c01b9433c6a5ead5035108cd67dcb",
+    "all_context_and_identity_hashes_verified": true
+  },
+  "results": {
+    "molecules": 10000,
+    "checks": 900051,
+    "passed_checks": 900051,
+    "failed_checks": 0,
+    "numeric_comparisons": 40000,
+    "comparison_counts": {
+      "rotation": 10000,
+      "translation": 10000,
+      "permutation": 10000,
+      "mirror": 10000
+    },
+    "maximum_recorded_normalized_error": 5.6285263094635684e-05,
+    "maximum_recorded_abs_difference": 1.2789769243681803e-13,
+    "raw_atol": 1e-10,
+    "raw_rtol": 1e-10,
+    "per_molecule_check_count_distribution": {
+      "73": 953,
+      "67": 73,
+      "92": 8948,
+      "61": 1,
+      "93": 21,
+      "95": 3,
+      "76": 1
+    },
+    "check_name_counts": {
+      "record_id_elements_coordinates": 10000,
+      "chemical_state_and_charge_0": 10000,
+      "serialization_roundtrip": 10000,
+      "nine_group_schema": 10000,
+      "group_columns_partition_schema": 10000,
+      "finite_positive_scaler": 10000,
+      "all_raw_features_finite": 10000,
+      "raw_groups_known": 10000,
+      "projection_and_scaling": 10000,
+      "prediction_shared_input": 10000,
+      "stress_shared_input": 10000,
+      "group_removal_base_even": 10000,
+      "group_removal_global": 10000,
+      "group_removal_fixed_polarity": 10000,
+      "group_removal_bond_polarity": 10000,
+      "group_removal_graph3d": 10000,
+      "group_removal_angles": 10000,
+      "group_removal_polar_joint3": 10000,
+      "group_removal_torsion_even_odd": 10000,
+      "group_removal_gasteiger": 10000,
+      "rotation_geometry_valid": 10000,
+      "rotation_all_raw_features_finite": 10000,
+      "rotation_selected_values_finite": 10000,
+      "rotation_same_scaling": 10000,
+      "rotation_chemical_labels_and_charges_fixed": 10000,
+      "rotation_full_raw_invariance_or_parity": 10000,
+      "rotation_fixed_columns_invariance_or_parity": 10000,
+      "rotation_standardized_affine_contract": 10000,
+      "translation_geometry_valid": 10000,
+      "translation_all_raw_features_finite": 10000,
+      "translation_selected_values_finite": 10000,
+      "translation_same_scaling": 10000,
+      "translation_chemical_labels_and_charges_fixed": 10000,
+      "translation_full_raw_invariance_or_parity": 10000,
+      "translation_fixed_columns_invariance_or_parity": 10000,
+      "translation_standardized_affine_contract": 10000,
+      "stale_evaluation_rejected_for_changed_coordinates": 10000,
+      "permutation_geometry_valid": 10000,
+      "permutation_all_raw_features_finite": 10000,
+      "permutation_selected_values_finite": 10000,
+      "permutation_same_scaling": 10000,
+      "permutation_full_raw_invariance_or_parity": 10000,
+      "permutation_fixed_columns_invariance_or_parity": 10000,
+      "permutation_standardized_affine_contract": 10000,
+      "mirror_geometry_valid": 10000,
+      "mirror_all_raw_features_finite": 10000,
+      "mirror_selected_values_finite": 10000,
+      "mirror_same_scaling": 10000,
+      "mirror_chemical_labels_and_charges_fixed": 10000,
+      "mirror_full_raw_invariance_or_parity": 10000,
+      "mirror_fixed_columns_invariance_or_parity": 10000,
+      "mirror_standardized_affine_contract": 10000,
+      "reparsed_permutation_assignment_set": 10000,
+      "reparsed_permutation_full_raw": 10000,
+      "noise_geometry_valid": 10000,
+      "noise_all_raw_features_finite": 10000,
+      "noise_selected_values_finite": 10000,
+      "noise_same_scaling": 10000,
+      "noise_chemical_labels_and_charges_fixed": 10000,
+      "stretch_geometry_valid": 9999,
+      "stretch_actual_delta": 9999,
+      "stretch_all_raw_features_finite": 9999,
+      "stretch_selected_values_finite": 9999,
+      "stretch_same_scaling": 9999,
+      "stretch_chemical_labels_and_charges_fixed": 9999,
+      "bend_geometry_valid": 9926,
+      "bend_actual_delta": 9926,
+      "bend_all_raw_features_finite": 9926,
+      "bend_selected_values_finite": 9926,
+      "bend_same_scaling": 9926,
+      "bend_chemical_labels_and_charges_fixed": 9926,
+      "descriptor_schema_and_scaler_unchanged": 10000,
+      "source_input_unchanged": 10000,
+      "torsion_scan_complete": 8972,
+      "torsion_0_geometry_valid": 8972,
+      "torsion_0_actual_target": 8972,
+      "torsion_0_all_raw_features_finite": 8972,
+      "torsion_0_selected_values_finite": 8972,
+      "torsion_0_same_scaling": 8972,
+      "torsion_0_chemical_labels_and_charges_fixed": 8972,
+      "torsion_1_geometry_valid": 8972,
+      "torsion_1_actual_target": 8972,
+      "torsion_1_all_raw_features_finite": 8972,
+      "torsion_1_selected_values_finite": 8972,
+      "torsion_1_same_scaling": 8972,
+      "torsion_1_chemical_labels_and_charges_fixed": 8972,
+      "torsion_2_geometry_valid": 8972,
+      "torsion_2_actual_target": 8972,
+      "torsion_2_all_raw_features_finite": 8972,
+      "torsion_2_selected_values_finite": 8972,
+      "torsion_2_same_scaling": 8972,
+      "torsion_2_chemical_labels_and_charges_fixed": 8972,
+      "chemical_state_and_charge_1": 25,
+      "chemical_state_and_charge_2": 4,
+      "chemical_state_and_charge_3": 4
+    },
+    "geometry_status_counts": {
+      "rotation:checked": 10000,
+      "translation:checked": 10000,
+      "permutation:checked": 10000,
+      "mirror:checked": 10000,
+      "noise:checked": 10000,
+      "stretch:checked": 9999,
+      "bend:checked": 9926,
+      "torsion:not_applicable": 1028,
+      "bend:not_applicable": 74,
+      "torsion:checked": 26916,
+      "stretch:not_applicable": 1
+    },
+    "fitting_or_training_in_validation": false,
+    "all_chunk_record_payload_hashes_verified": true
+  },
+  "publication_review": {
+    "absolute_environment_paths_or_sensitive_keys": [
+      {
+        "path": "trace3d_fixed/checkpoint.py",
+        "location": "$",
+        "kind": "environment_absolute_path",
+        "value_sha256": "1c250f9692936dd34fe1ed6b4b07a82ea458a781f5a7a9fcb7b71c404e7ae84d",
+        "classification": "generic_cloud_drive_guard",
+        "contains_user_identity_or_private_directory": false,
+        "disposition": "Retain the byte-identical historical source; this generic fixed guard does not disclose a private workstation or user path."
+      }
+    ],
+    "private_environment_information_findings": 0,
+    "files_scanned": 122,
+    "structured_json_chunks_decompressed": 100,
+    "scan_scope": "All metadata and chunk string/key values plus historical source text; detected private values would be reported by location/hash, not reproduced."
+  },
+  "interpretation": "The historical validation corpus contains and binds all 900051 saved checks for the recovered original input. These are inspected historical records, not 900051 newly rerun scientific checks.",
+  "files": [
+    {
+      "path": "provenance/historical/reference/results/validation/basis.json",
+      "bytes": 129853,
+      "sha256": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000000.json.gz",
+      "bytes": 124400,
+      "sha256": "a89a08cfee7e76315db91f4be55213b6f1eec36f4bc3e9a07355918d9b9bd68d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000001.json.gz",
+      "bytes": 116554,
+      "sha256": "89117737c0521461980e992a80cea29b5eecfdd466487f1e431cee68fc41537f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000002.json.gz",
+      "bytes": 129537,
+      "sha256": "b0423302975d211accba70761b0eeaff7b9a7925be030f087a3daff051e761d2"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000003.json.gz",
+      "bytes": 130113,
+      "sha256": "c2c515cecaa90d2b8282ee4be47c7cd277a03204fc09d4eae45a2e3c80e2be19"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000004.json.gz",
+      "bytes": 121800,
+      "sha256": "3cde3c6ff00989526fb1ac2b0af41b22bb69d98ec875c482a8662b3c8375f406"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000005.json.gz",
+      "bytes": 128408,
+      "sha256": "a25ddbd59d311f607a5e531cea57d6ce98509cf88e80d92476fbdc35222deafc"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000006.json.gz",
+      "bytes": 113990,
+      "sha256": "afaa6cdb9ab95aa0dfce6d7de5b7dbc42ff96f040d5f1889c2eafe1566257d05"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000007.json.gz",
+      "bytes": 121466,
+      "sha256": "4ad7480664e189a9537495b7b6266ecc0492d2fe1eb4a13b2d072b3018dd26a4"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000008.json.gz",
+      "bytes": 126685,
+      "sha256": "db08146b5ba2ba2d5eefa9f5546990c36b883d5e2d5a3ca4ce1e0c941aad5e9a"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000009.json.gz",
+      "bytes": 121464,
+      "sha256": "1c6b737d9010a214650991397e57688301253cd860472ef96ed5cf6e4580dd78"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000010.json.gz",
+      "bytes": 131425,
+      "sha256": "12842f3901f6081833d6e2ee33ecf1d7812ec0218eaf3c6476c0a45e6665e5ff"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000011.json.gz",
+      "bytes": 130738,
+      "sha256": "5b82989fc2b19c446e4d29411655d55364d5a0ed924d11e3979154b76bccea1f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000012.json.gz",
+      "bytes": 131670,
+      "sha256": "6402d9355bb1b8b4be35190b05f4e9e29373b24cd874bd148aeb597642b5c6cd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000013.json.gz",
+      "bytes": 130896,
+      "sha256": "b1639d04f81fdf7c9a74c2cd49e9288a5d7bf410d228bd3e9d180f5504183c0b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000014.json.gz",
+      "bytes": 130381,
+      "sha256": "c46011d9d9e8281aa54372dad3b0722b22b16ec42427f2f110d23f5c36ba5b75"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000015.json.gz",
+      "bytes": 132012,
+      "sha256": "1b95eb56bdd0b550dcebaf3d941df8d5c616e0af953929a88bb33c45ba06b597"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000016.json.gz",
+      "bytes": 131911,
+      "sha256": "47c12958c7043482dbbbf52948dc78a5ff7dcd313ef2ba737e352c41c4599b32"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000017.json.gz",
+      "bytes": 124333,
+      "sha256": "b33314cda5b801629b8e51b18a4f64f29bc9ef3590aa8b819987f17287e0f47d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000018.json.gz",
+      "bytes": 129077,
+      "sha256": "fab2105749a260128f7a1d4c5246052128089233682f6ce177ae779701bfa698"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000019.json.gz",
+      "bytes": 127016,
+      "sha256": "6baf06689474cc4ab329497b19c20f646b2fbdcf2e0a5df23a7a05782ed32e9c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000020.json.gz",
+      "bytes": 114475,
+      "sha256": "3c036b1f7be7239374096b8563803f7eb689fa89a8a5e9ee43158247d336b53c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000021.json.gz",
+      "bytes": 130178,
+      "sha256": "a45376a8b505b444190570b34a1d381e2fd6e0e40fe68edc9c0a9e3555b2de97"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000022.json.gz",
+      "bytes": 130548,
+      "sha256": "f8a37334dbb258ac9d71835f8b6734989d37685ac62610bcc464a805c07a4209"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000023.json.gz",
+      "bytes": 121910,
+      "sha256": "d9124044f669a96ff59fd7add0e55487f67df2c55ae15fa1a5c68612e45e1b0d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000024.json.gz",
+      "bytes": 128016,
+      "sha256": "b85728669d0d6361d920b16809aa494999bc4305bcd607877a30911b6138b199"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000025.json.gz",
+      "bytes": 126622,
+      "sha256": "e22860ebd9d1cdee1b1ee9bf9f14ec7a035fe019f220276ab47d44150ecd3efe"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000026.json.gz",
+      "bytes": 127344,
+      "sha256": "45c3ad84bc2d14d85e59556f3d94f1d2074c57b74bc854cfa0378c27dde81f85"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000027.json.gz",
+      "bytes": 128318,
+      "sha256": "eaae370862294c60c25c135ce33d5d1043b86a36191ddef1a9ce53c87e6ad797"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000028.json.gz",
+      "bytes": 121082,
+      "sha256": "61fc6e879499dce9d6fccb26f1a2e58aeefc03324905534b524dcc5022f03297"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000029.json.gz",
+      "bytes": 130261,
+      "sha256": "cf024560e826a9d5e5082bc6420e7392ec4b6a52335ddcec0c9de305a215649c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000030.json.gz",
+      "bytes": 121232,
+      "sha256": "2bfd93d43272a1bf4405f231c131540b9229d078b60e969e1172c47459ea9781"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000031.json.gz",
+      "bytes": 116549,
+      "sha256": "341463b31e8c5816d0a422d0827dcd27fcfa9dcae048738b3272edb254ef54b6"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000032.json.gz",
+      "bytes": 105270,
+      "sha256": "2eb5a7baba23237af28d540c49faa76bf5d5ff0153f5bed6f6e9fea3f705678b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000033.json.gz",
+      "bytes": 118100,
+      "sha256": "a370954d407190279a40e1e7d60e82730a92ea3d2b8d29e10c4c97ea137b1479"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000034.json.gz",
+      "bytes": 117301,
+      "sha256": "849ddf5436e5f724fda6563296dc964a9f0c35d488d810b00b95d68e80a049f4"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000035.json.gz",
+      "bytes": 106456,
+      "sha256": "a472fbf5b766264d055653f5893c25e7b0d0cac53f21dd3ddd96d2dad251e996"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000036.json.gz",
+      "bytes": 130370,
+      "sha256": "6b6913406f69e43ecb43fd18bc87fde7cf0ed458a8ffbec5b144eef90391b541"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000037.json.gz",
+      "bytes": 117476,
+      "sha256": "fe181c3adff6a9ba3399845c80904400c8f962e30cf65b12d89546ef8bb613b8"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000038.json.gz",
+      "bytes": 124671,
+      "sha256": "6ce30a963ec9ef77ff4ac4119f4513c9644be2475d1657d2a61981e6dbc16857"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000039.json.gz",
+      "bytes": 133246,
+      "sha256": "ca8b9bb9b296876a0b4b1588cf0ac3fa29f723d6076abb630bd0928c30cce90b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000040.json.gz",
+      "bytes": 132101,
+      "sha256": "392f82afcbdae344dee756bed30b73b76d941667c4fff09845f965b5e6e59426"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000041.json.gz",
+      "bytes": 128728,
+      "sha256": "42f1fff4ac3c2514fc634687d7de8e8c955df8a1dd03983f7ac8c04b8489f12a"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000042.json.gz",
+      "bytes": 130968,
+      "sha256": "ee7aec488911650700f05374a36bfcba5d16719bd9903b46661573c5eeaaead3"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000043.json.gz",
+      "bytes": 129964,
+      "sha256": "13d2901055e47e8cf0ac27edbffee9bf195ddd133cd60201d66114a054180dfd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000044.json.gz",
+      "bytes": 130299,
+      "sha256": "1867054d98b2a89034b1623e64631fa66ccc0fbdad03fe61a50da2394e19d428"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000045.json.gz",
+      "bytes": 128323,
+      "sha256": "60f7084d9e37f35410db0aeef917dd564a6efc3db2e8e177ea719e1d36f77217"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000046.json.gz",
+      "bytes": 131104,
+      "sha256": "5b59075ec0153a94bbdecaa78f1082f8df2d6a8d2899f06e4d2106f11c9bb7c7"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000047.json.gz",
+      "bytes": 131890,
+      "sha256": "148351a8d8057d3aaa57e57fcc9ce1560233a288aed80e08e88af623d5d69c3c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000048.json.gz",
+      "bytes": 126884,
+      "sha256": "5d1bfb73a7d29f209f0678b70e99965bc9d2483e7c539477b104225c6d1b9ed1"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000049.json.gz",
+      "bytes": 124048,
+      "sha256": "5f2c96c17a7bca7e6abf36ec84aabf4013383cf72d6634941292b057b35bf20d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000050.json.gz",
+      "bytes": 129623,
+      "sha256": "87ea16775366e20d69de799db3735e52954be70ab87ce2e524cf90041cb391f9"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000051.json.gz",
+      "bytes": 126147,
+      "sha256": "9ff6fb331a72aeaacf0276ca86df43eec7266cf0e2fd80e2ee9130f6a1609b3d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000052.json.gz",
+      "bytes": 128252,
+      "sha256": "98e84df562a199441f8be59eda95034e3ecfbd935297a0508c1bfb73e71ed86d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000053.json.gz",
+      "bytes": 130931,
+      "sha256": "7e0964b50eb8187518340bc7e6b3ce06ab7b2d95529fd2be589a03ce9a86123f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000054.json.gz",
+      "bytes": 124001,
+      "sha256": "2a69bb5412760c15b20916aabb66a5a011621c2c78667ef8715b3c028ff72ce7"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000055.json.gz",
+      "bytes": 101534,
+      "sha256": "7aa85ff0319e83fe1889d2834ae80bbc2e2139e5ba9c94d073358f36b7fd1743"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000056.json.gz",
+      "bytes": 131760,
+      "sha256": "b9af7f862c2b096f9345305f546b0f00f4dc9dd4c8c35585992360e2b3a0ba75"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000057.json.gz",
+      "bytes": 131116,
+      "sha256": "909c84876294f6bd5fc620ee1d81e66b4699f10dc94a4e504b15fd52c823ef30"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000058.json.gz",
+      "bytes": 133043,
+      "sha256": "cddd750547af284aa2c714249936bffca3945da52f5347ede2529fb4a6d08a20"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000059.json.gz",
+      "bytes": 132742,
+      "sha256": "71dc9fa98e7f8077b37f08fa150da3a10f48e62960dd9136165f87a4b3f8a84a"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000060.json.gz",
+      "bytes": 131630,
+      "sha256": "c8bc2e910f0ef0afa8762ce88123886e8d98b6ef2646645bcfa8f94c2cd27d75"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000061.json.gz",
+      "bytes": 131805,
+      "sha256": "d85401199d1da0a741646043ca076a3748bbc254093b29191dc1956020c5f5f1"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000062.json.gz",
+      "bytes": 132370,
+      "sha256": "3bb5637b40cb0742a1ac310cbcb74d5588da118d8a152102d5da0c9c004f1b3d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000063.json.gz",
+      "bytes": 130970,
+      "sha256": "468bca825cd8171fc84d169bbaa8c0ccd08cae4c5f4397a125e5bc1fc3b3cc99"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000064.json.gz",
+      "bytes": 131945,
+      "sha256": "0ad78dd4fb0167af28deff928572055c10fc64be490f31df548d44a78f97ec86"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000065.json.gz",
+      "bytes": 132174,
+      "sha256": "858eaaa3fdb8d7443558cfaaf97f38ca73af4d39bb9b10bfba2cf66bbfdb71ac"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000066.json.gz",
+      "bytes": 131629,
+      "sha256": "8012939fd833e9555152bb6c0a9167169e695af147881a2c99ecf0e51eaaddc8"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000067.json.gz",
+      "bytes": 131938,
+      "sha256": "5329f8fbfaa2485bfa4e124eb00754735629c58f0628a839cd4f5c83c1027b5b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000068.json.gz",
+      "bytes": 131606,
+      "sha256": "980a71778500b4f0cdf2bbd2070f861f9150daf954dd0ea2940fc7386629f7fb"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000069.json.gz",
+      "bytes": 132308,
+      "sha256": "c4295c38ac9f2dd12ee4315130ff535b4a610667ccb58ae155b222c9f876ea12"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000070.json.gz",
+      "bytes": 131434,
+      "sha256": "979206211805931e8226fe98fff119332829854bdf7670c6c3bb01fa18b3b068"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000071.json.gz",
+      "bytes": 133080,
+      "sha256": "5bdd4399f335421a49172ba0c7fa6d2f744cdb1c0689f6bf1d4fd052bcf9ad6c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000072.json.gz",
+      "bytes": 132132,
+      "sha256": "ad21f02ea3888e1526b4dc08fdf5993a0c4b6b2a87c840d1a1d3d0e30f5003b3"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000073.json.gz",
+      "bytes": 132092,
+      "sha256": "5c4fc4b4b6ad5e5d387a8d60feed5f11a8b81ca5fa97ea89a5c9db886065e28b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000074.json.gz",
+      "bytes": 119500,
+      "sha256": "03871a30e58e24a94c66ff3e9ac4b748eb79fa02272211cd164b239654a0d22a"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000075.json.gz",
+      "bytes": 132123,
+      "sha256": "1cd4c9a7f3b78a38ce6b3de4b832ac196ff7962653380abaa8f250955f81d376"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000076.json.gz",
+      "bytes": 129553,
+      "sha256": "492140164a1daefd41de6fe087d9f4e184fefc9bf0f643949e8a4dc2857d547b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000077.json.gz",
+      "bytes": 131625,
+      "sha256": "d395ff5707610c9d0445825bb3b1aadf72a4684111d1824bd152bb1044f0c4ff"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000078.json.gz",
+      "bytes": 131142,
+      "sha256": "d331f164de3639c40a1398d0002749430718d6c2e968b2c9fd3d793929e7d0dd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000079.json.gz",
+      "bytes": 130825,
+      "sha256": "80fbf64616e9a26e9260fcec2939ec36e9b57a4cd6df36d332e65e49caf0607c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000080.json.gz",
+      "bytes": 128635,
+      "sha256": "0c413b211d0b1bbd566fa8226773e0ab1bef0f8ab0e1c8f7dab7763dfcb9874f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000081.json.gz",
+      "bytes": 131443,
+      "sha256": "a26845f3ed040d11f1c096349b448267b22ebc878229b416e780fdd280ada662"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000082.json.gz",
+      "bytes": 127017,
+      "sha256": "04aa11e4e3892562e2989d29896666cd7f2d529e4b68aa43a4bf44dce9777eaf"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000083.json.gz",
+      "bytes": 127914,
+      "sha256": "e14bbf8831b2354c65c25eea37d8503163c0f2eb1c08daad8c2001044e66fed0"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000084.json.gz",
+      "bytes": 130828,
+      "sha256": "ffc96f5eb93024c85ea0f9ebce7b807df52fd97ef7f6bb84b8b6e52bf7e537dc"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000085.json.gz",
+      "bytes": 131814,
+      "sha256": "9b8996f958804ff764faf74731553d18a46ca05f6707fcfad524317bfe71c62e"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000086.json.gz",
+      "bytes": 131526,
+      "sha256": "096b87e26105807cabd2d7fc6a2a5509b6945d98c23e9c8ac5156b638b4ff745"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000087.json.gz",
+      "bytes": 130863,
+      "sha256": "0e92285f2b6bc26a3639d1381b26ccc5d7eca786499d2a1826bc03386e365046"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000088.json.gz",
+      "bytes": 131874,
+      "sha256": "4cebcb04ad409f85a2682c38b0feff45df89a9cdd014959ba240d255cc8ae5db"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000089.json.gz",
+      "bytes": 131594,
+      "sha256": "b466c5154f5ac908e21b7b7a320c07b1ae670a3f188986435034878dd1ebbee3"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000090.json.gz",
+      "bytes": 132806,
+      "sha256": "cb323c5874dd5c7745ca940bf24db2d85a0bfaae0e6df32f025dfb6f28d494ea"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000091.json.gz",
+      "bytes": 131198,
+      "sha256": "e9d38a4eddb59beaf33215f56fad44059e6116304f1362c71a7b442ca73c6e6b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000092.json.gz",
+      "bytes": 130266,
+      "sha256": "0e9f773421ce53801ea9a690ae6df826a3caaa7da4399bcef2087928a309ec43"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000093.json.gz",
+      "bytes": 131621,
+      "sha256": "6c341892c4881edf63061f1084fcd333481636eca6171b9d2475d2e4c5b7bfa6"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000094.json.gz",
+      "bytes": 131999,
+      "sha256": "e588df1fff8bbfa68e4626412dd660a4ae896c312a4f1341d34888db54d4f0cd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000095.json.gz",
+      "bytes": 130962,
+      "sha256": "b9705c24cd21a3494e9b5cb7a6f5f0d6fae55bc3fd1b23cf31d60281fdfd99e9"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000096.json.gz",
+      "bytes": 131893,
+      "sha256": "411e8359b050bb907779cb4c35bf08432545a5c03c897082c05f3c375814a3f7"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000097.json.gz",
+      "bytes": 139228,
+      "sha256": "734ff3dda04e5badb1017e6c23a8240991df3362240c4a46e897896fae95bf0f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000098.json.gz",
+      "bytes": 131766,
+      "sha256": "3a4f48695e8dae79f3d0dde4ea565c37a850214a73133fa2dc63bc5756696bc7"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/chunk_000099.json.gz",
+      "bytes": 132097,
+      "sha256": "4c7846256cc6270843b2777d64fac575796ac8714e1161ab94ac5c40dade1f8b"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/checkpoints/validation/manifest.json",
+      "bytes": 98939,
+      "sha256": "58911d793c5c22a81935dbba6bcb7da4f4d896d880a16816fc0b8199bc7f21bd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/dataset.json",
+      "bytes": 534807,
+      "sha256": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/descriptor_schema.json",
+      "bytes": 1533582,
+      "sha256": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/input_summary.json",
+      "bytes": 167,
+      "sha256": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/protocol.json",
+      "bytes": 3753,
+      "sha256": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/targets.json",
+      "bytes": 2581239,
+      "sha256": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/__init__.py",
+      "bytes": 104,
+      "sha256": "8ea91430247f38865b8a9ecfa1c097921ee6272eadefd353d9386f7f9fc132cd"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/bond_assignment.py",
+      "bytes": 16162,
+      "sha256": "e11d5b3b9514991bd0c72d14f4d4d67d8e577b5e0705021d46e3769981f9a494"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/checkpoint.py",
+      "bytes": 15699,
+      "sha256": "1c250f9692936dd34fe1ed6b4b07a82ea458a781f5a7a9fcb7b71c404e7ae84d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/common_input.py",
+      "bytes": 9701,
+      "sha256": "4abc0fc32cf56847234539fc389a6a2df2fee3bf49fa13e4a1b5a5c3e9856311"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/dataset_policy.py",
+      "bytes": 3662,
+      "sha256": "74e6fda6afa02bfacf2c134456468f61ac7001ef68d5584ae4a72d4e3fc88b8c"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/descriptor.py",
+      "bytes": 21067,
+      "sha256": "7e2540bf5be0bd648e105ac0eefee6b9455cfb918ffe7e664c0f1c79938fd85d"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/features.py",
+      "bytes": 4709,
+      "sha256": "9d5b8b24e727a59e35696fa8b33c0132f19e416ac46a56493e85b1c5d202f949"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/formulas.py",
+      "bytes": 29519,
+      "sha256": "2457a462bdf3c61e4af5f868bfe61e9854ee4667cb6b33658d2ec61c23f39e4e"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/geometry.py",
+      "bytes": 12824,
+      "sha256": "aece03ad08a84edceec4ede5d06ce4a65620eac876e8fb6591ae69d08028f400"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/molecule.py",
+      "bytes": 8725,
+      "sha256": "acdf922475ef32b0432a85822f31d891c20749d5e3141db0c088ae71e0b440af"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/pipeline.py",
+      "bytes": 15540,
+      "sha256": "d4ec56eb4b78f1a57fe6027dad2edc5181500c2b03c9fbfde07734451b16730f"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/public_data.py",
+      "bytes": 5212,
+      "sha256": "8b3aff39fdfdf8f73ed14b57daa7f10bb454bb592205510717d9111687dc6e90"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/uncharacterized_official.txt",
+      "bytes": 486752,
+      "sha256": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/trace3d_fixed/validation.py",
+      "bytes": 18904,
+      "sha256": "ff9d4ebafbd5ce089b3ced63bdafa437463460d60cc3dfee558ecdbab8196a65"
+    },
+    {
+      "path": "provenance/historical/reference/results/validation/validation_summary.json",
+      "bytes": 1025,
+      "sha256": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335"
+    }
+  ],
+  "chunks": [
+    {
+      "path": "checkpoints/validation/chunk_000000.json.gz",
+      "records": 100,
+      "checks": 8614,
+      "payload_sha256": "5767fbc0f74daf064b20b3ea7bc095158afb826cb019ab97dc3f1a6e8e8d26fe"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000001.json.gz",
+      "records": 100,
+      "checks": 8356,
+      "payload_sha256": "363a4b6271a49212c50254305ccebf8476835937a6d5fd13cf2c3af39fce2484"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000002.json.gz",
+      "records": 100,
+      "checks": 9079,
+      "payload_sha256": "9f89d69b8f2f25ae84348210821a8da0659a76bcca2b8ef8d0230d56e3f3e689"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000003.json.gz",
+      "records": 100,
+      "checks": 9143,
+      "payload_sha256": "d927b67b3aae88f7935c5481e8137efb0a97fc70fa7b45ccb3ca25fae314049d"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000004.json.gz",
+      "records": 100,
+      "checks": 8650,
+      "payload_sha256": "1db9d7ae7c7e1fce03d878502f150941f86d488b4f85772e73794f74f8521b68"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000005.json.gz",
+      "records": 100,
+      "checks": 9010,
+      "payload_sha256": "c62e891b381f57828872effc08324ab1b0bb26a029b60b9a50bd36b559ba9cb4"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000006.json.gz",
+      "records": 100,
+      "checks": 8251,
+      "payload_sha256": "7b80d513284f80489d621f2a4923f364e7842112e1508c0e65d7f1bc849ce5fd"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000007.json.gz",
+      "records": 100,
+      "checks": 8722,
+      "payload_sha256": "36f2b5e57b526c5106ab82f428ea6901c0f80c45a59710762d0b9fdd127a62e0"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000008.json.gz",
+      "records": 100,
+      "checks": 8858,
+      "payload_sha256": "27ef4aa0d399c5a6074b3b697b95306a61a3fad94b1a5e8ae92191601b55f5ad"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000009.json.gz",
+      "records": 100,
+      "checks": 8744,
+      "payload_sha256": "67764ef35612c920f0b407f56f69fe99404ee094f06e9942a071106f990f3647"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000010.json.gz",
+      "records": 100,
+      "checks": 9143,
+      "payload_sha256": "fcb8193ebcfe8d8f694aeeb3d453f9b8cc526c100fe3782cf88785ff4b8a2dd1"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000011.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "ab89d76a700cfbfdc5e7f904e17ef82a3699210fc7addc507bba3f27f2c2f38d"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000012.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "b0c74d3cebe474bdf749073cd646b8d597b1b02429d9469a1f944bd818b5c0ba"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000013.json.gz",
+      "records": 100,
+      "checks": 9162,
+      "payload_sha256": "1889374a3bb226d5de9f5e20d10b2a070c8c94b38d2f7318f91a22de0205045b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000014.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "6702a53f53e8fed3744bdcc2bceeb3bcbaf6e150444aa9dddb67ea53294415f5"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000015.json.gz",
+      "records": 100,
+      "checks": 9201,
+      "payload_sha256": "c5352118ba1e51f25df45a06673ea9b9ade5ff1f0d579205d5f3e65aa290c479"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000016.json.gz",
+      "records": 100,
+      "checks": 9202,
+      "payload_sha256": "8894e7976bc7431450ad9ba1eb49fa35b60e347d1c0e0abd94abfd62f1bc4ef7"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000017.json.gz",
+      "records": 100,
+      "checks": 8858,
+      "payload_sha256": "d6c4dfaaa67dc5e266a0db6193c30affe1223aa570f69d14a8049032c4c997a1"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000018.json.gz",
+      "records": 100,
+      "checks": 9067,
+      "payload_sha256": "70a9e89365f0c8ca8490172ce6dfe177dacb44310e6b8d208dc41780aa776f6a"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000019.json.gz",
+      "records": 100,
+      "checks": 8896,
+      "payload_sha256": "7deaf24e5c30a18429c01ee356e8d28b5dfcca52820260525831de0745813cf5"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000020.json.gz",
+      "records": 100,
+      "checks": 8345,
+      "payload_sha256": "b86d641ce708d9f79c2e0bc60b42f065abe587087c9bee013a9ccdde254399f4"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000021.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "5ecb418666fc15731694bb986e2912d17a0652decf92061a4d13bdafebbee712"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000022.json.gz",
+      "records": 100,
+      "checks": 9143,
+      "payload_sha256": "c49fd80d5c0def560890e071a9c6091afe7a5e9fb33d3c438a372c1cf357b0d2"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000023.json.gz",
+      "records": 100,
+      "checks": 8744,
+      "payload_sha256": "86882a2cca6226a46b878d10771541c59f45a193d4796f7e0289a7f7bcbeb7fc"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000024.json.gz",
+      "records": 100,
+      "checks": 8972,
+      "payload_sha256": "05dd888b5a18cd3b90bb8f6a1d8c4fc97109e76497b9af7b5a32a308fd39461c"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000025.json.gz",
+      "records": 100,
+      "checks": 8877,
+      "payload_sha256": "b05c1365abe8a2f5f0310951ee138914f6d0ca63ed57604e1b738d161909bfc4"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000026.json.gz",
+      "records": 100,
+      "checks": 8972,
+      "payload_sha256": "26a88f666a8c2f67b5c98f893aa48e49a3a1def198ce85e731d47d38422b81cd"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000027.json.gz",
+      "records": 100,
+      "checks": 9029,
+      "payload_sha256": "816b7053d5d9a827d60ae99a40eb8bb4e7ac7884ae702a28dfddde8d941a840e"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000028.json.gz",
+      "records": 100,
+      "checks": 8630,
+      "payload_sha256": "57b91c363c0ad2916ae204307c23d0e7a7c90d1d34c5a52d3ec3529eb9660d97"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000029.json.gz",
+      "records": 100,
+      "checks": 9029,
+      "payload_sha256": "012b632b8d5f5de75d099cfd589ccd9c0cb5cf6628ff8fed070b1073ad8d00d0"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000030.json.gz",
+      "records": 100,
+      "checks": 8649,
+      "payload_sha256": "ea01a473ff8305a1f90b44973726d7d36ac4a19826cdcd853050b712b159d2e0"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000031.json.gz",
+      "records": 100,
+      "checks": 8472,
+      "payload_sha256": "d347c4fdb16420ed5bd3d6b183de21a64296c80321cbc24cadfe297d2dd99b3e"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000032.json.gz",
+      "records": 100,
+      "checks": 7889,
+      "payload_sha256": "5dabba23641c7d0aa29c518ca654ccfb565e977171b04a09b523f2b124722541"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000033.json.gz",
+      "records": 100,
+      "checks": 8516,
+      "payload_sha256": "8b9be3e887824468b6367a2fcfb70c0ebeb24019797265b1546eec4945d067c5"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000034.json.gz",
+      "records": 100,
+      "checks": 8472,
+      "payload_sha256": "bedecc6f3e581a2076c4cb2075650f644f7c5e0bbe74b75ae4871bbde3bec219"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000035.json.gz",
+      "records": 100,
+      "checks": 7941,
+      "payload_sha256": "9c450e041444d216ca22c7f4593c1b87c553a1c017f818a133464405b65225c5"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000036.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "b9207aeb0c974712df2e867f90fe97f7dd689f5e6e62e31a2639eeae949341b8"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000037.json.gz",
+      "records": 100,
+      "checks": 8535,
+      "payload_sha256": "12a3da10077865d34a892ce1a5cdeb94dd1d453245ef8591966c2b3b78278d7e"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000038.json.gz",
+      "records": 100,
+      "checks": 8896,
+      "payload_sha256": "5ce38fd2335dccf980e1c8cbdb1bbe08ad8d7c0950a25eb624baedfff4d12b5b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000039.json.gz",
+      "records": 100,
+      "checks": 9203,
+      "payload_sha256": "a4f92809003b666de6d70acdc72ff7a44d02b4687f1484554f87da34d86deab6"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000040.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "deda002ddeb1026522df1f975c9d5f7cead3d8c7d49fdd749477314ad5c9cf37"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000041.json.gz",
+      "records": 100,
+      "checks": 8554,
+      "payload_sha256": "a6b5da630d2b9dd9c0955bf25ec54ef59a4b98d54b9ad4b508cbc0f0af32ec2c"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000042.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "755f2063dfa6e044536adc69f95389869bf8b1adaa9f27824c27b184f0b2955b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000043.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "8e75fede2b40db00c675d967b73c4372f6fd82e3ea8efb268dc744f2fde97835"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000044.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "14f9490318af5abd1b8a8e177209fa7bb8c676f9c73cb279c4183b01d989ddf1"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000045.json.gz",
+      "records": 100,
+      "checks": 9105,
+      "payload_sha256": "2318b1797bed711eb8c30f692ed7c66cd9907f1d8bd77a5f3437082eeabc2553"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000046.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "6e912e186fdd3544c4a643164ae250081059935fa04befba978cc6314eb479f7"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000047.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "63364047f91a21dc3278f26a785df4636af3d75721404f9fef038212f7ea7285"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000048.json.gz",
+      "records": 100,
+      "checks": 8972,
+      "payload_sha256": "3262629fe7a499c6179a66079e7f56a43b04fb34bc865a6fe9ac9277f4ae204c"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000049.json.gz",
+      "records": 100,
+      "checks": 8877,
+      "payload_sha256": "0878c70a179ec5a77ba69cb3e9df12025949721804a5529cf92c04430a4621a1"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000050.json.gz",
+      "records": 100,
+      "checks": 9010,
+      "payload_sha256": "61a2431c29b640d200f3a6d493c41fe0fe9416c3f316abaf2e86bf7c2c2ebd93"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000051.json.gz",
+      "records": 100,
+      "checks": 8934,
+      "payload_sha256": "053d853c94133d0618bbb1496d824056b5530f69327f6fbbf66141c659ec3b66"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000052.json.gz",
+      "records": 100,
+      "checks": 9086,
+      "payload_sha256": "39672f47f3f6a94ded06332bd834ecfc69598d82a00c27697c8720e1b98b401b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000053.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "d058ec1d2e209ed94c1527b58a233027e3cf07a3da74a05936dacaed9875a163"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000054.json.gz",
+      "records": 100,
+      "checks": 8786,
+      "payload_sha256": "3874b4f13730ae4a9283620419366dec70a093b42b515570f070698a761934e9"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000055.json.gz",
+      "records": 100,
+      "checks": 7735,
+      "payload_sha256": "e68198536b02b79f561a5f62a195c0d903f94d243b735b8fd0e9528c5e9c4360"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000056.json.gz",
+      "records": 100,
+      "checks": 9201,
+      "payload_sha256": "106820855f7b7a7efa03a81e501cd14ac34d7f560b82e75d924137ea348f1a4c"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000057.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "1e985f6a5dd8306da35c9ed7ef3ed9ce98ce24b057fee217b12450edc442f3fd"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000058.json.gz",
+      "records": 100,
+      "checks": 9185,
+      "payload_sha256": "9c477313cf52dccf451bfe02660ae22e217ada5bae08802fa800b596e74cb5ba"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000059.json.gz",
+      "records": 100,
+      "checks": 9204,
+      "payload_sha256": "499098df9c74b98aff52ebfae80851fa35198a0938ea89b7fc5ed4fc530daf2b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000060.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "cd3a3eac056e4840db2d00604431b508ca3bb1205d5d59c1fdd14351de8bf6ad"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000061.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "8e9134670c1403588483a465335095b62cb171461f21b14475b90a3ffbb724bf"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000062.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "cc35c7ed894d4222c577fb0fdae035d50394abc783438e6ec3d680062ee61628"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000063.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "4124393e9ef1c330fc7f79115615b7d08655381f9fbe797ef91ba515954866c8"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000064.json.gz",
+      "records": 100,
+      "checks": 9201,
+      "payload_sha256": "6336156562cf1dc88014ef0bfefa76c33aca6e7c13e196caa30a55bf3cc0a732"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000065.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "932f9212158706e64dd4230d9b8d6baaffe881aa0feece28b26446216f8fcaf5"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000066.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "a04dc83a953ffd386814356bc809070d49d7afb0a6eccd5d3f08e3fc7fec1855"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000067.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "c7206202bae672c568ee6c2ef4a07142bf2683d189de69c96a5a7995c62400e6"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000068.json.gz",
+      "records": 100,
+      "checks": 9181,
+      "payload_sha256": "7724680d2a549865a4737d853364c8696b4b92a58b349fe7ee45c6e7d4ad6075"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000069.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "2f78377629379359352f50d5bfae692645a239b895d8d8d94c77713e0ec8781e"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000070.json.gz",
+      "records": 100,
+      "checks": 9201,
+      "payload_sha256": "2bb347169524cc75401822e87ccb35d19af6ccb5229502c2f8a82e7cbdd9e880"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000071.json.gz",
+      "records": 100,
+      "checks": 9203,
+      "payload_sha256": "06478549e107c907fa0acd7278adf0e94edc9a10e198b4adc7c2e583bf8a85aa"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000072.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "ece238db892022057a51a0dd439d6e558f68fdbefb69cb751c370058a8ab08fe"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000073.json.gz",
+      "records": 100,
+      "checks": 9203,
+      "payload_sha256": "44d755835c32826846dc87729e46b4b1f21d56ce3f13aea7e352015da5ad78e9"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000074.json.gz",
+      "records": 100,
+      "checks": 8592,
+      "payload_sha256": "71d02e6cb044eb0f78255f91ab97a647537e2564e874602c94339d25953347ea"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000075.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "3e5ab9b2da5ff3410d1278c9370b6ddd026e1f061515e61505843a9dd183d8c1"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000076.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "32d9d661ab07ec5535a91f10a101d95e456c75371cc7d8c2ba0f63eb3ca3f831"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000077.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "304ee743e54cdf8fd07b0a2488bf9f3730d74016a2a8da1d8281621213f362fc"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000078.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "ee6561c413705a53805b9dec536b2c9b641f0eca349636ef88d29c24fdbecdc0"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000079.json.gz",
+      "records": 100,
+      "checks": 9124,
+      "payload_sha256": "51394345ca9f61951ded7a98d408627be26f4dcf9f81db1d53b70ea43b2290f7"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000080.json.gz",
+      "records": 100,
+      "checks": 8972,
+      "payload_sha256": "4b1556fc4e0feacb64010fc6fc8ca95a6eb6abf137342dfc4999d7f4bdee0d23"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000081.json.gz",
+      "records": 100,
+      "checks": 9201,
+      "payload_sha256": "16dc3bbc9799272283665312695d04248936129c53dbdf3c74b99f7ee2da19d0"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000082.json.gz",
+      "records": 100,
+      "checks": 8991,
+      "payload_sha256": "cfc66385cc07e21b4e635fd938bc1434c3f4fe658242dd93c11a81e2bd1522e2"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000083.json.gz",
+      "records": 100,
+      "checks": 9010,
+      "payload_sha256": "fa13193d6e0413105dece3fee42c064c0527570718d927753bfc656328c9462a"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000084.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "9ec85362f949d1f1a68e49045ee6ca14effbdcad706c78038028e3841c228f25"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000085.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "1fd9c688d25d07ace165ed6368dea1a34b16c751f78b16c7d0ace4154c0879fd"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000086.json.gz",
+      "records": 100,
+      "checks": 9124,
+      "payload_sha256": "36d3cb80344c5036dab135f4a56076a280e1080f9ec07641d0ea18305a42a2a3"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000087.json.gz",
+      "records": 100,
+      "checks": 9162,
+      "payload_sha256": "2cd5beda7ead5f60a6242e8b94b5132f7a1e84ffac3a80597083bebd6d2ae1d6"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000088.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "d25835a934851fb1a822cb41e660c601f38eceb329f28c34119295ac2a61a82d"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000089.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "08e54cd9e6240e6924efb5b56a413e487bd91f9dd71089388ea76585e6dac327"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000090.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "4ea9fb04d32dae7b49be17fe2e33c30d1bf0a311713796567c5be29b9a56c4af"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000091.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "652807a654c92ef3c72ab2f61fb44ad158fea3e6a3089aee1ed1723b97bc9127"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000092.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "e4c83bc728a8b4261c6aa11d93512d4b05e02f2d617c6be1560fd0b655a37950"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000093.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "735013fe255e87230a26ae19615a78613a67d2eec91610dcbccf939c8e9655ac"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000094.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "47694b9c4bd398c36a10939f253f280a78da2565abe6d33ac57eb2ea258c2a85"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000095.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "bc8a58f711af5c735f25a6e9522cc69e64be771d1ae5b0b1a4fe33d527cecd1b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000096.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "7ad29651e7e98220a7531500a3bff96c4a36265b887b99250c611ee989bc3a6b"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000097.json.gz",
+      "records": 100,
+      "checks": 9162,
+      "payload_sha256": "4a6b1a982db08fec5232b3fe9247bddf52ee197b3813a3cc04b46e0a29ef1116"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000098.json.gz",
+      "records": 100,
+      "checks": 9200,
+      "payload_sha256": "f5e53bb6e5153209639e63b36a6b64edf394072f7cced8e69ed0a6bdcb270031"
+    },
+    {
+      "path": "checkpoints/validation/chunk_000099.json.gz",
+      "records": 100,
+      "checks": 9205,
+      "payload_sha256": "e2b3f67b7196dfa3a4dfb4d5f5cb56c09e8baa303be2a7b33b7c47f4b88e6850"
+    }
+  ]
+}

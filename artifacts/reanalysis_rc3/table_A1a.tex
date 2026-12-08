@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{五物性のテストRMSE。}
+\label{tab:A1a}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrr}
+\toprule
+Representation & $\mu$ (D) & $\alpha$ (bohr$^3$) & Gap (meV) & $U_0^{\mathrm{corr}}$ (meV) & $C_V$ \\
+\midrule
+GIMA-3D & $0.3385 \pm 0.0092$ & $0.4717 \pm 0.0228$ & $205.6 \pm 10.6$ & $215.0 \pm 34.9$ & $0.1685 \pm 0.0067$ \\
+SOAP & $0.4625 \pm 0.0302$ & $1.7390 \pm 0.1271$ & $295.7 \pm 4.5$ & $1304.4 \pm 65.8$ & $0.7105 \pm 0.0299$ \\
+MBTR & $0.5720 \pm 0.0160$ & $0.6080 \pm 0.0230$ & $241.1 \pm 5.6$ & $457.4 \pm 73.7$ & $0.2904 \pm 0.0201$ \\
+HDAD-adapted & $0.6349 \pm 0.0530$ & $0.9260 \pm 0.0516$ & $314.6 \pm 28.5$ & $753.3 \pm 42.9$ & $0.3383 \pm 0.0167$ \\
+MBDF & $0.9583 \pm 0.0179$ & $0.9660 \pm 0.0294$ & $347.0 \pm 15.2$ & $395.1 \pm 39.1$ & $0.3040 \pm 0.0123$ \\
+RDKit-All & $0.7787 \pm 0.0174$ & $0.6884 \pm 0.0138$ & $321.1 \pm 13.2$ & $354.5 \pm 121.0$ & $0.2467 \pm 0.0188$ \\
+RDKit-FP+2D & $0.8054 \pm 0.0118$ & $0.9364 \pm 0.0624$ & $329.3 \pm 15.2$ & $518.0 \pm 40.2$ & $0.3532 \pm 0.0178$ \\
+ViSNet & $0.1085$ & $0.4935$ & $169.1$ & $210.3$ & $0.1224$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize 固定長表現は5シードの平均 $\pm$ 標本標準偏差、ViSNetはシード42の値。単位は表\ref{tab:property-mae}と共通。\end{minipage}
+\end{table}

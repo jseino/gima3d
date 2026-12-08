@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{五物性のテスト$R^2$。}
+\label{tab:A1b}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrr}
+\toprule
+Representation & $\mu$ & $\alpha$ & Gap & $U_0^{\mathrm{corr}}$ & $C_V$ \\
+\midrule
+GIMA-3D & $0.9467 \pm 0.0028$ & $0.9976 \pm 0.0002$ & $0.9767 \pm 0.0024$ & $0.9996 \pm 0.0001$ & $0.9988 \pm 0.0001$ \\
+SOAP & $0.9003 \pm 0.0125$ & $0.9670 \pm 0.0048$ & $0.9519 \pm 0.0015$ & $0.9866 \pm 0.0013$ & $0.9789 \pm 0.0018$ \\
+MBTR & $0.8479 \pm 0.0086$ & $0.9960 \pm 0.0003$ & $0.9680 \pm 0.0015$ & $0.9983 \pm 0.0005$ & $0.9965 \pm 0.0005$ \\
+HDAD-adapted & $0.8116 \pm 0.0330$ & $0.9906 \pm 0.0010$ & $0.9452 \pm 0.0101$ & $0.9955 \pm 0.0005$ & $0.9952 \pm 0.0005$ \\
+MBDF & $0.5732 \pm 0.0160$ & $0.9898 \pm 0.0006$ & $0.9337 \pm 0.0058$ & $0.9988 \pm 0.0002$ & $0.9961 \pm 0.0003$ \\
+RDKit-All & $0.7182 \pm 0.0127$ & $0.9948 \pm 0.0002$ & $0.9432 \pm 0.0047$ & $0.9989 \pm 0.0007$ & $0.9974 \pm 0.0004$ \\
+RDKit-FP+2D & $0.6985 \pm 0.0089$ & $0.9904 \pm 0.0013$ & $0.9403 \pm 0.0055$ & $0.9979 \pm 0.0003$ & $0.9948 \pm 0.0005$ \\
+ViSNet & $0.9945$ & $0.9974$ & $0.9843$ & $0.9997$ & $0.9994$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize 固定長表現は5シードの平均 $\pm$ 標本標準偏差、ViSNetはシード42の値。すべて無次元。\end{minipage}
+\end{table}

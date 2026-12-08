@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{全群と各情報群の構造応答。値は親分子間の中央値。}
+\label{tab:group-response}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrrr}
+\toprule
+Information group & $D$ & Noise & Stretch & Bend & Torsion & Mirror \\
+\midrule
+All features & 2,756 & 0.1668 & 0.0311 & 0.0281 & 0.2048 & 0.2304 \\
+Local geometry & 1,400 & 0.0274 & 0.0339 & 0.0276 & 0.1517 & $\leq\tau$ \\
+Global shape & 45 & 0.0093 & 0.0224 & 0.0064 & 0.0042 & $\leq\tau$ \\
+Fixed atomic polarity & 36 & 0.0107 & 0.0283 & 0.0059 & 0.0042 & $\leq\tau$ \\
+Bond polarity & 193 & 0.5667 & $\leq\tau$ & 0.0103 & 0.0061 & $\leq\tau$ \\
+Graph-conditioned distances & 171 & 0.2187 & 0.0531 & 0.0262 & 0.0517 & $\leq\tau$ \\
+Bond angles & 220 & 0.0226 & $\leq\tau$ & 0.0056 & $\leq\tau$ & $\leq\tau$ \\
+Polar three-body & 260 & 0.0254 & $\leq\tau$ & $\leq\tau$ & $\leq\tau$ & $\leq\tau$ \\
+Dihedral & 420 & 0.0351 & $\leq\tau$ & 0.0060 & 0.4296 & 0.5903 \\
+Gasteiger charges & 11 & 0.0100 & 0.0190 & 0.0040 & 0.0024 & $\leq\tau$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize $D$は採用特徴数を表す。応答距離は訓練標準偏差で規格化した無次元量である。Noise: 0.01 Å; stretch: 0.05 Å; bend: 5$^\circ$. ねじれは各親分子の最大配座間距離、鏡映は元構造との距離。$\tau=10^{-7}$。\end{minipage}
+\end{table}

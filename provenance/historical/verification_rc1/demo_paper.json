@@ -1,0 +1,160 @@
+{
+  "status": "passed",
+  "purpose": "Offline descriptor and invariance example; no property model is trained.",
+  "schema_mode": "paper",
+  "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+  "n_molecules": 4,
+  "n_features": 2756,
+  "group_counts": {
+    "base_even": 1400,
+    "global": 45,
+    "fixed_polarity": 36,
+    "bond_polarity": 193,
+    "graph3d": 171,
+    "angles": 220,
+    "polar_joint3": 260,
+    "torsion_even_odd": 420,
+    "gasteiger": 11
+  },
+  "all_features_finite": true,
+  "dataset_source": {
+    "dataset": "QM9",
+    "article_doi": "10.1038/sdata.2014.22",
+    "dataset_doi": "10.6084/m9.figshare.978904",
+    "authors": "Ramakrishnan, R.; Dral, P. O.; Rupp, M.; von Lilienfeld, O. A.",
+    "archive": "TRACE3D_Unified_Protocol_v1_0_3.zip",
+    "relative_directory": "smoke_output/e06302fa408fcfd275be",
+    "input_chunk_sha256": "f2cb0c5042a103309dfdeb1991573fcc51b8b40f11fa6540b3334a479ada31bd",
+    "raw_chunk_sha256": "cf1bf474224e94138cbf1653a883ac44a535ef7bd88d8b6d65dfe5e597b4a062"
+  },
+  "molecules": [
+    {
+      "gdb_id": 4,
+      "n_assignments": 1,
+      "checks": {
+        "translation": {
+          "passed": true,
+          "max_abs_difference": 2.6645352591003757e-15,
+          "n_raw_features": 261
+        },
+        "rotation": {
+          "passed": true,
+          "max_abs_difference": 8.881784197001252e-16,
+          "n_raw_features": 264
+        },
+        "permutation": {
+          "passed": true,
+          "max_abs_difference": 4.440892098500626e-16,
+          "n_raw_features": 261
+        },
+        "mirror": {
+          "passed": true,
+          "max_abs_difference": 0.0,
+          "n_raw_features": 261
+        }
+      },
+      "vocabulary_diagnostics": {
+        "n_unseen_active": 0,
+        "unseen_active_names": [],
+        "unseen_active_l1": 0.0,
+        "n_known_unselected_active": 60
+      }
+    },
+    {
+      "gdb_id": 271,
+      "n_assignments": 2,
+      "checks": {
+        "translation": {
+          "passed": true,
+          "max_abs_difference": 5.329070518200751e-15,
+          "n_raw_features": 1897
+        },
+        "rotation": {
+          "passed": true,
+          "max_abs_difference": 2.6645352591003757e-15,
+          "n_raw_features": 1897
+        },
+        "permutation": {
+          "passed": true,
+          "max_abs_difference": 1.7763568394002505e-15,
+          "n_raw_features": 1897
+        },
+        "mirror": {
+          "passed": true,
+          "max_abs_difference": 1.7763568394002505e-15,
+          "n_raw_features": 1897
+        }
+      },
+      "vocabulary_diagnostics": {
+        "n_unseen_active": 0,
+        "unseen_active_names": [],
+        "unseen_active_l1": 0.0,
+        "n_known_unselected_active": 795
+      }
+    },
+    {
+      "gdb_id": 4671,
+      "n_assignments": 1,
+      "checks": {
+        "translation": {
+          "passed": true,
+          "max_abs_difference": 4.440892098500626e-15,
+          "n_raw_features": 2188
+        },
+        "rotation": {
+          "passed": true,
+          "max_abs_difference": 7.105427357601002e-15,
+          "n_raw_features": 2188
+        },
+        "permutation": {
+          "passed": true,
+          "max_abs_difference": 3.552713678800501e-15,
+          "n_raw_features": 2188
+        },
+        "mirror": {
+          "passed": true,
+          "max_abs_difference": 1.7763568394002505e-15,
+          "n_raw_features": 2188
+        }
+      },
+      "vocabulary_diagnostics": {
+        "n_unseen_active": 0,
+        "unseen_active_names": [],
+        "unseen_active_l1": 0.0,
+        "n_known_unselected_active": 955
+      }
+    },
+    {
+      "gdb_id": 8404,
+      "n_assignments": 1,
+      "checks": {
+        "translation": {
+          "passed": true,
+          "max_abs_difference": 1.7763568394002505e-15,
+          "n_raw_features": 2067
+        },
+        "rotation": {
+          "passed": true,
+          "max_abs_difference": 2.6645352591003757e-15,
+          "n_raw_features": 2067
+        },
+        "permutation": {
+          "passed": true,
+          "max_abs_difference": 3.552713678800501e-15,
+          "n_raw_features": 2067
+        },
+        "mirror": {
+          "passed": true,
+          "max_abs_difference": 1.7763568394002505e-15,
+          "n_raw_features": 2067
+        }
+      },
+      "vocabulary_diagnostics": {
+        "n_unseen_active": 0,
+        "unseen_active_names": [],
+        "unseen_active_l1": 0.0,
+        "n_known_unselected_active": 836
+      }
+    }
+  ]
+}

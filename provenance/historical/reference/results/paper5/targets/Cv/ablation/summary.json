@@ -1,0 +1,2501 @@
+{
+  "status": "passed",
+  "identity_sha256": "25be0c7bfadeef79cce4958079e12c8e85675aecc0cf84bc29c8948a5d29b95f",
+  "family": "residual_block",
+  "full_model_metrics": {
+    "family": "residual_block",
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "n_seeds": 5,
+    "valid_nmse": 0.000897356131474746,
+    "test_nmse": 0.000978216183229998,
+    "valid_metrics": [
+      {
+        "target": "Cv",
+        "unit": "cal/(mol K)",
+        "n": 1000,
+        "mae": 0.09163818959449063,
+        "rmse": 0.14710758919468642,
+        "r2": 0.9990930025478896
+      }
+    ],
+    "test_metrics": [
+      {
+        "target": "Cv",
+        "unit": "cal/(mol K)",
+        "n": 1000,
+        "mae": 0.09792207936977457,
+        "rmse": 0.15359252508224283,
+        "r2": 0.999014576156351
+      }
+    ],
+    "seed_test_metrics": [
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.1091879655555598,
+          "rmse": 0.17175798800735317,
+          "r2": 0.9987676990197702
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.11602148050807792,
+          "rmse": 0.17354894180792874,
+          "r2": 0.9987418661542683
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.10491791224168989,
+          "rmse": 0.15681658137475019,
+          "r2": 0.9989727719507063
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.11726110548576302,
+          "rmse": 0.17139308939350625,
+          "r2": 0.9987729294870085
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.1111737854462916,
+          "rmse": 0.16898120166565292,
+          "r2": 0.9988072217971862
+        }
+      ]
+    ],
+    "seed_valid_metrics": [
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.10638112248097366,
+          "rmse": 0.16621717363135702,
+          "r2": 0.9988420556260588
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.11098994542827513,
+          "rmse": 0.166047960336381,
+          "r2": 0.9988444120594273
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09809180908250033,
+          "rmse": 0.15044492885464647,
+          "r2": 0.9990513827516367
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.10826126039302462,
+          "rmse": 0.16757672713676453,
+          "r2": 0.9988230356217396
+        }
+      ],
+      [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.10505772143978175,
+          "rmse": 0.1590170793593328,
+          "r2": 0.9989402011214639
+        }
+      ]
+    ],
+    "seed_metric_summary": {
+      "valid": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "mae_mean": 0.10575637176491111,
+          "mae_sd": 0.004829303965783731,
+          "rmse_mean": 0.16186077386369635,
+          "rmse_sd": 0.007204009075115789,
+          "r2_mean": 0.9989002174360653,
+          "r2_sd": 9.605170013776357e-05
+        }
+      ],
+      "test": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "mae_mean": 0.11171244984747646,
+          "mae_sd": 0.005054311184028402,
+          "rmse_mean": 0.16849956044983824,
+          "rmse_sd": 0.006730714864049841,
+          "r2_mean": 0.9988124976817879,
+          "r2_sd": 9.257031256306566e-05
+        }
+      ]
+    },
+    "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+    "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+    "parameter_counts": [
+      6913994,
+      6913994,
+      6913994,
+      6913994,
+      6913994
+    ],
+    "model_metadata": [
+      {
+        "best_epoch": 393,
+        "epochs_run": 473,
+        "valid_nmse": 0.0011456355773934526,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5111649632453918,
+          "global": 0.5319586396217346,
+          "fixed_polarity": 0.5318532586097717,
+          "bond_polarity": 0.41308560967445374,
+          "graph3d": 0.5161064863204956,
+          "angles": 0.4432247579097748,
+          "polar_joint3": 0.4218188524246216,
+          "torsion_even_odd": 0.4435451030731201,
+          "gasteiger": 0.49274829030036926
+        }
+      },
+      {
+        "best_epoch": 344,
+        "epochs_run": 424,
+        "valid_nmse": 0.0011433041010383534,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5125888586044312,
+          "global": 0.5366693139076233,
+          "fixed_polarity": 0.521062970161438,
+          "bond_polarity": 0.40601256489753723,
+          "graph3d": 0.5157440900802612,
+          "angles": 0.43786942958831787,
+          "polar_joint3": 0.42457523941993713,
+          "torsion_even_odd": 0.4226967394351959,
+          "gasteiger": 0.49762123823165894
+        }
+      },
+      {
+        "best_epoch": 552,
+        "epochs_run": 632,
+        "valid_nmse": 0.0009385334610186266,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5209276676177979,
+          "global": 0.5342164635658264,
+          "fixed_polarity": 0.5249383449554443,
+          "bond_polarity": 0.41845443844795227,
+          "graph3d": 0.5183936953544617,
+          "angles": 0.44285479187965393,
+          "polar_joint3": 0.4235723316669464,
+          "torsion_even_odd": 0.4559949040412903,
+          "gasteiger": 0.48879581689834595
+        }
+      },
+      {
+        "best_epoch": 183,
+        "epochs_run": 263,
+        "valid_nmse": 0.0011644532971899493,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.511303722858429,
+          "global": 0.535018265247345,
+          "fixed_polarity": 0.5233532190322876,
+          "bond_polarity": 0.4221563935279846,
+          "graph3d": 0.5075485110282898,
+          "angles": 0.444883793592453,
+          "polar_joint3": 0.43216750025749207,
+          "torsion_even_odd": 0.4190780520439148,
+          "gasteiger": 0.5047546625137329
+        }
+      },
+      {
+        "best_epoch": 411,
+        "epochs_run": 491,
+        "valid_nmse": 0.0010485332638987448,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5128540396690369,
+          "global": 0.537649929523468,
+          "fixed_polarity": 0.5235791206359863,
+          "bond_polarity": 0.4169692099094391,
+          "graph3d": 0.515979528427124,
+          "angles": 0.4402792155742645,
+          "polar_joint3": 0.42937642335891724,
+          "torsion_even_odd": 0.4339847266674042,
+          "gasteiger": 0.4960237741470337
+        }
+      }
+    ],
+    "predictions_file": "residual_block/predictions.npz"
+  },
+  "ablations": [
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0011581792978627857,
+      "test_nmse": 0.0012458262556838595,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.11096359498409597,
+          "rmse": 0.16712466813592217,
+          "r2": 0.9988293770714697
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.11586688505652469,
+          "rmse": 0.17333305742672264,
+          "r2": 0.9987449942921852,
+          "delta_mae_from_full": 0.017944805686750123,
+          "delta_rmse_from_full": 0.01974053234447981
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.129168866606414,
+            "rmse": 0.19332163030773922,
+            "r2": 0.9984388529825873
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12988484407622025,
+            "rmse": 0.19228030159186224,
+            "r2": 0.9984556259518691
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12411861242323875,
+            "rmse": 0.17806299011819055,
+            "r2": 0.9986755662787715
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.13203856534682662,
+            "rmse": 0.1929801627174755,
+            "r2": 0.9984443630780039
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1318911869796316,
+            "rmse": 0.19441187161833987,
+            "r2": 0.9984211950901348
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12779563745621872,
+            "rmse": 0.19417376956713692,
+            "r2": 0.9984197818922228
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.127141677049301,
+            "rmse": 0.18813605952659843,
+            "r2": 0.9985165258001485
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11812887489230871,
+            "rmse": 0.17484546483169477,
+            "r2": 0.9987187182082538
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12743584786531964,
+            "rmse": 0.18500129040087251,
+            "r2": 0.9985655499638715
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12523414927793852,
+            "rmse": 0.18416713209492533,
+            "r2": 0.9985784564772157
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.12514723730821734,
+            "mae_sd": 0.0040464341153152155,
+            "rmse_mean": 0.18526474328424558,
+            "rmse_sd": 0.007025858087972529,
+            "r2_mean": 0.9985598064683424,
+            "r2_sd": 0.00010852862503770957
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.12942041508646623,
+            "mae_sd": 0.003215101356801509,
+            "rmse_mean": 0.19021139127072148,
+            "rmse_sd": 0.00683461333621397,
+            "r2_mean": 0.9984871206762733,
+            "r2_sd": 0.00010607524232526149
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "base_even",
+      "n_features": 1356,
+      "n_removed": 1400,
+      "parameter_counts": [
+        6791433,
+        6791433,
+        6791433,
+        6791433,
+        6791433
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.01998090105085419,
+            "delta_rmse": 0.021563642300386043,
+            "delta_r2": -0.00032884603718297267
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.013863363568142328,
+            "delta_rmse": 0.018731359783933504,
+            "delta_r2": -0.00028624020239920167
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.01920070018154886,
+            "delta_rmse": 0.02124640874344036,
+            "delta_r2": -0.0002972056719348082
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.014777459861063602,
+            "delta_rmse": 0.021587073323969252,
+            "delta_r2": -0.00032856640900458256
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.020717401533339994,
+            "delta_rmse": 0.025430669952686946,
+            "delta_r2": -0.0003860267070513457
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.017707965238989796,
+          "delta_mae_sd": 0.0031551555191813526,
+          "delta_rmse_mean": 0.02171183082088322,
+          "delta_rmse_sd": 0.002396200850885909,
+          "delta_r2_mean": -0.00032537700551458213,
+          "delta_r2_sd": 3.881335519377246e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0008643278601149235,
+      "test_nmse": 0.0010004300998028117,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09136283706413736,
+          "rmse": 0.14437497200587798,
+          "r2": 0.9991263856955335
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09853209472318367,
+          "rmse": 0.15532667323222527,
+          "r2": 0.998992198530832,
+          "delta_mae_from_full": 0.0006100153534090991,
+          "delta_rmse_from_full": 0.001734148149982434
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10656023283671595,
+            "rmse": 0.16023595120653616,
+            "r2": 0.9989274863421638
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.115380552997365,
+            "rmse": 0.17150081473888687,
+            "r2": 0.9987713865060543
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11009884191411598,
+            "rmse": 0.16815433773853353,
+            "r2": 0.9988188663144193
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11828766725058569,
+            "rmse": 0.18121287263107141,
+            "r2": 0.9986282941345321
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11098753223427593,
+            "rmse": 0.16851530442263207,
+            "r2": 0.9988137899360706
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1001639073977986,
+            "rmse": 0.15224588882945295,
+            "r2": 0.9990285352236478
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1047303506158059,
+            "rmse": 0.1610673212051063,
+            "r2": 0.9989126965100942
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10530021270798669,
+            "rmse": 0.160781598174896,
+            "r2": 0.9989165507009182
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11091692603303607,
+            "rmse": 0.16262115989810688,
+            "r2": 0.9988916165838491
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10636044288090522,
+            "rmse": 0.1648611605867433,
+            "r2": 0.998860871766212
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.1054943679271065,
+            "mae_sd": 0.0038467340171035977,
+            "rmse_mean": 0.1603154257388611,
+            "rmse_sd": 0.004792708127586708,
+            "r2_mean": 0.9989220541569441,
+            "r2_sd": 6.349370429570477e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11226296544661171,
+            "mae_sd": 0.004605640664620358,
+            "rmse_mean": 0.169923856147532,
+            "rmse_sd": 0.007564710950719583,
+            "r2_mean": 0.998791964646648,
+            "r2_sd": 0.00010814072931750739
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "global",
+      "n_features": 2711,
+      "n_removed": 45,
+      "parameter_counts": [
+        6878153,
+        6878153,
+        6878153,
+        6878153,
+        6878153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.002627732718843853,
+            "delta_rmse": -0.01152203680081701,
+            "delta_r2": 0.0001597873223935231
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0006409275107129297,
+            "delta_rmse": -0.0020481270690418663,
+            "delta_r2": 2.9520351786049837e-05
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.005180929672426088,
+            "delta_rmse": 0.011337756363783341,
+            "delta_r2": -0.0001539056362870328
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0010265617648226727,
+            "delta_rmse": 0.00981978323756516,
+            "delta_r2": -0.00014463535247632997
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.00018625321201566625,
+            "delta_rmse": -0.00046589724302084634,
+            "delta_r2": 6.568138884444075e-06
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0005505155991352622,
+          "delta_mae_sd": 0.002903918980353187,
+          "delta_rmse_mean": 0.001424295697693756,
+          "delta_rmse_sd": 0.009380818031977656,
+          "delta_r2_mean": -2.053303513986915e-05,
+          "delta_r2_sd": 0.00013128678762756583
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0008689600736516092,
+      "test_nmse": 0.0010406124534231207,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.08949209974116804,
+          "rmse": 0.14476133337312633,
+          "r2": 0.9991217036866651
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09795763383061819,
+          "rmse": 0.15841531637491058,
+          "r2": 0.9989517201356938,
+          "delta_mae_from_full": 3.555446084362035e-05,
+          "delta_rmse_from_full": 0.004822791292667744
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11612677769642571,
+            "rmse": 0.17133112559882374,
+            "r2": 0.9987738165729616
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11255524005965813,
+            "rmse": 0.17753628610888542,
+            "r2": 0.9986833899465128
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10318797019013297,
+            "rmse": 0.16768621968866224,
+            "r2": 0.9988254333812352
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11190202048784266,
+            "rmse": 0.17414968029717978,
+            "r2": 0.9987331410357803
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11792892093630195,
+            "rmse": 0.17995437729450572,
+            "r2": 0.9986472805455675
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11388887708866886,
+            "rmse": 0.16738055513834502,
+            "r2": 0.9988257896116888
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10772967362832762,
+            "rmse": 0.16767125157858606,
+            "r2": 0.9988217074745733
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.09728846987369576,
+            "rmse": 0.15577433898784077,
+            "r2": 0.9989829840957236
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10090181839990468,
+            "rmse": 0.1542852386617162,
+            "r2": 0.9990023351673444
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10962332254042086,
+            "rmse": 0.16509689802362384,
+            "r2": 0.998857611724121
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10588643230620357,
+            "mae_sd": 0.006711414595229981,
+            "rmse_mean": 0.16204165647802238,
+            "rmse_sd": 0.006499460875090006,
+            "r2_mean": 0.9988980856146903,
+            "r2_sd": 8.771286887606367e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11234018587407228,
+            "mae_sd": 0.005691518390523779,
+            "rmse_mean": 0.1741315377976114,
+            "rmse_sd": 0.004870383301873508,
+            "r2_mean": 0.9987326122964115,
+            "r2_sd": 7.074279679026004e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "fixed_polarity",
+      "n_features": 2720,
+      "n_removed": 36,
+      "parameter_counts": [
+        6878729,
+        6878729,
+        6878729,
+        6878729,
+        6878729
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.006938812140865905,
+            "delta_rmse": -0.0004268624085294326,
+            "delta_r2": 6.117553191353764e-06
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0034662404484197967,
+            "delta_rmse": 0.00398734430095668,
+            "delta_r2": -5.847620775545348e-05
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0017299420515569236,
+            "delta_rmse": 0.01086963831391205,
+            "delta_r2": -0.00014733856947113377
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0053590849979203575,
+            "delta_rmse": 0.002756590903673528,
+            "delta_r2": -3.978845122820651e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.006755135490010347,
+            "delta_rmse": 0.010973175628852805,
+            "delta_r2": -0.00015994125161866712
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0006277360265958349,
+          "delta_mae_sd": 0.005820996933132143,
+          "delta_rmse_mean": 0.005631977347773126,
+          "delta_rmse_sd": 0.005090277392445543,
+          "delta_r2_mean": -7.988538537642142e-05,
+          "delta_r2_sd": 7.145190029155355e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0010000569538080122,
+      "test_nmse": 0.0009515229950435562,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09013325843899776,
+          "rmse": 0.15529770057977046,
+          "r2": 0.9989891983056808
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09458663322546768,
+          "rmse": 0.1514824436377123,
+          "r2": 0.9990414660261658,
+          "delta_mae_from_full": -0.0033354461443068917,
+          "delta_rmse_from_full": -0.002110081444530537
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10764898716896901,
+            "rmse": 0.16636007071067022,
+            "r2": 0.9988439380737913
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11807762112829923,
+            "rmse": 0.17437944378090214,
+            "r2": 0.9987297959828971
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10018747891328894,
+            "rmse": 0.15898319479305578,
+            "r2": 0.9989441910341411
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10320491481123938,
+            "rmse": 0.16033688476396626,
+            "r2": 0.998926134751431
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11127979713602856,
+            "rmse": 0.17090612293667254,
+            "r2": 0.9987798923500503
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10127261670861742,
+            "rmse": 0.16990995835417616,
+            "r2": 0.9987900328563096
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1144141379741876,
+            "rmse": 0.1857475858804443,
+            "r2": 0.9985539534736831
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10421656535878641,
+            "rmse": 0.16541027162479685,
+            "r2": 0.9988532708298922
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10162148664161225,
+            "rmse": 0.15673335658397483,
+            "r2": 0.9989704231250232
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10309355062033006,
+            "rmse": 0.17854334490775817,
+            "r2": 0.9986639483614281
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10492367146070676,
+            "mae_sd": 0.005434908494065649,
+            "rmse_mean": 0.17126890347023005,
+            "rmse_sd": 0.011291613755074693,
+            "r2_mean": 0.9987663257292672,
+            "r2_sd": 0.0001622962767111208
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10807975983156501,
+            "mae_sd": 0.007007767947262391,
+            "rmse_mean": 0.16619314339705338,
+            "rmse_sd": 0.006624475052662605,
+            "r2_mean": 0.9988447904384621,
+            "r2_sd": 9.210535935743719e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "bond_polarity",
+      "n_features": 2563,
+      "n_removed": 193,
+      "parameter_counts": [
+        6868681,
+        6868681,
+        6868681,
+        6868681,
+        6868681
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0015389783865907974,
+            "delta_rmse": -0.005397917296682958,
+            "delta_r2": 7.623905402109887e-05
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.002056140620221303,
+            "delta_rmse": 0.0008305019729734076,
+            "delta_r2": -1.2070171371170169e-05
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.004730433328400951,
+            "delta_rmse": 0.0021666134183055963,
+            "delta_r2": -2.8580916565212888e-05
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.014056190674523641,
+            "delta_rmse": -0.01105620462953999,
+            "delta_r2": 0.00015320526442252902
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.00010601168973696506,
+            "delta_rmse": 0.0019249212710196195,
+            "delta_r2": -2.732944713590424e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.0036326900159114246,
+          "delta_mae_sd": 0.006335982938687921,
+          "delta_rmse_mean": -0.002306417052784865,
+          "delta_rmse_sd": 0.0057850808761918966,
+          "delta_r2_mean": 3.229275667426812e-05,
+          "delta_r2_sd": 8.028012245581544e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0009333158001201341,
+      "test_nmse": 0.0009272848674019851,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09036362217747122,
+          "rmse": 0.150026146822987,
+          "r2": 0.9990566565876519
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09800272681592875,
+          "rmse": 0.14954064428400565,
+          "r2": 0.9990658827316331,
+          "delta_mae_from_full": 8.064744615418618e-05,
+          "delta_rmse_from_full": -0.0040518807982371785
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11146198925949273,
+            "rmse": 0.16480787637856642,
+            "r2": 0.9988654103109331
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.12006332451123689,
+            "rmse": 0.17194050440459496,
+            "r2": 0.9987650786509663
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1173696802729907,
+            "rmse": 0.16693163691498272,
+            "r2": 0.9988359806231025
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10791559521515487,
+            "rmse": 0.16231241386493347,
+            "r2": 0.9988995092949253
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11609415723717689,
+            "rmse": 0.16678019483416828,
+            "r2": 0.9988380916855423
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10632021657987957,
+            "rmse": 0.16473501842308827,
+            "r2": 0.9988626142885522
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11267006699151676,
+            "rmse": 0.17500309674248446,
+            "r2": 0.9987164068879034
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10610196973492521,
+            "rmse": 0.16667145812855536,
+            "r2": 0.9988357174720024
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10162109037348742,
+            "rmse": 0.1659848071830091,
+            "r2": 0.9988452909036385
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1088499012640676,
+            "rmse": 0.1655790057538146,
+            "r2": 0.998850930092088
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.1071126489887753,
+            "mae_sd": 0.0040530722306411264,
+            "rmse_mean": 0.16759467724619034,
+            "rmse_sd": 0.004200276024926413,
+            "r2_mean": 0.9988221919288369,
+            "r2_sd": 5.99308498023002e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11458094929921041,
+            "mae_sd": 0.004854845864398794,
+            "rmse_mean": 0.16655452527944917,
+            "rmse_sd": 0.003544298333457817,
+            "r2_mean": 0.9988408141130938,
+            "r2_sd": 4.953971078670247e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "graph3d",
+      "n_features": 2585,
+      "n_removed": 171,
+      "parameter_counts": [
+        6870089,
+        6870089,
+        6870089,
+        6870089,
+        6870089
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.002274023703932926,
+            "delta_rmse": -0.006950111628786754,
+            "delta_r2": 9.771129116287192e-05
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.004041844003158962,
+            "delta_rmse": -0.0016084374033337734,
+            "delta_r2": 2.321249669801073e-05
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.012451768031300811,
+            "delta_rmse": 0.010115055540232537,
+            "delta_r2": -0.00013679132760380242
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.009345510270608148,
+            "delta_rmse": -0.00908067552857278,
+            "delta_r2": 0.00012657980791686008
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0049203717908852945,
+            "delta_rmse": -0.0022010068314846365,
+            "delta_r2": 3.086988835609983e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.002868499451733969,
+          "delta_mae_sd": 0.007857502610766946,
+          "delta_rmse_mean": -0.0019450351703890812,
+          "delta_rmse_sd": 0.007442996056230298,
+          "delta_r2_mean": 2.8316431306008027e-05,
+          "delta_r2_sd": 0.00010218179889433512
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0008120010854623616,
+      "test_nmse": 0.0010079006624549886,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09273147475151483,
+          "rmse": 0.13993648442630333,
+          "r2": 0.9991792746862536
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09962401952181543,
+          "rmse": 0.155905531258183,
+          "r2": 0.9989846729592005,
+          "delta_mae_from_full": 0.001701940152040865,
+          "delta_rmse_from_full": 0.0023130061759401577
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10446914467847566,
+            "rmse": 0.15960687593158174,
+            "r2": 0.9989358910406397
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.14470220597273067,
+            "rmse": 0.21411669188714136,
+            "r2": 0.9980849330754751
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10847192841497955,
+            "rmse": 0.16249739897475948,
+            "r2": 0.9988969994388461
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11065756357573334,
+            "rmse": 0.16723883591600358,
+            "r2": 0.9988316924651106
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1123019832524432,
+            "rmse": 0.16559649979496036,
+            "r2": 0.9988545260645307
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.098865120721938,
+            "rmse": 0.14684032112848958,
+            "r2": 0.9990962952569519
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.13910604497438492,
+            "rmse": 0.2062492372555245,
+            "r2": 0.998217126159716
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10113280780631467,
+            "rmse": 0.15082552846649286,
+            "r2": 0.999046577005802
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10322790735530814,
+            "rmse": 0.15295536763418155,
+            "r2": 0.9990194599097925
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10418068851820396,
+            "rmse": 0.15221599672211258,
+            "r2": 0.9990289166628946
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10930251387522993,
+            "mae_sd": 0.016785914321440054,
+            "rmse_mean": 0.1618172902413602,
+            "rmse_sd": 0.02495017462730065,
+            "r2_mean": 0.9988816749990315,
+            "r2_sd": 0.00037267428003313983
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11612056517887248,
+            "mae_sd": 0.016244948360466815,
+            "rmse_mean": 0.1738112605008893,
+            "rmse_sd": 0.022720997234038715,
+            "r2_mean": 0.9987208084169203,
+            "r2_sd": 0.0003577069130296905
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "angles",
+      "n_features": 2536,
+      "n_removed": 220,
+      "parameter_counts": [
+        6866953,
+        6866953,
+        6866953,
+        6866953,
+        6866953
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.00471882087708414,
+            "delta_rmse": -0.012151112075771436,
+            "delta_r2": 0.00016819202086948426
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.02868072546465275,
+            "delta_rmse": 0.04056775007921262,
+            "delta_r2": -0.0006569330787932204
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0035540161732896536,
+            "delta_rmse": 0.005680817600009297,
+            "delta_r2": -7.577251186019485e-05
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.006603541910029681,
+            "delta_rmse": -0.004154253477502673,
+            "delta_r2": 5.8762978102144814e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0011281978061516013,
+            "delta_rmse": -0.0033847018706925636,
+            "delta_r2": 4.730426734456117e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.004408115331396037,
+          "delta_mae_sd": 0.014188062823917066,
+          "delta_rmse_mean": 0.00531170005105105,
+          "delta_rmse_sd": 0.02069605518763856,
+          "delta_r2_mean": -9.1689264867445e-05,
+          "delta_r2_sd": 0.0003275848265317246
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0009049115428675748,
+      "test_nmse": 0.0009641726560494616,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09240156083660096,
+          "rmse": 0.1477255876517227,
+          "r2": 0.9990853659547454
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09812129034012326,
+          "rmse": 0.1524860360192686,
+          "r2": 0.9990287231103819,
+          "delta_mae_from_full": 0.0001992109703486955,
+          "delta_rmse_from_full": -0.0011064890629742252
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11333694693113938,
+            "rmse": 0.168743874637242,
+            "r2": 0.9988105698585998
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10887826193039885,
+            "rmse": 0.16718154449568856,
+            "r2": 0.9988324927879878
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11222160141012884,
+            "rmse": 0.16690038725021444,
+            "r2": 0.9988364163920347
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11657114373405418,
+            "rmse": 0.172348116774012,
+            "r2": 0.9987592165549193
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11130574579703323,
+            "rmse": 0.16710230327513834,
+            "r2": 0.9988335992829847
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10422258445668431,
+            "rmse": 0.15590170171085482,
+            "r2": 0.9989813203702568
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1066118193807999,
+            "rmse": 0.169402544078069,
+            "r2": 0.9987972488883771
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10896722187396264,
+            "rmse": 0.16447082373153213,
+            "r2": 0.9988662595403368
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10710588845883894,
+            "rmse": 0.1583054901339558,
+            "r2": 0.9989496649363381
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10744774290220713,
+            "rmse": 0.16948068585757037,
+            "r2": 0.9987961390256022
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10687105141449857,
+            "mae_sd": 0.001722152038762063,
+            "rmse_mean": 0.16351224910239642,
+            "rmse_sd": 0.006250348951756715,
+            "r2_mean": 0.9988781265521822,
+            "r2_sd": 8.539713327136718e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.1124627399605509,
+            "mae_sd": 0.002823494529705957,
+            "rmse_mean": 0.16845524528645905,
+            "rmse_sd": 0.0022971778677333826,
+            "r2_mean": 0.9988144589753052,
+            "r2_sd": 3.255974572309344e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "polar_joint3",
+      "n_features": 2496,
+      "n_removed": 260,
+      "parameter_counts": [
+        6864393,
+        6864393,
+        6864393,
+        6864393,
+        6864393
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.004148981375579577,
+            "delta_rmse": -0.0030141133701111766,
+            "delta_r2": 4.287083882958953e-05
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.007143218577679078,
+            "delta_rmse": -0.006367397312240175,
+            "delta_r2": 9.062663371950386e-05
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0073036891684389454,
+            "delta_rmse": 0.010083805875464258,
+            "delta_r2": -0.0001363555586716414
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0006899617517088369,
+            "delta_rmse": 0.0009550273805057352,
+            "delta_r2": -1.3712932089182672e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0001319603507416306,
+            "delta_rmse": -0.0018788983905145829,
+            "delta_r2": 2.6377485798478872e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0007502901130744477,
+          "delta_mae_sd": 0.005460363496523852,
+          "delta_rmse_mean": -4.431516337918828e-05,
+          "delta_rmse_sd": 0.006239877526136254,
+          "delta_r2_mean": 1.961293517349638e-06,
+          "delta_r2_sd": 8.58902160379206e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0008794023237312644,
+      "test_nmse": 0.0009634823653473406,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09243389511879167,
+          "rmse": 0.1456285297357455,
+          "r2": 0.9991111492560292
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09761850585945905,
+          "rmse": 0.1524314382153391,
+          "r2": 0.9990294185195212,
+          "delta_mae_from_full": -0.0003035735103155135,
+          "delta_rmse_from_full": -0.001161086866903721
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11071703409398878,
+            "rmse": 0.16935545613263833,
+            "r2": 0.9988019324880133
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10366807130159097,
+            "rmse": 0.16148461126572222,
+            "r2": 0.998910705801665
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10543725502979777,
+            "rmse": 0.16140635416790083,
+            "r2": 0.9989117613121148
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1213484366421857,
+            "rmse": 0.17391234307560985,
+            "r2": 0.9987365917214494
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11538813328321615,
+            "rmse": 0.1714490816221835,
+            "r2": 0.9987721276152898
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10661341272271078,
+            "rmse": 0.16486524084400941,
+            "r2": 0.9988608153794468
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10456065137256704,
+            "rmse": 0.16198881570589857,
+            "r2": 0.9989002196112587
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.09931288674172023,
+            "rmse": 0.147596347911796,
+            "r2": 0.9990869656147702
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11648399946691816,
+            "rmse": 0.17539581961749012,
+            "r2": 0.9987106394242895
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10540954070474853,
+            "rmse": 0.16014461227029236,
+            "r2": 0.9989251185324934
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10647609820173295,
+            "mae_sd": 0.006250900392782629,
+            "rmse_mean": 0.16199816726989727,
+            "rmse_sd": 0.009982050812809245,
+            "r2_mean": 0.9988967517124518,
+            "r2_sd": 0.00013502521548903733
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11131178607015588,
+            "mae_sd": 0.007256741376591038,
+            "rmse_mean": 0.16752156925281098,
+            "rmse_sd": 0.005776486861110645,
+            "r2_mean": 0.9988266237877065,
+            "r2_sd": 8.062792502729456e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "torsion_even_odd",
+      "n_features": 2336,
+      "n_removed": 420,
+      "parameter_counts": [
+        6854153,
+        6854153,
+        6854153,
+        6854153,
+        6854153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0015290685384289765,
+            "delta_rmse": -0.0024025318747148416,
+            "delta_r2": 3.423346824305007e-05
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.012353409206486948,
+            "delta_rmse": -0.012064330542206514,
+            "delta_r2": 0.000168839647396668
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0005193427881078766,
+            "delta_rmse": 0.004589772793150648,
+            "delta_r2": -6.101063859154099e-05
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.00408733115642268,
+            "delta_rmse": 0.002519253682103595,
+            "delta_r2": -3.63377655591135e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.004214347836924551,
+            "delta_rmse": 0.002467879956530583,
+            "delta_r2": -3.509418189640012e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.0004006637773205729,
+          "delta_mae_sd": 0.006871659786948488,
+          "delta_rmse_mean": -0.0009779911970273058,
+          "delta_rmse_sd": 0.006708967540179097,
+          "delta_r2_mean": 1.4126105918532695e-05,
+          "delta_r2_sd": 9.348175673497132e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.0008702851824435709,
+      "test_nmse": 0.0009928173775554281,
+      "valid_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09010438486491651,
+          "rmse": 0.1448716665649569,
+          "r2": 0.9991203643488371
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n": 1000,
+          "mae": 0.09743542793306599,
+          "rmse": 0.15473456681697317,
+          "r2": 0.9989998673792198,
+          "delta_mae_from_full": -0.0004866514367085767,
+          "delta_rmse_from_full": 0.0011420417347303424
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11527425937536702,
+            "rmse": 0.17187842417103835,
+            "r2": 0.9987659702426943
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11583207343297058,
+            "rmse": 0.17422967986365506,
+            "r2": 0.9987319768482145
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10875377465867554,
+            "rmse": 0.1645965268776058,
+            "r2": 0.9988683184390323
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11530405327474182,
+            "rmse": 0.17360018177365177,
+            "r2": 0.9987411231217693
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10607975581284648,
+            "rmse": 0.16797382816821713,
+            "r2": 0.9988214007896075
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.11048682273112566,
+            "rmse": 0.15754831799226193,
+            "r2": 0.9989596883730969
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1092854076377693,
+            "rmse": 0.15801965194548076,
+            "r2": 0.9989534545058093
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.10668067833621515,
+            "rmse": 0.16527656699534815,
+            "r2": 0.9988551239316391
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.1086057167961758,
+            "rmse": 0.16961433911835833,
+            "r2": 0.9987942395361451
+          }
+        ],
+        [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n": 1000,
+            "mae": 0.09806979002351963,
+            "rmse": 0.15795847155012868,
+            "r2": 0.998954264729999
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.10662568310496112,
+            "mae_sd": 0.004977685157732053,
+            "rmse_mean": 0.16168346952031556,
+            "rmse_sd": 0.005481963364201131,
+            "r2_mean": 0.9989033542153379,
+            "r2_sd": 7.501271628832365e-05
+          }
+        ],
+        "test": [
+          {
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "n_seeds": 5,
+            "mae_mean": 0.11224878331092028,
+            "mae_sd": 0.004516639619739705,
+            "rmse_mean": 0.1704557281708336,
+            "rmse_sd": 0.004081802027492726,
+            "r2_mean": 0.9987857578882636,
+            "r2_sd": 5.779895008862046e-05
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "gasteiger",
+      "n_features": 2745,
+      "n_removed": 11,
+      "parameter_counts": [
+        6880329,
+        6880329,
+        6880329,
+        6880329,
+        6880329
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.006086293819807215,
+            "delta_rmse": 0.00012043616368517807,
+            "delta_r2": -1.7287770759377707e-06
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.00018940707510733956,
+            "delta_rmse": 0.0006807380557263265,
+            "delta_r2": -9.88930605383409e-06
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": 0.0038358624169856498,
+            "delta_rmse": 0.007779945502855601,
+            "delta_r2": -0.00010445351167398531
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.0019570522110212013,
+            "delta_rmse": 0.00220709238014552,
+            "delta_r2": -3.180636523913982e-05
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "Cv",
+            "unit": "cal/(mol K)",
+            "delta_mae": -0.005094029633445116,
+            "delta_rmse": -0.0010073734974357929,
+            "delta_r2": 1.4178992421287617e-05
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "Cv",
+          "unit": "cal/(mol K)",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0005363334634438416,
+          "delta_mae_sd": 0.004475868947092811,
+          "delta_rmse_mean": 0.0019561677209953667,
+          "delta_rmse_sd": 0.003455378364663983,
+          "delta_r2_mean": -2.6739793524321877e-05,
+          "delta_r2_sd": 4.649980928085549e-05
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    }
+  ],
+  "interpretation": "群を除いた再学習の差。特徴間相関があるため個別群の因果寄与や独立性を証明しない。",
+  "no_refit_of_descriptor_basis_columns_or_scaler": true
+}

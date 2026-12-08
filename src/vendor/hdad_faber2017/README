@@ -1,0 +1,112 @@
+These are the supplementary files for the paper
+Machine learning approximation errors consistently below DFT errors for
+electronic and energetic properties of organic molecules
+
+-------------
+Feature files
+-------------
+
+* BAML.gz
+* BOB.gz
+* CM.gz
+* ECFP4.gz
+* LH-dist-ang3-dihed4-lin-sum.gz
+* LH-dist-ang3-lin-sum.gz
+* LH-dist-lin-sum.gz
+* MARAD_projected_dsgdb9nsd-6_R-2_C-1_w-02.gz
+
+These files contain the featurized version of molecules for most of the
+feautrizations used in the papers
+
+Files are in the following format, with columns tab-separated:
+<moleculeId> [<feature>]+
+
+All lines have exactly the same number of columns
+
+
+------------------------------
+Histogram bin boundaries files
+------------------------------
+
+For the HD, HDA, and HDAD featurization, manual bin boundaries were chosen.
+
+* category-bins-dist-X-Y
+
+One number per line specifying the bin location in angstroms between atoms of
+type X and type Y
+
+* category-bins-ang-X-Y-Z
+
+One number per line specifying the bin location in radians for the angle formed
+between atoms of types X-Y-Z with X as the vertex.
+
+* category-bins-dihed-W-X-Y-Z
+
+One number per line specifying the bin location in radians for the dihedral
+angle formed between atoms of types W-X-Y-Z with faces W-X-Y and W-X-Z.
+
+
+--------------------
+Molecule graph files
+--------------------
+
+* MG.json
+
+The molecule featurization used for the graph based neural networks.
+
+Each line is
+<moleculeId>,<JSON string>
+Where the JSON string contains fields for the individual atoms and pairs of
+atoms as described in the paper.
+
+* ExcludedMolecules_MG.txt
+
+Each line is
+<moleculeId>
+Names of the 367 molecules that were excluded for the MG models,
+due to failing to convert their geometry into rational SMILES.
+
+
+
+----------
+Fold files
+----------
+
+These files contain the data splits for training and testing. They contain just
+molecule ids.
+
+* {10,30,50,70,90}percentTest-{test,nontest}.gz
+
+Format is a single line of the form:
+numIds Id+
+
+* {10,30,50,70,90}percentTest-{10fold}.gz
+
+numFolds on the first line, followed by numFolds additional lines of the
+following format (tab separated), where there are numTrain ids listed in
+sequence for “trainId+”, and numValidation ids listed in sequence for
+“validationId+”:
+numTrain numValidation trainId+ validationId+
+
+
+----------------
+Properties files
+----------------
+
+* qm9-prop-stats-v1
+
+The mean and standard deviation of the properties.
+Header row is
+Statistic	mu	alpha	HOMO	LUMO	gap	R2	ZPVE	U0	U	H	G	Cv	omega1
+Then two lines with the statistics 'mean' and 'stdevp'
+
+* qm9-mol-info-v1
+* qm9-mol-info-standardized-v1
+
+These files contain the molecular properties. The first is the original value
+and the second is with the value standardized with the qm9-prop-stats-v1 above
+
+First line is
+
+moleculeId	numAtoms	mu	alpha	HOMO	LUMO	gap	R2	ZPVE	U0	U	H	G	Cv	omega1	SMILES	SMILES2
+and then there is one line per molecule.

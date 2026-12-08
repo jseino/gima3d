@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "report_generated": true,
+  "all_reported_stages_passed": true,
+  "stages": [
+    {
+      "stage": "TRACE-3D prediction / mu",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "TRACE-3D prediction / alpha",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "TRACE-3D prediction / gap",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "TRACE-3D prediction / U0",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "TRACE-3D prediction / Cv",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Group ablation / mu",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Group ablation / alpha",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Group ablation / gap",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Group ablation / U0",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Group ablation / Cv",
+      "status": "passed",
+      "reason": ""
+    },
+    {
+      "stage": "Stress response",
+      "status": "passed",
+      "reason": ""
+    }
+  ],
+  "contains_synthetic_test_data": false,
+  "input_summary_sha256": {
+    "targets/mu/training/summary.json": "3a5ea44f4f2b499bafa13fd1a5b89ee8c4e30d269ec8e65609b1fa12d38847fd",
+    "targets/alpha/training/summary.json": "f89dbb1e73c43f98a0e53b2501fa191a14eed56ba7ca57e2d050520de93f47f8",
+    "targets/gap/training/summary.json": "892b56c84ad26c84fabd4aa631a476ae205b30cfc85f09dad07ffd5b95654f93",
+    "targets/U0/training/summary.json": "48edf75572a7ee6d5fcd525240e67729656277f7f833bc00dab5592dc20bab0e",
+    "targets/Cv/training/summary.json": "47667f0f364c0859f118aa68e256c04f2d3fc715d1b11b22adadbff0a024e0a3",
+    "targets/mu/ablation/summary.json": "bb18c45dc2c11c0a0cb2320037407a1342838211bc686b91adf69e2edc2656dd",
+    "targets/alpha/ablation/summary.json": "90f13715703b85779db002df217af47e101fc80b12cc3a312e529614b72818e9",
+    "targets/gap/ablation/summary.json": "e21769858ef2324d91c37f98592d80973fd78d9693f5f31db17f8db72af053ce",
+    "targets/U0/ablation/summary.json": "d7110eea783c4aed74a5ae4071aa90dc471352400b1ccf1cb6d81699acdd61a5",
+    "targets/Cv/ablation/summary.json": "cbb406b2b404675b05ec356529bcb8d858e51086c0a32db176aa5cc675d83dcb",
+    "stress/stress_summary.json": "800af721e8a476880b59f563638fa2a4bddc805a6b1a0211fcc14c4964f19f23"
+  },
+  "figures": [
+    "prediction_mae",
+    "group_ablation",
+    "stress_descriptor_response",
+    "figure2_nine_group_responses"
+  ],
+  "n_ensemble_metric_rows": 30,
+  "n_seed_metric_rows": 75,
+  "report_file": "/content/TRACE3D_Paper5_Independent_Runtime_v1/jobs/run_30972a8bdaf2464fafd80c6d484e0647/results/fe7e6ec1ac05d12e7b7f/report/TRACE3D_Validation_Report.html"
+}

@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{一群除去モデルと全群モデルのテストMAEの対応差。}
+\label{tab:A2}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrr}
+\toprule
+Removed group & $\mu$ (D) & $\alpha$ (bohr$^3$) & Gap (meV) & $U_0^{\mathrm{corr}}$ (meV) & $C_V$ \\
+\midrule
+Local geometry & $0.0052 \pm 0.0098$ & $0.0128 \pm 0.0446$ & $1.3 \pm 10.2$ & $-13.5 \pm 52.2$ & $0.0177 \pm 0.0032$ \\
+Global shape & $0.0023 \pm 0.0052$ & $0.0127 \pm 0.0356$ & $-1.3 \pm 9.5$ & $25.3 \pm 18.9$ & $0.0006 \pm 0.0029$ \\
+Fixed atomic polarity & $-0.0023 \pm 0.0061$ & $0.0118 \pm 0.0534$ & $-8.3 \pm 9.7$ & $-16.5 \pm 42.5$ & $0.0006 \pm 0.0058$ \\
+Bond polarity & $0.0153 \pm 0.0081$ & $-0.0042 \pm 0.0199$ & $-8.5 \pm 16.3$ & $-10.3 \pm 43.6$ & $-0.0036 \pm 0.0063$ \\
+Graph-conditioned distances & $-0.0009 \pm 0.0059$ & $-0.0167 \pm 0.0503$ & $-3.4 \pm 6.8$ & $-16.7 \pm 27.4$ & $0.0029 \pm 0.0079$ \\
+Bond angles & $-0.0069 \pm 0.0082$ & $0.0054 \pm 0.0301$ & $-8.5 \pm 10.4$ & $-21.6 \pm 39.4$ & $0.0044 \pm 0.0142$ \\
+Polar three-body & $0.0016 \pm 0.0108$ & $-0.0115 \pm 0.0335$ & $0.5 \pm 13.9$ & $-20.5 \pm 38.0$ & $0.0008 \pm 0.0055$ \\
+Dihedral & $0.0008 \pm 0.0090$ & $-0.0062 \pm 0.0219$ & $-7.5 \pm 15.0$ & $-14.1 \pm 28.9$ & $-0.0004 \pm 0.0069$ \\
+Gasteiger charges & $0.0095 \pm 0.0093$ & $0.0080 \pm 0.0158$ & $2.9 \pm 13.5$ & $-11.9 \pm 51.7$ & $0.0005 \pm 0.0045$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize 各値は同一の乱数シードで対応させた除去モデル$-$全群モデルのMAE差の、5シード平均 $\pm$ 標本標準偏差。単位は表\ref{tab:property-mae}と共通。\end{minipage}
+\end{table}

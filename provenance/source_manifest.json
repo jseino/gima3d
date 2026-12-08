@@ -1,0 +1,282 @@
+{
+  "schema": "gima3d_current_source_manifest_v2",
+  "release": "1.0.0rc3",
+  "scope": "Installed GIMA source and bundled numerical resources, plus the paper configuration. Historical source and run records are preserved separately.",
+  "current_code": [
+    {
+      "path": "configs/paper.json",
+      "sha256": "102ad41c624996a8421ea321c3ae7760fa5c44e01731c2aa8b2f9c57df899828",
+      "bytes": 2456
+    },
+    {
+      "path": "configs/paper_original_input.json",
+      "sha256": "dcbdd8eb7a84917cbfcd4f37e989de209b2749c221a79a752de7429095645c01",
+      "bytes": 2493
+    },
+    {
+      "path": "src/gima3d/__init__.py",
+      "sha256": "900038f6c8f22a189356a1ad9d9d5ce055e31f819d6dced8d6ec1b2541420fe3",
+      "bytes": 447
+    },
+    {
+      "path": "src/gima3d/__main__.py",
+      "sha256": "307299fda7b77d22c64cb51430ec75e5f59d78e9c948786afb3b2544fe45e4b7",
+      "bytes": 79
+    },
+    {
+      "path": "src/gima3d/api.py",
+      "sha256": "dfa886f2c771f32e2f39865c22229cbb2b3e7196f4bc519af9ed39e33a8bbdda",
+      "bytes": 1087
+    },
+    {
+      "path": "src/gima3d/cli.py",
+      "sha256": "da53cf6e7aee6f41995b0a9661cb15b83c8d4d25aa3c3815e28098cf5a600a59",
+      "bytes": 10106
+    },
+    {
+      "path": "src/gima3d/frozen.py",
+      "sha256": "535400cdf5fdc1031a72fb3e3b4b6a40a8c1e9f452451f632acabe9bd875ad61",
+      "bytes": 4867
+    },
+    {
+      "path": "src/gima3d/historical.py",
+      "sha256": "2999bab88dce400ff072e0ceefe65dd420b568bbf28424b9d116c152cb7bae63",
+      "bytes": 9060
+    },
+    {
+      "path": "src/gima3d/input_validation.py",
+      "sha256": "e25bfc947e5958f6981e76f76321db21086be4fdc6d51e589fde740af051585b",
+      "bytes": 15049
+    },
+    {
+      "path": "src/gima3d/paper_input.py",
+      "sha256": "7007c8ff0ad3864dae05b6fe93a8eb69717347a1d617e0bfcf2af24343a1c76f",
+      "bytes": 12206
+    },
+    {
+      "path": "src/gima3d/reanalysis.py",
+      "sha256": "a06ee2f6476cc94a195aaf9507519387f8a340e3dbaaa6d26c7234a64d974555",
+      "bytes": 4261
+    },
+    {
+      "path": "src/gima3d/reference.py",
+      "sha256": "f953af81011e85d74d95640258a4702af9338cef6f066f446cc8797feadb3854",
+      "bytes": 1318
+    },
+    {
+      "path": "src/gima3d/resources.py",
+      "sha256": "147e031f7264ca1c53ceefe9692e10f0f59716958abc340b42eea40481e68ead",
+      "bytes": 627
+    },
+    {
+      "path": "src/gima3d/third_party.py",
+      "sha256": "58d34461184f1c8727cde854ba87b77f96986936ff4d5d5b7cba67692dc3c190",
+      "bytes": 14175
+    },
+    {
+      "path": "src/gima3d_completion_merge.py",
+      "sha256": "ed6ecab47410f7af915d24bdfef8ed10d62f6fa3fd9d13c0af78ca835a045cee",
+      "bytes": 44210
+    },
+    {
+      "path": "src/gima3d_external_features.py",
+      "sha256": "b07ea4af9e8954c3ff32fd838ea3759e30726fe1809af56e1f3326fd672429c4",
+      "bytes": 8436
+    },
+    {
+      "path": "src/gima3d_external_run.py",
+      "sha256": "ed9f5aa506d0f671d055d020755edb4397132146f6e280465f12109a89df380d",
+      "bytes": 34301
+    },
+    {
+      "path": "src/gima3d_external_stress.py",
+      "sha256": "49828326746fddbbf7176fff42023c4eef23d50574d4b74d4f9174ea93cc0857",
+      "bytes": 40120
+    },
+    {
+      "path": "src/gima3d_fixed/__init__.py",
+      "sha256": "924073840e6c42fc9e8732bb5f4a602f7d0bdaff46ae85cae85ea72222f99745",
+      "bytes": 103
+    },
+    {
+      "path": "src/gima3d_fixed/bond_assignment.py",
+      "sha256": "e11d5b3b9514991bd0c72d14f4d4d67d8e577b5e0705021d46e3769981f9a494",
+      "bytes": 16162
+    },
+    {
+      "path": "src/gima3d_fixed/checkpoint.py",
+      "sha256": "f0cdc1ea57c13573abc40fa97a0c13d84f474fccd23d1c0c56ad888d2c7f677d",
+      "bytes": 15698
+    },
+    {
+      "path": "src/gima3d_fixed/common_input.py",
+      "sha256": "1a58d52eb3e64e93baf8beb5f0ff5b8287ce7ee2816fafea110faadae9a2d906",
+      "bytes": 9699
+    },
+    {
+      "path": "src/gima3d_fixed/dataset_policy.py",
+      "sha256": "74e6fda6afa02bfacf2c134456468f61ac7001ef68d5584ae4a72d4e3fc88b8c",
+      "bytes": 3662
+    },
+    {
+      "path": "src/gima3d_fixed/descriptor.py",
+      "sha256": "12dbfb41e230dc8b265d43914fb3d25be8138d2d4395c4e8a3d90e0db52cf1c8",
+      "bytes": 21065
+    },
+    {
+      "path": "src/gima3d_fixed/features.py",
+      "sha256": "175b0f444781f72f22461cc2c85bb0dd61d81d869d1274c62acdbc75ac296101",
+      "bytes": 4708
+    },
+    {
+      "path": "src/gima3d_fixed/formulas.py",
+      "sha256": "5a325b28c9663730af52b919daffab2a1be5264dec038b832acdae0c5a34db50",
+      "bytes": 29517
+    },
+    {
+      "path": "src/gima3d_fixed/geometry.py",
+      "sha256": "d8776c70d003310e50c4cff13d59a9111cf62ad12a06444e605214b800b87131",
+      "bytes": 12822
+    },
+    {
+      "path": "src/gima3d_fixed/molecule.py",
+      "sha256": "b6c7c07f0d27beb9612da2efa075efd73d40a1295071c3b025941d1475f5bd9e",
+      "bytes": 8723
+    },
+    {
+      "path": "src/gima3d_fixed/pipeline.py",
+      "sha256": "9f4e83f041db16e5d56c304633f0ca8f63e8a6752d7b1831b9adf56862a43c76",
+      "bytes": 15536
+    },
+    {
+      "path": "src/gima3d_fixed/public_data.py",
+      "sha256": "2467f27f64d8b367435a070f1e4562de65d7431a0e6c72aa268f636020752fdf",
+      "bytes": 5211
+    },
+    {
+      "path": "src/gima3d_fixed/uncharacterized_official.txt",
+      "sha256": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+      "bytes": 486752
+    },
+    {
+      "path": "src/gima3d_fixed/validation.py",
+      "sha256": "0050e6e2a825bbf034b211be08c87385c39d4d099f743d0f9d007c4e078a63d4",
+      "bytes": 18903
+    },
+    {
+      "path": "src/gima3d_hdad.py",
+      "sha256": "46d3eceab16a03a7c2953d7f7403e5dbce19032389de21960b431ec580f3f289",
+      "bytes": 11333
+    },
+    {
+      "path": "src/gima3d_mbdf.py",
+      "sha256": "c88c87e5dfd8a581cd647647e8b54fa8e5b075c988709bdf2c275f29cafffe3e",
+      "bytes": 6758
+    },
+    {
+      "path": "src/gima3d_next/__init__.py",
+      "sha256": "eb5580dc48ab4c779934de91a3bec74c5465d3a98f8c54ca340ad583c75d8b11",
+      "bytes": 117
+    },
+    {
+      "path": "src/gima3d_next/baseline.py",
+      "sha256": "d2d5be10a35fe760d6495bdeb86909fff27592b2dc456e2272512f4575bb6285",
+      "bytes": 11620
+    },
+    {
+      "path": "src/gima3d_next/core.py",
+      "sha256": "9f147b42a3107ffeee4e174101d5d20e296cf8cec49d9d485939b0432487cec7",
+      "bytes": 14833
+    },
+    {
+      "path": "src/gima3d_next/models.py",
+      "sha256": "87afb9ed556e9c7f66e2d5e312ba1715191492cc462188470c0d846cb2d63488",
+      "bytes": 3322
+    },
+    {
+      "path": "src/gima3d_next/report.py",
+      "sha256": "ad8a22e952f1cedef32541130228fc8cd976bedfcfd698b353d8aa6c14793bdf",
+      "bytes": 27019
+    },
+    {
+      "path": "src/gima3d_next/run.py",
+      "sha256": "8103fd137262965c1421548fe01a40a378eed6dd0b01c46538e27314a217249c",
+      "bytes": 6093
+    },
+    {
+      "path": "src/gima3d_next/runtime_check.py",
+      "sha256": "39643bf773d3b8e9af480fc77ca3545e7ebde52e9f6bc2e1792dfa47cd93851b",
+      "bytes": 2613
+    },
+    {
+      "path": "src/gima3d_next/stress.py",
+      "sha256": "b6cae3f423e1fe8f9222ab9079d15eb15d83b40625afda5971eb8440c6f7aaeb",
+      "bytes": 46696
+    },
+    {
+      "path": "src/gima3d_next/train.py",
+      "sha256": "ae2204f3e1d75d1e8a1e616c8ca7cef435d4b9e7f19bb233cdebf052a884728d",
+      "bytes": 44885
+    },
+    {
+      "path": "src/gima3d_parallel.py",
+      "sha256": "1f2773415c5c552e09052f0258f0c28bcd3cd7dd40713aaecf03b8a7a1c72fa0",
+      "bytes": 38432
+    },
+    {
+      "path": "src/gima3d_rdkit.py",
+      "sha256": "2c486dcfb2c51a0af198134431032748497cf34a869601039f9833eab2a9103d",
+      "bytes": 7535
+    },
+    {
+      "path": "src/gima3d_visnet.py",
+      "sha256": "10bc4f4e19a5742d917b31678f5c244bfc8a1dd6f1f9e1ec09eccde460d869b8",
+      "bytes": 31898
+    },
+    {
+      "path": "src/gima3d_visnet_run.py",
+      "sha256": "5b5379fbf56380e39cd2a6e14b8c9091c9205a301f5e2579c3677fc1815cbc64",
+      "bytes": 27920
+    },
+    {
+      "path": "src/paper_config.json",
+      "sha256": "102ad41c624996a8421ea321c3ae7760fa5c44e01731c2aa8b2f9c57df899828",
+      "bytes": 2456
+    },
+    {
+      "path": "src/vendor/LICENSE",
+      "sha256": "aa9bcce6d2624bbfc62985a8bd6cfc5ad5d7e806aedef84e3db659dc7b3c9015",
+      "bytes": 1064
+    },
+    {
+      "path": "src/vendor/MBDF.py",
+      "sha256": "c36b0305c6ba0a8ff1d74a228eab1d6b34c1ad3d934f3d5515edbb5935f38542",
+      "bytes": 25201
+    },
+    {
+      "path": "src/vendor/MBDF_COMMIT.txt",
+      "sha256": "82d0e4972210220f91268d228a7c12a0a0be8eb67fac7ad399ec41c5a34e52c6",
+      "bytes": 41
+    },
+    {
+      "path": "src/vendor/__init__.py",
+      "sha256": "7512ab6535ee7adf035b0e08785cac8553253a838ad792ce481d2bda9c77342f",
+      "bytes": 84
+    },
+    {
+      "path": "src/vendor/commit.json",
+      "sha256": "f22ca5e56b195036008efd200620764c2d682394eec05f6995d24a95e9760dfa",
+      "bytes": 5397
+    },
+    {
+      "path": "src/vendor/hdad_faber2017/PROVENANCE.json",
+      "sha256": "2bc0f69e5e3a672bc33896858b5279aa47e97b14e18cbe8e717f09ad61bfb983",
+      "bytes": 49255
+    },
+    {
+      "path": "src/vendor/hdad_faber2017/README",
+      "sha256": "f41416f40178dfc54973ac3d791f7d7155895c4ad4f98ac9e30f92da28f93f84",
+      "bytes": 2911
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "evidence_kind": "user_supplied_workstation_smoke_for_rc1",
+  "source_archive": "GIMA3D_smoke_78297.green01_20261207T130715483192Z.zip",
+  "archive_sha256": "a0b7fbb29f71eb4d3649174d8661da6f22e5eb34cab921760dec91ae632bf89e",
+  "archive_file_count": 56,
+  "return_inventory_verified_files": 55,
+  "source_release_manifest_verified_files": 26,
+  "matrix_shape": [
+    46,
+    72
+  ],
+  "matrix_sha256": "2d02501177bf45e1eb2f620da158a59ff527ba0a981dba4b117df986d5df615d",
+  "validated_molecules": 46,
+  "checks_passed": 4164,
+  "pipeline_elapsed_seconds": 144.70901672076434,
+  "job_elapsed_seconds": 147.48822811059654,
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "networkx": "3.7",
+    "rdkit": "2026.09.2"
+  },
+  "uploaded_code_executed": false,
+  "new_rc2_workstation_run": false,
+  "scope": "Archive inventory, source-release file hashes for included files, numerical matrix, and recorded execution status checked independently; uploaded code was not executed."
+}

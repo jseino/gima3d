@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{五物性のテストMAE。}
+\label{tab:property-mae}
+\fontsize{8.2}{11.2}\selectfont
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrrr}
+\toprule
+Representation & $\mu$ (D) & $\alpha$ (bohr$^3$) & Gap (meV) & $U_0^{\mathrm{corr}}$ (meV) & $C_V$ \\
+\midrule
+GIMA-3D & {\boldmath$0.1996 \pm 0.0066$} & {\boldmath$0.3175 \pm 0.0214$} & $130.5 \pm 9.1$ & {\boldmath$135.5 \pm 38.7$} & {\boldmath$0.1117 \pm 0.0051$} \\
+SOAP & $0.2613 \pm 0.0060$ & $0.9534 \pm 0.0723$ & $179.4 \pm 3.2$ & $692.8 \pm 21.7$ & $0.3922 \pm 0.0194$ \\
+MBTR & $0.3175 \pm 0.0032$ & $0.3433 \pm 0.0137$ & {\boldmath$125.8 \pm 6.3$} & $244.5 \pm 65.4$ & $0.1633 \pm 0.0261$ \\
+HDAD-adapted & $0.3827 \pm 0.0094$ & $0.5463 \pm 0.0313$ & $149.7 \pm 2.4$ & $435.8 \pm 34.4$ & $0.1994 \pm 0.0169$ \\
+MBDF & $0.6240 \pm 0.0092$ & $0.5933 \pm 0.0279$ & $204.3 \pm 8.4$ & $256.7 \pm 24.0$ & $0.2045 \pm 0.0111$ \\
+RDKit-All & $0.5264 \pm 0.0070$ & $0.4783 \pm 0.0175$ & $189.6 \pm 4.9$ & $255.1 \pm 100.6$ & $0.1788 \pm 0.0170$ \\
+RDKit-FP+2D & $0.5443 \pm 0.0080$ & $0.5846 \pm 0.0321$ & $195.8 \pm 4.9$ & $280.4 \pm 57.4$ & $0.2330 \pm 0.0142$ \\
+ViSNet & $0.0470$ & $0.1549$ & $77.4$ & $71.0$ & $0.0572$ \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\linewidth}\footnotesize 固定長表現は群別分岐型残差モデルの5シード平均 $\pm$ 標本標準偏差。ViSNetはシード42の単回評価。太字は固定長表現中の最小平均MAE。$U_0^{\mathrm{corr}}$は原子参照補正後の値、$C_V$の単位はcal mol$^{-1}$ K$^{-1}$。\end{minipage}
+\end{table}

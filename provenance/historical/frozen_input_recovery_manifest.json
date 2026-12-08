@@ -1,0 +1,105 @@
+{
+  "original_google_drive_folder": "/content/drive/MyDrive/TRACE3D_Unified_10000_Validation/a387c7a0f2051496f083",
+  "path_evidence": [
+    "results/visnet/visnet_completed.json: input_receipt.input_dir",
+    "notebooks/TRACE3D_Paper5_Independent_Colab_v1_0_0.ipynb: configuration cell 2",
+    "notebooks/TRACE3D_Completion_07a_SOAP_v1_1_2.ipynb: configuration cell 3（07b–07fも同じ）"
+  ],
+  "alternate_ephemeral_snapshot": "/content/TRACE3D_Paper5_Independent_Runtime_v1/jobs/run_30972a8bdaf2464fafd80c6d484e0647/inputs",
+  "alternate_path_evidence": "results/paper5/input_receipt.json: input_dir。Colabローカルの一時コピーなので永続保存先ではない。",
+  "legacy_path_caution": "code/README_JA.md:17の旧案内は末尾f0830と1文字長い。現行ノートブックと実行記録が一致する20桁のf083を優先する。",
+  "minimum_input_folder_file_count": 109,
+  "already_available_metadata_files": [
+    {
+      "relative_path": "validation_summary.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/validation_summary.json",
+      "bytes": 1025,
+      "file_sha256": "cab19c8e79ad8bf98b33ea3c95cb896c66bcaf15b4013c8a3f4763577eb94335"
+    },
+    {
+      "relative_path": "protocol.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/protocol.json",
+      "bytes": 3753,
+      "file_sha256": "cf5e008221d51e3a6472a4b29b591430ea13d53ed36d6fd185451ec4890975ce"
+    },
+    {
+      "relative_path": "dataset.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/dataset.json",
+      "bytes": 534807,
+      "file_sha256": "10329c2ad7bb18679cdb5af410b0b16088daf9c214536f7aed8bdbb56e7117b8"
+    },
+    {
+      "relative_path": "descriptor_schema.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/descriptor_schema.json",
+      "bytes": 1533582,
+      "file_sha256": "8f2ac80f4c4c7dd42a35965a95c46abd1693caf2221a3a2e7a183cf77e0d6b43"
+    },
+    {
+      "relative_path": "basis.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/basis.json",
+      "bytes": 129853,
+      "file_sha256": "c101c2a86cb88f488d2d88b8ca52a23dd93bca50610c536cf4636530171e47b9"
+    },
+    {
+      "relative_path": "targets.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/targets.json",
+      "bytes": 2581239,
+      "file_sha256": "f439f6f9d2afdd6fa76100c942bddd5cbe4189eeebbcdfded010a8ad913eea92"
+    },
+    {
+      "relative_path": "input_summary.json",
+      "status": "already_in_supplement",
+      "source": "results/validation/input_summary.json",
+      "bytes": 167,
+      "file_sha256": "6f9f9405598d50e941c2790175fc9b5ec88db0f05b51881402674a3c5aff7e53"
+    }
+  ],
+  "missing_files_to_retrieve": [
+    {
+      "relative_path": "features_raw_float64.npy",
+      "file_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+      "shape": [
+        10000,
+        2756
+      ],
+      "dtype": "<f8",
+      "array_payload_bytes": 220480000,
+      "note": "NPYヘッダを除く配列ペイロードが220.48 MB。元ファイルをコピーし、再保存・並べ替え・標準化を行わない。"
+    },
+    {
+      "relative_path": "checkpoints/inputs/manifest.json",
+      "execution_record_file_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+      "canonical_json_sha256": "1774a591e4be76a9ad71741ab55b91bc923efd41cd0cddcf28d22233b541eb2f",
+      "canonical_bytes": 98854,
+      "identity_sha256": "ae78d47ae7f01d7b006db56be679f3d9028e91e58590953633de868abe5fd58c",
+      "note": "namespace=inputs、chunk_size=100。保存dataset/protocolからcanonical digestを独立導出し、既存入力記録と一致を確認済み。"
+    },
+    {
+      "relative_path_pattern": "checkpoints/inputs/chunk_000000.json.gz ... checkpoints/inputs/chunk_000099.json.gz",
+      "count": 100,
+      "records_per_chunk": 100,
+      "individual_file_sha256": "現配布版には個別gzipファイルのバイトSHAは収録されていない。回収後にmanifestへ追加する。",
+      "validation": "各gzip内のpayload_sha256・個別recordのsha256・座標/グラフ/共鳴割当てのinput_hashを既存fresh_input.pyが検証する。全10,000分子の[gdb_id,input_hash]配列のcanonical SHAは0734c9f861f92cef9db229a730c878fabd28c279c7fd5222f3b42f7e53ce30d0。現在の保存validation100チャンクからこの値を独立再計算して一致。"
+    }
+  ],
+  "missing_file_count": 102,
+  "known_validation_code": "results/paper5/source/fresh/fresh_input.py:HASHES,MOLECULES_SHA,_stage,_verify_matrix,_verify_chunk。_stage(root,source=None)は既存フォルダを読み取って検査し、学習・特徴再計算・元ファイル変更を行わない。snapshot()は別フォルダへのコピーを伴うため、回収時のreadonly検査には_stageを使う。",
+  "not_needed_for_minimum_training_input": [
+    "checkpoints/raw_features（巨大な中間特徴辞書）",
+    "入力生成のSQLiteキャッシュ",
+    "学習済み重み",
+    "validationの検証チャンク（すでに配布済みでありcore.load_contextの開始には不要）"
+  ],
+  "why_all_competitors_are_affected": "各比較ノートブックも同じcore.load_contextで確定入力を読み込むため、この最小入力フォルダの回収はGIMAだけでなく六比較とViSNetの再学習開始条件も整える。",
+  "readonly_checks_performed": [
+    "Pythonパッチ版のみ変えたコピーのprotocol_hash差分を確認（source_and_environment_check.json）。",
+    "保存validation記録100チャンクから10,000分子のinput_hash配列を集約しMOLECULES_SHAと一致確認（frozen_input_hash_check.json）。",
+    "入力manifestを保存dataset/protocolからメモリ内だけで構成し、canonical SHAとidentity SHAが既存実行記録と一致確認。"
+  ]
+}

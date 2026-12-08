@@ -1,0 +1,90 @@
+{
+  "release": "1.0.0rc3",
+  "prepared_date_jst": "2026-12-08",
+  "status": "passed",
+  "historical_files_byte_identical_to_rc2": 1352,
+  "source_manifest": {
+    "status": "passed",
+    "files_checked": 55
+  },
+  "pytest": {
+    "status": "passed",
+    "passed": 95,
+    "seconds": 8.56,
+    "log": "pytest_public.txt"
+  },
+  "exact_original_input": {
+    "status": "verified",
+    "scientific_files": 109,
+    "molecules": 10000,
+    "features": 2756,
+    "matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+  },
+  "original_validation_records": {
+    "files": 122,
+    "molecules": 10000,
+    "passed_checks_audited": 900051,
+    "numerical_comparisons_audited": 40000,
+    "geometric_tests_rerun_during_archive_audit": false
+  },
+  "original_vs_workstation": {
+    "raw_max_abs_difference": 1.4210854715202004e-14,
+    "standardized_float64_max_abs_difference": 2.4513724383723456e-13,
+    "normal_and_mirrored_float32_elements_compared": 55120000,
+    "different_float32_bit_patterns": 0,
+    "scope": "Feature inputs constructed from verified saved raw arrays and scalers with the recorded training transform; no historical in-memory tensor archive was supplied."
+  },
+  "current_gima_original_input_adapter": {
+    "full_input_load": "passed",
+    "source_files_unchanged": true,
+    "standardized_float64_all_elements_equal_direct_formula": true,
+    "five_target_training_scalers_exactly_match_original_receipt": true
+  },
+  "cli_preflight": {
+    "status": "passed",
+    "source_input_kind": "historical-paper",
+    "learners": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "learner_check_scope": "synthetic 16-row runtime check at study width/depth; no QM9 accuracy estimate",
+    "device": "cpu",
+    "local_geometry_checks": 520,
+    "descriptor_evaluations": 0
+  },
+  "saved_result_reanalysis": {
+    "status": "passed",
+    "individual_evaluations": 290,
+    "summaries": 62,
+    "quantitative_figures": 4,
+    "latex_tables": 7,
+    "gima_metrics": "recomputed from saved individual predictions",
+    "comparator_metrics": "aggregated from saved seed metrics",
+    "visnet_metrics": "loaded from hash-verified metric CSVs"
+  },
+  "full_model_benchmark_retrained": false,
+  "all_10000_geometric_tests_rerun_in_rc3": false,
+  "publication": {
+    "github_published": false,
+    "zenodo_record_created": false,
+    "software_doi": null,
+    "data_doi": null
+  },
+  "companion_data": {
+    "data_release": "1.0.0",
+    "compatible_code_release": "1.0.0rc3",
+    "filename": "GIMA3D_Paper_Data_v1.0.0_20261208.zip",
+    "bytes": 191053784,
+    "sha256": "3f813b5406cd8850049d433239f663d98f641fb87a36899e9874de3a8642f8d2",
+    "root": "gima3d_paper_data",
+    "study_input": "paper_input",
+    "input_kind": "historical-paper",
+    "config": "configs/paper_original_input.json",
+    "original_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d",
+    "published_repository_url": null,
+    "software_version_doi": null,
+    "data_version_doi": null,
+    "publication_status": "prepared_locally; no GitHub or Zenodo publication performed"
+  }
+}

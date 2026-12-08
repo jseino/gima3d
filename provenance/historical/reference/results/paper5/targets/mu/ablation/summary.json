@@ -1,0 +1,2501 @@
+{
+  "status": "passed",
+  "identity_sha256": "bcc648a2a16013c1988257b5fb08e05ef165444408f58ea03c4dc12939e3aa88",
+  "family": "residual_block",
+  "full_model_metrics": {
+    "family": "residual_block",
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "n_seeds": 5,
+    "valid_nmse": 0.04416411019114741,
+    "test_nmse": 0.04538551948179436,
+    "valid_metrics": [
+      {
+        "target": "mu",
+        "unit": "D",
+        "n": 1000,
+        "mae": 0.194332194454876,
+        "rmse": 0.3187158503644302,
+        "r2": 0.9549347218109432
+      }
+    ],
+    "test_metrics": [
+      {
+        "target": "mu",
+        "unit": "D",
+        "n": 1000,
+        "mae": 0.18349000144585823,
+        "rmse": 0.32309301651216626,
+        "r2": 0.9514946903554231
+      }
+    ],
+    "seed_test_metrics": [
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.20332532642762235,
+          "rmse": 0.3412125344103382,
+          "r2": 0.9459016409072845
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19790387870190018,
+          "rmse": 0.3417228478933162,
+          "r2": 0.9457397021523413
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.20868405117281474,
+          "rmse": 0.34610548767468413,
+          "r2": 0.9443389865098976
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19156707430413586,
+          "rmse": 0.3224577709550999,
+          "r2": 0.9516852391433985
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.1967248404543374,
+          "rmse": 0.3408700575825331,
+          "r2": 0.9460101840263203
+        }
+      ]
+    ],
+    "seed_valid_metrics": [
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.21389655286225556,
+          "rmse": 0.3431261124442116,
+          "r2": 0.9477673246027862
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.2087364895937786,
+          "rmse": 0.34134909236006655,
+          "r2": 0.9483069405655277
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.2167750966620632,
+          "rmse": 0.342306924897203,
+          "r2": 0.9480164299824407
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.2087234339289031,
+          "rmse": 0.3312619858811215,
+          "r2": 0.9513169326464208
+        }
+      ],
+      [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.20226021504442826,
+          "rmse": 0.31963488323998596,
+          "r2": 0.9546744511945013
+        }
+      ]
+    ],
+    "seed_metric_summary": {
+      "valid": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "mae_mean": 0.21007835761828578,
+          "mae_sd": 0.00557190968263878,
+          "rmse_mean": 0.33553579976451775,
+          "rmse_sd": 0.010103959426500884,
+          "r2_mean": 0.9500164157983354,
+          "r2_sd": 0.0029736046250867175
+        }
+      ],
+      "test": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "mae_mean": 0.19964103421216212,
+          "mae_sd": 0.00655859910300928,
+          "rmse_mean": 0.3384737397031943,
+          "rmse_sd": 0.009199930324438745,
+          "r2_mean": 0.9467351505478485,
+          "r2_sd": 0.0028485176621767527
+        }
+      ]
+    },
+    "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+    "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+    "parameter_counts": [
+      6913994,
+      6913994,
+      6913994,
+      6913994,
+      6913994
+    ],
+    "model_metadata": [
+      {
+        "best_epoch": 68,
+        "epochs_run": 148,
+        "valid_nmse": 0.05118818129986822,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5126363635063171,
+          "global": 0.49942725896835327,
+          "fixed_polarity": 0.4786893129348755,
+          "bond_polarity": 0.5112981200218201,
+          "graph3d": 0.477140337228775,
+          "angles": 0.48289018869400024,
+          "polar_joint3": 0.48662346601486206,
+          "torsion_even_odd": 0.5293022990226746,
+          "gasteiger": 0.5267866253852844
+        }
+      },
+      {
+        "best_epoch": 64,
+        "epochs_run": 144,
+        "valid_nmse": 0.05065935609079891,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5114197134971619,
+          "global": 0.5021851658821106,
+          "fixed_polarity": 0.48213905096054077,
+          "bond_polarity": 0.5117897391319275,
+          "graph3d": 0.4840671122074127,
+          "angles": 0.4752104580402374,
+          "polar_joint3": 0.49060744047164917,
+          "torsion_even_odd": 0.5307820439338684,
+          "gasteiger": 0.5258629322052002
+        }
+      },
+      {
+        "best_epoch": 96,
+        "epochs_run": 176,
+        "valid_nmse": 0.05094405728965729,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5176565051078796,
+          "global": 0.49995189905166626,
+          "fixed_polarity": 0.4729113280773163,
+          "bond_polarity": 0.5113401412963867,
+          "graph3d": 0.48205381631851196,
+          "angles": 0.46756458282470703,
+          "polar_joint3": 0.48097312450408936,
+          "torsion_even_odd": 0.5414192080497742,
+          "gasteiger": 0.5337491631507874
+        }
+      },
+      {
+        "best_epoch": 109,
+        "epochs_run": 189,
+        "valid_nmse": 0.04770955450471305,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5182112455368042,
+          "global": 0.4991236925125122,
+          "fixed_polarity": 0.4666864275932312,
+          "bond_polarity": 0.5133461952209473,
+          "graph3d": 0.47280412912368774,
+          "angles": 0.46542927622795105,
+          "polar_joint3": 0.4775184094905853,
+          "torsion_even_odd": 0.5430265069007874,
+          "gasteiger": 0.5385848879814148
+        }
+      },
+      {
+        "best_epoch": 119,
+        "epochs_run": 199,
+        "valid_nmse": 0.04441917645421883,
+        "n_parameters": 6913994,
+        "resume_policy": "last_saved_epoch; deterministic_epoch_seed_and_shuffle",
+        "checkpoint_every": 100,
+        "checkpoint_retention": "first_candidate_then_each_100_epochs_and_final; completed_fit_supersedes_checkpoint",
+        "optimizer": "Adam",
+        "scheduler": "CosineAnnealingLR",
+        "group_gates": {
+          "base_even": 0.5268731117248535,
+          "global": 0.4988822937011719,
+          "fixed_polarity": 0.4742041528224945,
+          "bond_polarity": 0.5083572864532471,
+          "graph3d": 0.47878947854042053,
+          "angles": 0.4650293290615082,
+          "polar_joint3": 0.4804080128669739,
+          "torsion_even_odd": 0.5402311086654663,
+          "gasteiger": 0.5378484129905701
+        }
+      }
+    ],
+    "predictions_file": "residual_block/predictions.npz"
+  },
+  "ablations": [
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04597478016532051,
+      "test_nmse": 0.049185321955739325,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19777686797509245,
+          "rmse": 0.32518368616837495,
+          "r2": 0.953087105318303
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.18915184861603979,
+          "rmse": 0.3363463155995009,
+          "r2": 0.9474336903974749,
+          "delta_mae_from_full": 0.005661847170181561,
+          "delta_rmse_from_full": 0.013253299087334636
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20508095412998711,
+            "rmse": 0.36165959267847714,
+            "r2": 0.9392237196279091
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2025537266796857,
+            "rmse": 0.36205027384222094,
+            "r2": 0.9390923420940085
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2002733188578633,
+            "rmse": 0.35608764041479224,
+            "r2": 0.9410820077597638
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20914598880749322,
+            "rmse": 0.3682994197928603,
+            "r2": 0.9369716107340035
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20738137102230886,
+            "rmse": 0.33304641294121257,
+            "r2": 0.9484600894883811
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2111950250203475,
+            "rmse": 0.3388064512776777,
+            "r2": 0.9490741749068672
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2184089979108786,
+            "rmse": 0.34629579887019785,
+            "r2": 0.9467978507201822
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2141995596613114,
+            "rmse": 0.3441664760231653,
+            "r2": 0.9474501038931504
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21344158643508956,
+            "rmse": 0.34022772126180334,
+            "r2": 0.948646018007478
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21394547628361132,
+            "rmse": 0.3444473884689984,
+            "r2": 0.9473642852833044
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.2142381290622477,
+            "mae_sd": 0.0026162111233003055,
+            "rmse_mean": 0.34278876718036855,
+            "rmse_sd": 0.0031371234297484724,
+            "r2_mean": 0.9478664865621965,
+            "r2_sd": 0.0009531190411586301
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20488707189946762,
+            "mae_sd": 0.003575217081051737,
+            "rmse_mean": 0.3562286679339126,
+            "rmse_sd": 0.01366131330327339,
+            "r2_mean": 0.9409659539408132,
+            "r2_sd": 0.004434977888940051
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "base_even",
+      "n_features": 1356,
+      "n_removed": 1400,
+      "parameter_counts": [
+        6791433,
+        6791433,
+        6791433,
+        6791433,
+        6791433
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0017556277023647593,
+            "delta_rmse": 0.020447058268138918,
+            "delta_r2": -0.006677921279375387
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.004649847977785532,
+            "delta_rmse": 0.020327425948904743,
+            "delta_r2": -0.006647360058332774
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.008410732314951458,
+            "delta_rmse": 0.009982152740108108,
+            "delta_r2": -0.0032569787501337544
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.017578914503357357,
+            "delta_rmse": 0.045841648837760374,
+            "delta_r2": -0.014713628409395052
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.010656530567971445,
+            "delta_rmse": -0.007823644641320515,
+            "delta_r2": 0.0024499054620608085
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.005246037687305527,
+          "delta_mae_sd": 0.00975216712709159,
+          "delta_rmse_mean": 0.017754928230718326,
+          "delta_rmse_sd": 0.019476964676921102,
+          "delta_r2_mean": -0.005769196607035232,
+          "delta_r2_sd": 0.006234273999976535
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.045800799643523106,
+      "test_nmse": 0.052710656068034996,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19790230173078008,
+          "rmse": 0.32456781406032625,
+          "r2": 0.9532646356475709
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.186465312707962,
+          "rmse": 0.34819146909152143,
+          "r2": 0.9436660256033758,
+          "delta_mae_from_full": 0.0029753112621037636,
+          "delta_rmse_from_full": 0.02509845257935517
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2001738178404788,
+            "rmse": 0.36893699523283074,
+            "r2": 0.936753200744959
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20103936228191796,
+            "rmse": 0.3773615049451172,
+            "r2": 0.9338317986030636
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20590763405309004,
+            "rmse": 0.3622598081402854,
+            "r2": 0.9390218218524725
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20014714223280805,
+            "rmse": 0.3497648875922627,
+            "r2": 0.9431557478219854
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2026743609223421,
+            "rmse": 0.3570119213727201,
+            "r2": 0.940775749144495
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20884393236055296,
+            "rmse": 0.33559159514669856,
+            "r2": 0.9500360364864016
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21175709666059217,
+            "rmse": 0.3474810304839392,
+            "r2": 0.9464330482672701
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21406585184766747,
+            "rmse": 0.33442595304572137,
+            "r2": 0.9503825228395449
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21749807823970066,
+            "rmse": 0.3464308925808441,
+            "r2": 0.9467563331637998
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21488548658366502,
+            "rmse": 0.34352665434337226,
+            "r2": 0.9476453077388283
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.21341008913843568,
+            "mae_sd": 0.0032749293540579264,
+            "rmse_mean": 0.3414912251201151,
+            "rmse_sd": 0.006106241854660126,
+            "r2_mean": 0.948250649699169,
+            "r2_sd": 0.0018463196384123646
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.2019884634661274,
+            "mae_sd": 0.002419429121661807,
+            "rmse_mean": 0.3630670234566432,
+            "rmse_sd": 0.010642502596261079,
+            "r2_mean": 0.9387076636333951,
+            "r2_sd": 0.0035970512573810167
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "global",
+      "n_features": 2711,
+      "n_removed": 45,
+      "parameter_counts": [
+        6878153,
+        6878153,
+        6878153,
+        6878153,
+        6878153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.0031515085871435533,
+            "delta_rmse": 0.027724460822492525,
+            "delta_r2": -0.00914844016232541
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0031354835800177783,
+            "delta_rmse": 0.035638657051801026,
+            "delta_r2": -0.01190790354927762
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.0027764171197247056,
+            "delta_rmse": 0.01615432046560128,
+            "delta_r2": -0.005317164657425044
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.008580067928672191,
+            "delta_rmse": 0.027307116637162787,
+            "delta_r2": -0.008529491321413118
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0059495204680046765,
+            "delta_rmse": 0.016141863790187005,
+            "delta_r2": -0.0052344348818252895
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0023474292539652775,
+          "delta_mae_sd": 0.0052185724730542185,
+          "delta_rmse_mean": 0.024593283753448925,
+          "delta_rmse_sd": 0.008393628995068866,
+          "delta_r2_mean": -0.008027486914453296,
+          "delta_r2_sd": 0.002815722121510467
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04330417160641596,
+      "test_nmse": 0.04719419128112963,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19450831434430466,
+          "rmse": 0.31559766906087366,
+          "r2": 0.9558122075412647
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.1823240887367262,
+          "rmse": 0.3294679610913807,
+          "r2": 0.9495616912515363,
+          "delta_mae_from_full": -0.001165912709132022,
+          "delta_rmse_from_full": 0.006374944579214448
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20348163927817087,
+            "rmse": 0.3647932078077519,
+            "r2": 0.9381659594889533
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19637388980658566,
+            "rmse": 0.33800111301586777,
+            "r2": 0.9469151737800936
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19580925731894266,
+            "rmse": 0.3555666163612824,
+            "r2": 0.9412542981140197
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1918351134008301,
+            "rmse": 0.33258432682707034,
+            "r2": 0.948603008639265
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19936876863965702,
+            "rmse": 0.3416820195233221,
+            "r2": 0.9457526672039132
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21362895675892163,
+            "rmse": 0.34070946754838705,
+            "r2": 0.9485004854501873
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20414243381753866,
+            "rmse": 0.324429212357687,
+            "r2": 0.9533045423648245
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2034890260072886,
+            "rmse": 0.330697542540827,
+            "r2": 0.9514826952360357
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2094069667349479,
+            "rmse": 0.32940246008753854,
+            "r2": 0.9518619594668459
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20855141541915034,
+            "rmse": 0.3264625942266789,
+            "r2": 0.952717374224031
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20784375974756944,
+            "mae_sd": 0.004155611166968293,
+            "rmse_mean": 0.3303402553522237,
+            "rmse_sd": 0.006294925749174713,
+            "r2_mean": 0.9515734113483848,
+            "r2_sd": 0.0018600960097839491
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.19737373368883726,
+            "mae_sd": 0.00434195416658111,
+            "rmse_mean": 0.3465254567070589,
+            "rmse_sd": 0.013284687798543592,
+            "r2_mean": 0.9441382214452488,
+            "r2_sd": 0.004308049173365557
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "fixed_polarity",
+      "n_features": 2720,
+      "n_removed": 36,
+      "parameter_counts": [
+        6878729,
+        6878729,
+        6878729,
+        6878729,
+        6878729
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0001563128505485123,
+            "delta_rmse": 0.023580673397413654,
+            "delta_r2": -0.007735681418331142
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.0015299888953145269,
+            "delta_rmse": -0.003721734877448424,
+            "delta_r2": 0.0011754716277523336
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.01287479385387208,
+            "delta_rmse": 0.009461128686598264,
+            "delta_r2": -0.0030846883958778326
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.00026803909669423365,
+            "delta_rmse": 0.010126555871970422,
+            "delta_r2": -0.0030822305041334763
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0026439281853196106,
+            "delta_rmse": 0.0008119619407890299,
+            "delta_r2": -0.00025751682240715557
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.00226730052332485,
+          "delta_mae_sd": 0.006113193915578686,
+          "delta_rmse_mean": 0.008051717003864589,
+          "delta_rmse_sd": 0.010469815027827598,
+          "delta_r2_mean": -0.0025969291025994545,
+          "delta_r2_sd": 0.003412625786253941
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04897225943843272,
+      "test_nmse": 0.05208524533665008,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.2077293800279376,
+          "rmse": 0.3356170306123203,
+          "r2": 0.950028462370389
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19957021283725884,
+          "rmse": 0.34611966334785865,
+          "r2": 0.9443344269260576,
+          "delta_mae_from_full": 0.016080211391400617,
+          "delta_rmse_from_full": 0.023026646835692388
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21739416284944876,
+            "rmse": 0.3561640414138819,
+            "r2": 0.9410567225442007
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21065895864815903,
+            "rmse": 0.3652890694737771,
+            "r2": 0.937997743807015
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21249769172112257,
+            "rmse": 0.3586457635336572,
+            "r2": 0.9402324367943922
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2163785453276126,
+            "rmse": 0.3621072142981653,
+            "r2": 0.939073182420444
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21770096740381298,
+            "rmse": 0.36470173269655415,
+            "r2": 0.9381969664618356
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22533455668305294,
+            "rmse": 0.3500024619954445,
+            "r2": 0.9456528304903692
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22317082031281937,
+            "rmse": 0.35330940494218255,
+            "r2": 0.9446209975713444
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2228638760740824,
+            "rmse": 0.3511137539018835,
+            "r2": 0.9453071674903033
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22264357911766886,
+            "rmse": 0.35091188527934075,
+            "r2": 0.9453700393815985
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22316639807845245,
+            "rmse": 0.3523398198924446,
+            "r2": 0.9449245330850017
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.22343584605321523,
+            "mae_sd": 0.0010842946398724037,
+            "rmse_mean": 0.3515354652022592,
+            "rmse_sd": 0.0012952451352676764,
+            "r2_mean": 0.9451751136037234,
+            "r2_sd": 0.00040419144143891047
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.21492606519003118,
+            "mae_sd": 0.0031625339068035918,
+            "rmse_mean": 0.36138156428320717,
+            "rmse_sd": 0.003921920246661606,
+            "r2_mean": 0.9393114104055776,
+            "r2_sd": 0.001315186477171692
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "bond_polarity",
+      "n_features": 2563,
+      "n_removed": 193,
+      "parameter_counts": [
+        6868681,
+        6868681,
+        6868681,
+        6868681,
+        6868681
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.014068836421826408,
+            "delta_rmse": 0.014951507003543696,
+            "delta_r2": -0.004844918363083761
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.012755079946258852,
+            "delta_rmse": 0.0235662215804609,
+            "delta_r2": -0.007741958345326316
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.003813640548307823,
+            "delta_rmse": 0.012540275858973049,
+            "delta_r2": -0.004106549715505392
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.02481147102347675,
+            "delta_rmse": 0.03964944334306536,
+            "delta_r2": -0.012612056722954512
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.020976126949475565,
+            "delta_rmse": 0.023831675114021067,
+            "delta_r2": -0.00781321756448472
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.015285030977869079,
+          "delta_mae_sd": 0.008102688027878713,
+          "delta_rmse_mean": 0.022907824580012816,
+          "delta_rmse_sd": 0.010634352837473753,
+          "delta_r2_mean": -0.0074237401422709405,
+          "delta_r2_sd": 0.003347598337793876
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04448649936015117,
+      "test_nmse": 0.047325543897363036,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.1954264489252962,
+          "rmse": 0.3198770156786841,
+          "r2": 0.9546057544214136
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.1839007894128705,
+          "rmse": 0.3299261370077082,
+          "r2": 0.9494213092429608,
+          "delta_mae_from_full": 0.0004107879670122716,
+          "delta_rmse_from_full": 0.006833120495541911
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19979823348146727,
+            "rmse": 0.34911884684986655,
+            "r2": 0.9433655446799766
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19181871962067662,
+            "rmse": 0.3355417820748974,
+            "r2": 0.9476848647160131
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20286903211097415,
+            "rmse": 0.33583461849488006,
+            "r2": 0.9475935111932103
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19557461009066696,
+            "rmse": 0.3476244586391995,
+            "r2": 0.9438493497068647
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20347307111602891,
+            "rmse": 0.3547223415337782,
+            "r2": 0.9415329442616447
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21334798664409155,
+            "rmse": 0.33874290123803724,
+            "r2": 0.9490932774633307
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21046169025135497,
+            "rmse": 0.33527356436558414,
+            "r2": 0.9501306905199458
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21223878708244998,
+            "rmse": 0.33526978856044354,
+            "r2": 0.9501318137563404
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20578630771911544,
+            "rmse": 0.33624971900275913,
+            "r2": 0.9498398771100428
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2106657950128302,
+            "rmse": 0.333429085381518,
+            "r2": 0.9506778847219663
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.21050011334196844,
+            "mae_sd": 0.002888869109218089,
+            "rmse_mean": 0.3357930117096684,
+            "rmse_sd": 0.001939211532635495,
+            "r2_mean": 0.9499747087143252,
+            "r2_sd": 0.0005784828060056012
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.19870673328396277,
+            "mae_sd": 0.004962081429689459,
+            "rmse_mean": 0.3445684095185243,
+            "rmse_sd": 0.008528003285581834,
+            "r2_mean": 0.9448052429115418,
+            "r2_sd": 0.002727685054133982
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "graph3d",
+      "n_features": 2585,
+      "n_removed": 171,
+      "parameter_counts": [
+        6870089,
+        6870089,
+        6870089,
+        6870089,
+        6870089
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.0035270929461550804,
+            "delta_rmse": 0.007906312439528329,
+            "delta_r2": -0.0025360962273078824
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.006085159081223562,
+            "delta_rmse": -0.006181065818418818,
+            "delta_r2": 0.0019451625636718317
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.005815019061840593,
+            "delta_rmse": -0.010270869179804076,
+            "delta_r2": 0.003254524683312776
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.004007535786531097,
+            "delta_rmse": 0.025166687684099576,
+            "delta_r2": -0.007835889436533794
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.006748230661691501,
+            "delta_rmse": 0.013852283951245103,
+            "delta_r2": -0.004477239764675622
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.0009343009281993275,
+          "delta_mae_sd": 0.005927022047490082,
+          "delta_rmse_mean": 0.006094669815330023,
+          "delta_rmse_sd": 0.014540710467659177,
+          "delta_r2_mean": -0.001929907636306538,
+          "delta_r2_sd": 0.004572512824918342
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.044019259150000316,
+      "test_nmse": 0.044679065642601275,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.18964808560333354,
+          "rmse": 0.31819275408760095,
+          "r2": 0.9550825282917182
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.17644136292457882,
+          "rmse": 0.32056858270268973,
+          "r2": 0.9522497056113932,
+          "delta_mae_from_full": -0.0070486385212794045,
+          "delta_rmse_from_full": -0.002524433809476534
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19538332298955038,
+            "rmse": 0.3368918846199767,
+            "r2": 0.9472630222042174
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1877406563369647,
+            "rmse": 0.3281140872090544,
+            "r2": 0.9499753691306374
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19059158144767785,
+            "rmse": 0.3313450928307432,
+            "r2": 0.9489853131054113
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19499117576215827,
+            "rmse": 0.33781966641449207,
+            "r2": 0.94697215274009
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19484291704299717,
+            "rmse": 0.34130418834407766,
+            "r2": 0.9458725740187395
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2073794940245832,
+            "rmse": 0.3349220837575392,
+            "r2": 0.9502351956726405
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20071133191099777,
+            "rmse": 0.32951190330938107,
+            "r2": 0.95182996664292
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2031943768963496,
+            "rmse": 0.3354378109659223,
+            "r2": 0.9500818177681486
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20913751682627366,
+            "rmse": 0.3352317951808855,
+            "r2": 0.9501431154222778
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20345659422430198,
+            "rmse": 0.33207279187447664,
+            "r2": 0.9510783249492593
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20477586277650123,
+            "mae_sd": 0.0034119239434832168,
+            "rmse_mean": 0.3334352770176409,
+            "rmse_sd": 0.0025834783251801182,
+            "r2_mean": 0.9506736840910491,
+            "r2_sd": 0.0007623654821406299
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.19270993071586967,
+            "mae_sd": 0.0033941798477981,
+            "rmse_mean": 0.3350949838836688,
+            "rmse_sd": 0.0052915396736567324,
+            "r2_mean": 0.9478136862398191,
+            "r2_sd": 0.0016450614425250404
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "angles",
+      "n_features": 2536,
+      "n_removed": 220,
+      "parameter_counts": [
+        6866953,
+        6866953,
+        6866953,
+        6866953,
+        6866953
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.00794200343807197,
+            "delta_rmse": -0.004320649790361508,
+            "delta_r2": 0.001361381296932973
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.01016322236493547,
+            "delta_rmse": -0.013608760684261811,
+            "delta_r2": 0.004235666978296138
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.018092469725136895,
+            "delta_rmse": -0.014760394843940927,
+            "delta_r2": 0.004646326595513783
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0034241014580224105,
+            "delta_rmse": 0.01536189545939215,
+            "delta_r2": -0.004713086403308586
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.0018819234113402472,
+            "delta_rmse": 0.0004341307615445822,
+            "delta_r2": -0.00013761000758083508
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": -0.006931103496292434,
+          "delta_mae_sd": 0.008197089366718261,
+          "delta_rmse_mean": -0.003378755819525503,
+          "delta_rmse_sd": 0.012255937184738505,
+          "delta_r2_mean": 0.0010785356919706945,
+          "delta_r2_sd": 0.0038012665120920907
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04429867476735036,
+      "test_nmse": 0.047208702202918645,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.1948007118061655,
+          "rmse": 0.31920103305826003,
+          "r2": 0.9547974111904539
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.18586096669228103,
+          "rmse": 0.3295186103206962,
+          "r2": 0.9495461822604822,
+          "delta_mae_from_full": 0.0023709652464228015,
+          "delta_rmse_from_full": 0.006425593808529917
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2004159520533605,
+            "rmse": 0.3487147021065656,
+            "r2": 0.9434965904231876
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.199996178318141,
+            "rmse": 0.33351521376114873,
+            "r2": 0.9483148907609973
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1982972709797657,
+            "rmse": 0.33333983564039765,
+            "r2": 0.9483692334338331
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21044810359786179,
+            "rmse": 0.37118820478789627,
+            "r2": 0.9359789970243486
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.19728338641168364,
+            "rmse": 0.34812338504121165,
+            "r2": 0.9436880541164391
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21211640403923945,
+            "rmse": 0.33816448271348876,
+            "r2": 0.9492669800063275
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20972728462946832,
+            "rmse": 0.33359219324038464,
+            "r2": 0.9506296178330446
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21379909317218193,
+            "rmse": 0.34512282071340766,
+            "r2": 0.9471576545047575
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21126913997109645,
+            "rmse": 0.341303722505349,
+            "r2": 0.9483206810487318
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20863524606728265,
+            "rmse": 0.3281438499965644,
+            "r2": 0.9522291168671039
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.21110943357585374,
+            "mae_sd": 0.0020190160925867163,
+            "rmse_mean": 0.33726541383383885,
+            "rmse_sd": 0.0066247751096451205,
+            "r2_mean": 0.949520810051993,
+            "r2_sd": 0.0019782330472594457
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20128817827216255,
+            "mae_sd": 0.0052753710463770784,
+            "rmse_mean": 0.346976268267444,
+            "rmse_sd": 0.015473430311258545,
+            "r2_mean": 0.9439695531517611,
+            "r2_sd": 0.005059423588649487
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "polar_joint3",
+      "n_features": 2496,
+      "n_removed": 260,
+      "parameter_counts": [
+        6864393,
+        6864393,
+        6864393,
+        6864393,
+        6864393
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.002909374374261864,
+            "delta_rmse": 0.007502167696227358,
+            "delta_r2": -0.0024050504840968934
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.002092299616240828,
+            "delta_rmse": -0.008207634132167463,
+            "delta_r2": 0.0025751886086560205
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.010386780193049033,
+            "delta_rmse": -0.012765652034286479,
+            "delta_r2": 0.004030246923935499
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.018881029293725926,
+            "delta_rmse": 0.04873043383279635,
+            "delta_r2": -0.015706242119049918
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0005585459573462237,
+            "delta_rmse": 0.007253327458678571,
+            "delta_r2": -0.002322129909881232
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0016471440600004162,
+          "delta_mae_sd": 0.010769948963638127,
+          "delta_rmse_mean": 0.008502528564249667,
+          "delta_rmse_sd": 0.024250827980072536,
+          "delta_r2_mean": -0.0027655973960873047,
+          "delta_r2_sd": 0.0077861164662406685
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.042500119096797136,
+      "test_nmse": 0.04633583604662511,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19344057357869296,
+          "rmse": 0.3126540031785646,
+          "r2": 0.9566326665712644
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.18487657231203444,
+          "rmse": 0.32645807657056314,
+          "r2": 0.9504790492326254,
+          "delta_mae_from_full": 0.0013865708661762177,
+          "delta_rmse_from_full": 0.0033650600583968737
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20885013139939612,
+            "rmse": 0.3536929139933917,
+            "r2": 0.9418718023270348
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1978794795622574,
+            "rmse": 0.35201641783237236,
+            "r2": 0.9424215489405882
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1945647860564394,
+            "rmse": 0.3184871024989623,
+            "r2": 0.9528677862319185
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.1944984911672658,
+            "rmse": 0.349861229328673,
+            "r2": 0.943124428336276
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20623494631239958,
+            "rmse": 0.3493735195019983,
+            "r2": 0.9432828879700872
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2163724165126597,
+            "rmse": 0.3347687021884971,
+            "r2": 0.9502807660087172
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20765332177987939,
+            "rmse": 0.33111144113532126,
+            "r2": 0.9513611714359836
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20309498947887486,
+            "rmse": 0.3266243725948771,
+            "r2": 0.9526705008518145
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2038342959900465,
+            "rmse": 0.3275745482409471,
+            "r2": 0.9523947299433015
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21699194353330467,
+            "rmse": 0.3289819361207725,
+            "r2": 0.9519847896257196
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20958939345895305,
+            "mae_sd": 0.006705481951917782,
+            "rmse_mean": 0.329812200056083,
+            "rmse_sd": 0.003244749934166048,
+            "r2_mean": 0.9517383915731074,
+            "r2_sd": 0.0009522718994314888
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20040556689955163,
+            "mae_sd": 0.0067208949502807,
+            "rmse_mean": 0.3446862366310795,
+            "rmse_sd": 0.014747860802141766,
+            "r2_mean": 0.9447136907611811,
+            "r2_sd": 0.004593268678892048
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "torsion_even_odd",
+      "n_features": 2336,
+      "n_removed": 420,
+      "parameter_counts": [
+        6854153,
+        6854153,
+        6854153,
+        6854153,
+        6854153
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.005524804971773767,
+            "delta_rmse": 0.01248037958305348,
+            "delta_r2": -0.004029838580249634
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -2.4399139642777845e-05,
+            "delta_rmse": 0.010293569939056169,
+            "delta_r2": -0.0033181532117531054
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.014119265116375346,
+            "delta_rmse": -0.02761838517572185,
+            "delta_r2": 0.008528799722020919
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.0029314168631299486,
+            "delta_rmse": 0.027403458373573053,
+            "delta_r2": -0.008560810807122565
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.009510105858062168,
+            "delta_rmse": 0.008503461919465216,
+            "delta_r2": -0.0027272960562331194
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.0007645326873895519,
+          "delta_mae_sd": 0.009027603223270293,
+          "delta_rmse_mean": 0.006212496927885214,
+          "delta_rmse_sd": 0.02033946570951964,
+          "delta_r2_mean": -0.002021459786667501,
+          "delta_r2_sd": 0.006330171631283035
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    },
+    {
+      "family": "residual_block",
+      "seeds": [
+        11,
+        22,
+        33,
+        42,
+        55
+      ],
+      "n_seeds": 5,
+      "valid_nmse": 0.04953073912441581,
+      "test_nmse": 0.05827575941802325,
+      "valid_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.20521213363331656,
+          "rmse": 0.3375252950856554,
+          "r2": 0.9494585865957492
+        }
+      ],
+      "test_metrics": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n": 1000,
+          "mae": 0.19191023241167898,
+          "rmse": 0.366111092621249,
+          "r2": 0.9377183780070832,
+          "delta_mae_from_full": 0.008420230965820757,
+          "delta_rmse_from_full": 0.04301807610908276
+        }
+      ],
+      "seed_test_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21158729756252884,
+            "rmse": 0.39815694707724153,
+            "r2": 0.9263381308639428
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.21773478045041886,
+            "rmse": 0.38991466227438076,
+            "r2": 0.9293563268579416
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2037539251062114,
+            "rmse": 0.363197116901999,
+            "r2": 0.9387058645141081
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.20646855440509246,
+            "rmse": 0.37645392012117235,
+            "r2": 0.9341496955701397
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2061681160926637,
+            "rmse": 0.38485261600072096,
+            "r2": 0.9311786757219397
+          }
+        ]
+      ],
+      "seed_valid_metrics": [
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2227396349741212,
+            "rmse": 0.36473687161811025,
+            "r2": 0.9409806979569665
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22529044023512848,
+            "rmse": 0.3565001134528703,
+            "r2": 0.9436162344619331
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.2234159172544493,
+            "rmse": 0.3583620174978372,
+            "r2": 0.9430257420535761
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22422585225796252,
+            "rmse": 0.35361791612166465,
+            "r2": 0.9445242410147298
+          }
+        ],
+        [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n": 1000,
+            "mae": 0.22206011642640278,
+            "rmse": 0.346163397080138,
+            "r2": 0.9468385252719346
+          }
+        ]
+      ],
+      "seed_metric_summary": {
+        "valid": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.22354639222961287,
+            "mae_sd": 0.0012629594339593903,
+            "rmse_mean": 0.3558760631541241,
+            "rmse_sd": 0.006791878324418178,
+            "r2_mean": 0.9437970881518281,
+            "r2_sd": 0.0021411928703258753
+          }
+        ],
+        "test": [
+          {
+            "target": "mu",
+            "unit": "D",
+            "n_seeds": 5,
+            "mae_mean": 0.20914253472338307,
+            "mae_sd": 0.005586546395428125,
+            "rmse_mean": 0.3825150524751029,
+            "rmse_sd": 0.013367939775641746,
+            "r2_mean": 0.9319457387056144,
+            "r2_sd": 0.0047248130082342965
+          }
+        ]
+      },
+      "primary_metric_definition": "mean_and_sample_SD_of_per_seed_metrics",
+      "ensemble": "arithmetic_mean_of_original_unit_seed_predictions",
+      "removed_group": "gasteiger",
+      "n_features": 2745,
+      "n_removed": 11,
+      "parameter_counts": [
+        6880329,
+        6880329,
+        6880329,
+        6880329,
+        6880329
+      ],
+      "paired_seed_deltas": [
+        [
+          {
+            "seed": 11,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.008261971134906482,
+            "delta_rmse": 0.05694441266690331,
+            "delta_r2": -0.01956351004334167
+          }
+        ],
+        [
+          {
+            "seed": 22,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.019830901748518676,
+            "delta_rmse": 0.04819181438106457,
+            "delta_r2": -0.016383375294399705
+          }
+        ],
+        [
+          {
+            "seed": 33,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": -0.004930126066603341,
+            "delta_rmse": 0.017091629227314886,
+            "delta_r2": -0.00563312199578947
+          }
+        ],
+        [
+          {
+            "seed": 42,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.014901480100956599,
+            "delta_rmse": 0.05399614916607243,
+            "delta_r2": -0.017535543573258816
+          }
+        ],
+        [
+          {
+            "seed": 55,
+            "target": "mu",
+            "unit": "D",
+            "delta_mae": 0.009443275638326282,
+            "delta_rmse": 0.04398255841818788,
+            "delta_r2": -0.014831508304380625
+          }
+        ]
+      ],
+      "paired_delta_summary": [
+        {
+          "target": "mu",
+          "unit": "D",
+          "n_seeds": 5,
+          "delta_mae_mean": 0.00950150051122094,
+          "delta_mae_sd": 0.00929607414964758,
+          "delta_rmse_mean": 0.04404131277190861,
+          "delta_rmse_sd": 0.015883201136501216,
+          "delta_r2_mean": -0.014789411842234057,
+          "delta_r2_sd": 0.00540169854002029
+        }
+      ],
+      "delta_definition": "ablated_minus_full_paired_by_same_seed"
+    }
+  ],
+  "interpretation": "群を除いた再学習の差。特徴間相関があるため個別群の因果寄与や独立性を証明しない。",
+  "no_refit_of_descriptor_basis_columns_or_scaler": true
+}

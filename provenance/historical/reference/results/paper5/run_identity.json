@@ -1,0 +1,166 @@
+{
+  "version": "2.0.0",
+  "source_results": {
+    "protocol_hash": "a387c7a0f2051496f0830f535b635e2c5f2c02eac3e23cf06410713b7ea66318",
+    "schema_hash": "8ec585dc7ff8b66ebe3d99940e85956ef706837301d08b41309a00ad9e79f81e",
+    "dataset_hash": "f0d52c92e887dd275c2519f3f3b0e1ff0c2de55777d648e06fb45f8a6d3e160f",
+    "feature_matrix_sha256": "c5fb73c60c9cb08b3a07a42f0b764779110fb805c04bbe198bc673cf3a4ab63d"
+  },
+  "targets_sha256": "5143bb2210868f9efdad0309edea5648f83563dad29b7105b04410b839bc8b13",
+  "config": {
+    "edition": "2.0.0",
+    "scope": "TRACE_only_paper_primary_five_independent_targets",
+    "targets": [
+      "mu",
+      "alpha",
+      "gap",
+      "U0",
+      "Cv"
+    ],
+    "models": [
+      "xgboost",
+      "residual_flat",
+      "residual_block"
+    ],
+    "seeds": [
+      11,
+      22,
+      33,
+      42,
+      55
+    ],
+    "device": "auto",
+    "ablation_family": "residual_block",
+    "nn": {
+      "max_epochs": 800,
+      "patience": 80,
+      "batch_size": 128,
+      "learning_rate": 0.00075,
+      "weight_decay": 1e-06,
+      "dropout": 0.08,
+      "depth": 6,
+      "width": 512,
+      "group_width": 64,
+      "min_delta": 1e-07,
+      "predict_batch_size": 512,
+      "checkpoint_every": 5,
+      "eta_min": 1e-07,
+      "gradient_clip": 1.0
+    },
+    "xgboost": {
+      "max_rounds": 6000,
+      "learning_rate": 0.02,
+      "max_depth": 8,
+      "subsample": 0.9,
+      "colsample_bytree": 0.85,
+      "early_stopping_rounds": 250,
+      "nthread": 2,
+      "min_child_weight": 2,
+      "reg_alpha": 0.0001,
+      "reg_lambda": 1.0
+    },
+    "stress": {
+      "enabled": true,
+      "n_background": 1500,
+      "n_local": 40,
+      "n_torsion": 150,
+      "n_mirror": 250,
+      "seed": 42,
+      "noise_levels": [
+        0,
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01
+      ],
+      "stretch_levels": [
+        0,
+        0.0001,
+        0.001,
+        0.01,
+        0.05
+      ],
+      "bend_levels": [
+        0,
+        0.01,
+        0.1,
+        1,
+        5
+      ],
+      "torsion_angles_deg": [
+        -180,
+        -165,
+        -150,
+        -135,
+        -120,
+        -105,
+        -90,
+        -75,
+        -60,
+        -45,
+        -30,
+        -15,
+        0,
+        15,
+        30,
+        45,
+        60,
+        75,
+        90,
+        105,
+        120,
+        135,
+        150,
+        165
+      ],
+      "prediction_responses": false
+    },
+    "protocol_notes": {
+      "paper_source": "TRACE_3D_manuscript_methods_revised_20261113.docx",
+      "xgboost_source": "revised manuscript profile; older exploratory notebook differed",
+      "primary_metric": "individual seed mean and sample SD, not ensemble score",
+      "split": "validated fixed10000 seed42 8000/1000/1000",
+      "parity_change": "2756-column fixed mapping includes100oddcolumns; scalar model output averaged over original and affine-reflected input",
+      "cross_descriptor_status": "not included in this TRACE-only next-stage notebook; old test scores cannot be transplanted to changed molecules",
+      "prior_stress_cohort_change": "same sample counts and levels, selected from the new fixed training IDs; no reuse of old rows"
+    }
+  },
+  "software": {
+    "python": "3.13.16",
+    "numpy": "2.3.5",
+    "torch": "2.9.1+cu126",
+    "sklearn": "1.8.0",
+    "xgboost": "2.1.4",
+    "rdkit": "2026.09.2",
+    "networkx": "3.7",
+    "cuda_runtime": "12.6",
+    "cuda_available": true,
+    "gpu_name": "Tesla T4"
+  },
+  "source_hashes": {
+    "trace3d_next/__init__.py": "3318efe17eb54f2704b36b508106f3e276f830e2b244f63025e0752eb3111021",
+    "trace3d_next/baseline.py": "9618486b1ac17356f62025feed9d63499871ff07d17dd46c5e2ec4c8f61fb5ce",
+    "trace3d_next/core.py": "73f01c22adceaf37f9c69f861f56ae1ba27b93750de137740cedba866c48a599",
+    "trace3d_next/models.py": "87afb9ed556e9c7f66e2d5e312ba1715191492cc462188470c0d846cb2d63488",
+    "trace3d_next/report.py": "807c942f5d0535c3ad1176471cec3ff042959cbea14db1668768b4e3530aadc2",
+    "trace3d_next/run.py": "66f0f39c37096f1836243e73077c7d412d3053f01a12514b002cc8f1e67ff6e3",
+    "trace3d_next/runtime_check.py": "39643bf773d3b8e9af480fc77ca3545e7ebde52e9f6bc2e1792dfa47cd93851b",
+    "trace3d_next/stress.py": "3ece19eac6bb46fe8074405b85cd7d042e0c6f3b27cb956b34760c15c131a600",
+    "trace3d_next/train.py": "da5cfbae554e6ba61dd5d671625e75fbdb1af486b3336565739dd0e1b34b1944",
+    "trace3d_fixed/__init__.py": "8ea91430247f38865b8a9ecfa1c097921ee6272eadefd353d9386f7f9fc132cd",
+    "trace3d_fixed/bond_assignment.py": "e11d5b3b9514991bd0c72d14f4d4d67d8e577b5e0705021d46e3769981f9a494",
+    "trace3d_fixed/checkpoint.py": "1c250f9692936dd34fe1ed6b4b07a82ea458a781f5a7a9fcb7b71c404e7ae84d",
+    "trace3d_fixed/common_input.py": "4abc0fc32cf56847234539fc389a6a2df2fee3bf49fa13e4a1b5a5c3e9856311",
+    "trace3d_fixed/dataset_policy.py": "74e6fda6afa02bfacf2c134456468f61ac7001ef68d5584ae4a72d4e3fc88b8c",
+    "trace3d_fixed/descriptor.py": "7e2540bf5be0bd648e105ac0eefee6b9455cfb918ffe7e664c0f1c79938fd85d",
+    "trace3d_fixed/features.py": "9d5b8b24e727a59e35696fa8b33c0132f19e416ac46a56493e85b1c5d202f949",
+    "trace3d_fixed/formulas.py": "2457a462bdf3c61e4af5f868bfe61e9854ee4667cb6b33658d2ec61c23f39e4e",
+    "trace3d_fixed/geometry.py": "aece03ad08a84edceec4ede5d06ce4a65620eac876e8fb6591ae69d08028f400",
+    "trace3d_fixed/molecule.py": "acdf922475ef32b0432a85822f31d891c20749d5e3141db0c088ae71e0b440af",
+    "trace3d_fixed/pipeline.py": "d4ec56eb4b78f1a57fe6027dad2edc5181500c2b03c9fbfde07734451b16730f",
+    "trace3d_fixed/public_data.py": "8b3aff39fdfdf8f73ed14b57daa7f10bb454bb592205510717d9111687dc6e90",
+    "trace3d_fixed/uncharacterized_official.txt": "3aa5115d540b356de94791d4a74c3bf1ed91c469ecf52a4f5d7cc0506fe02e24",
+    "trace3d_fixed/validation.py": "ff9d4ebafbd5ce089b3ced63bdafa437463460d60cc3dfee558ecdbab8196a65"
+  }
+}
