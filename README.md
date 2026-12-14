@@ -8,6 +8,13 @@ This repository contains the reference Python implementation and reproducibility
 
 GIMA-3D combines nine chemically defined information groups. The code fits the basis, selects columns and estimates scaling statistics from training molecules only. Prediction, leave-one-group-out retraining and structural perturbation analyses use the same saved feature map.
 
+## Materials for the paper
+
+- [Source repository](https://github.com/jseino/gima3d) · software version `1.0.0rc3`.
+- **Recorded results.** The software archive contains the test predictions, ablation results, comparator evaluations and structural responses under [provenance/historical/reference/results](provenance/historical/reference/results/).
+- **Molecular inputs.** The separate dataset, version `1.0.0`, contains the original QM9 study inputs, split assignments, 10,000 × 2,756 feature matrix, preprocessing information and validation records. See the [input guide](docs/PAPER_INPUT_RELEASE.md) for verification and use.
+- **Manuscript figures.** The [figure directory](artifacts/chemrxiv/README.md) contains the schematic and the plotting script and values for Figures 2–5. For the study metrics calculated from the recorded results, use the reaggregation command below.
+
 ## Start with the offline example
 
 Use Python 3.12 or 3.13 in a virtual environment. Run the commands from the repository root. Linux is the reference platform for the full workflow; Windows users can use WSL2.
@@ -132,6 +139,6 @@ The active implementation uses GIMA names. Historical files retain their origina
 
 QM9 is from Ramakrishnan et al., *Scientific Data* **1**, 140022 (2014), DOI [10.1038/sdata.2014.22](https://doi.org/10.1038/sdata.2014.22). See [data provenance](docs/DATA_SOURCES.md) for the exact archive and CC0 dataset terms.
 
-Project code is prepared with an MIT license. The bundled MBDF code retains its upstream MIT notice. HDAD's 186 author-provided histogram-bin files are obtained separately and checked by the import utility described in [the third-party notice](docs/THIRD_PARTY_NOTICES.md). They are not needed for GIMA-3D itself. Installed libraries retain their own licenses.
+The original project code is distributed under the [MIT license](LICENSE). The bundled MBDF code retains its upstream MIT notice. HDAD's 186 author-provided histogram-bin files are obtained separately and checked by the import utility described in [the third-party notice](docs/THIRD_PARTY_NOTICES.md). They are not needed for GIMA-3D itself. Installed libraries retain their own licenses.
 
-`CITATION.cff` contains the software citation metadata. Add the actual repository URL, release DOI and paper DOI when issued. Cite the version-specific archived release used for the study. Publication instructions and availability-statement templates are in [the publication guide](docs/PUBLICATION_JA.md).
+See [CITATION.cff](CITATION.cff) for software citation metadata. Please cite the specific software and data versions used in your work, the GIMA-3D paper and the original QM9 data sources.

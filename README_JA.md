@@ -1,9 +1,15 @@
 # GIMA-3D：公開用Pythonコード
 
-GIMA-3Dの九群記述子、物性予測、群除去、構造変形試験、比較手法、および論文結果の再集計をまとめた参照実装です。公開準備版`1.0.0rc3`では、完全性を確認した論文の原入力を、現在のGIMAコードから明示的に読み込む経路を追加しました。実行コードの名前空間は`gima3d`です。
+GIMA-3Dの九群記述子、物性予測、群除去、構造変形試験、比較手法、および論文結果の再集計をまとめた参照実装です。バージョン`1.0.0rc3`では、完全性を確認した論文の原入力を、現在のGIMAコードから明示的に読み込む経路を追加しました。実行コードの名前空間は`gima3d`です。
 
-[English README](README.md) / [詳しい再現手順](docs/REPRODUCIBILITY_JA.md) / [名称変更と過去データ](docs/NAMESPACE_MIGRATION_JA.md) / [公開手順](docs/PUBLICATION_JA.md)
+[English README](README.md) / [詳しい再現手順](docs/REPRODUCIBILITY_JA.md) / [名称変更と過去データ](docs/NAMESPACE_MIGRATION_JA.md)
 
+
+## 論文に対応するファイル
+
+- [GitHubリポジトリ](https://github.com/jseino/gima3d)のソフトウェア版は `1.0.0rc3` です。予測・群除去・比較手法の評価・構造変形の保存記録は [provenance/historical/reference/results](provenance/historical/reference/results/) にあります。
+- 分子入力、分割、10,000行×2,756列の特徴量行列、前処理の情報と検証記録はデータ版 `1.0.0` に収録しています。
+- [論文の図](artifacts/chemrxiv/README.md)にFigure 1のPDFと、Figures 2–5の作図コード・数値を収録しています。計算記録からの再集計には後述の `reaggregate` を使います。
 
 ## 確定した論文の原入力を使う
 
@@ -101,8 +107,8 @@ python -m gima3d reaggregate --output-dir outputs/paper --figures
 
 過去の記録は当時の名称・内容を保持し、実行するコードはGIMA名で統一しています。旧結果を新しい結果として書き換えることはありません。移行時の扱いは[名称変更の説明](docs/NAMESPACE_MIGRATION_JA.md)を参照してください。
 
-## 公開と利用条件
+## 利用条件と引用
 
-GitHub用のREADME、`pyproject.toml`、テスト、GitHub Actions、`CITATION.cff`、ライセンス、変更履歴を含みます。独自コードにはMITライセンス案を置いています。公開前に採用条件と権利者表記を確定してください。MBDFの原著作権表示は保持し、HDAD補助binは著者配布元から取得してハッシュを照合します。GIMA自体の九群の計算にはHDAD binは不要です。
+独自コードには[MITライセンス](LICENSE)を適用しています。MBDFの原著作権表示は保持しています。HDAD比較用の補助ファイルは[配布元からの取得方法](docs/THIRD_PARTY_NOTICES.md)をご覧ください。QM9の出典と条件は[データの出典](docs/DATA_SOURCES.md)に記載しています。
 
-実際のGitHub URLとZenodoの版別DOIが発行された時点で、引用情報と原稿のData and Software Availabilityへ追記します。手順と文章案は[公開手順](docs/PUBLICATION_JA.md)を参照してください。
+ソフトウェアの引用情報は [CITATION.cff](CITATION.cff) にあります。利用したソフトウェアとデータの各版、GIMA-3D論文およびQM9の出典を引用してください。
